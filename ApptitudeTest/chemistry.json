@@ -1,0 +1,3648 @@
+{
+ "subject": "chemistry",
+ "name": "Chemistry",
+ "version": 1,
+ "count": 260,
+ "questions": [
+  {
+   "id": "CHEM-0001",
+   "topic": "Redox",
+   "difficulty": 2,
+   "q": "What is the oxidation state of Cu in CuSO₄?",
+   "options": [
+    "+2",
+    "+1",
+    "+4",
+    "+6"
+   ],
+   "answer": 0,
+   "explain": "Use the rule that the sum of oxidation states equals the charge."
+  },
+  {
+   "id": "CHEM-0002",
+   "topic": "Chemical bonding",
+   "difficulty": 2,
+   "q": "Which type of bond is present in a metal?",
+   "options": [
+    "metallic bond",
+    "ionic bond",
+    "covalent bond",
+    "hydrogen bond"
+   ],
+   "answer": 0,
+   "explain": "A lattice of cations in a sea of delocalised electrons."
+  },
+  {
+   "id": "CHEM-0003",
+   "topic": "Redox",
+   "difficulty": 2,
+   "q": "What is the oxidation state of P in H₃PO₄?",
+   "options": [
+    "+5",
+    "+3",
+    "+4",
+    "-3"
+   ],
+   "answer": 0,
+   "explain": "Use the rule that the sum of oxidation states equals the charge."
+  },
+  {
+   "id": "CHEM-0004",
+   "topic": "Solutions",
+   "difficulty": 2,
+   "q": "50 mL of 1 M solution is diluted to 250 mL. What is the new molarity?",
+   "options": [
+    "0.2 M",
+    "5 M",
+    "1.2 M",
+    "0.4 M"
+   ],
+   "answer": 0,
+   "explain": "M₁V₁ = M₂V₂."
+  },
+  {
+   "id": "CHEM-0005",
+   "topic": "Acids and bases",
+   "difficulty": 2,
+   "q": "What is the pH of 0.001 M KOH at 25 °C?",
+   "options": [
+    "3",
+    "1",
+    "11",
+    "22"
+   ],
+   "answer": 2,
+   "explain": "pOH = 3, so pH = 14 - 3 = 11."
+  },
+  {
+   "id": "CHEM-0006",
+   "topic": "Electrochemistry",
+   "difficulty": 2,
+   "q": "The charge of one mole of electrons (Faraday's constant) is about:",
+   "options": [
+    "9,650 C",
+    "96,500 C",
+    "6.02 × 10²³ C",
+    "1.6 × 10⁻¹⁹ C"
+   ],
+   "answer": 1,
+   "explain": "F = N_A × e."
+  },
+  {
+   "id": "CHEM-0007",
+   "topic": "Applied chemistry",
+   "difficulty": 2,
+   "q": "Baking soda is:",
+   "options": [
+    "Na₂CO₃",
+    "NaOH",
+    "NaCl",
+    "NaHCO₃"
+   ],
+   "answer": 3,
+   "explain": "Standard chemistry fact."
+  },
+  {
+   "id": "CHEM-0008",
+   "topic": "Redox",
+   "difficulty": 2,
+   "q": "In a redox reaction, the substance that loses electrons is:",
+   "options": [
+    "reduced",
+    "neutralised",
+    "precipitated",
+    "oxidised"
+   ],
+   "answer": 3,
+   "explain": "OIL RIG: Oxidation Is Loss."
+  },
+  {
+   "id": "CHEM-0009",
+   "topic": "Periodic table",
+   "difficulty": 2,
+   "q": "The lightest metal is:",
+   "options": [
+    "Sodium",
+    "Aluminium",
+    "Magnesium",
+    "Lithium"
+   ],
+   "answer": 3,
+   "explain": "Standard periodic-table fact."
+  },
+  {
+   "id": "CHEM-0010",
+   "topic": "General chemistry",
+   "difficulty": 1,
+   "q": "The formula of aluminium sulfate is:",
+   "options": [
+    "Al₂(SO₄)₃",
+    "AlSO₄",
+    "Al(SO₄)₃",
+    "Al₃(SO₄)₂"
+   ],
+   "answer": 0,
+   "explain": "Standard chemistry fact."
+  },
+  {
+   "id": "CHEM-0011",
+   "topic": "General chemistry",
+   "difficulty": 1,
+   "q": "The formula of calcium phosphate is:",
+   "options": [
+    "Ca₃(PO₄)₂",
+    "CaPO₄",
+    "Ca₂(PO₄)₃",
+    "Ca(PO₄)₂"
+   ],
+   "answer": 0,
+   "explain": "Standard chemistry fact."
+  },
+  {
+   "id": "CHEM-0012",
+   "topic": "Organic chemistry",
+   "difficulty": 2,
+   "q": "Which of these is a polyester?",
+   "options": [
+    "Nylon-6,6",
+    "Polythene",
+    "Bakelite",
+    "Terylene"
+   ],
+   "answer": 3,
+   "explain": "Standard organic chemistry fact."
+  },
+  {
+   "id": "CHEM-0013",
+   "topic": "Atomic structure",
+   "difficulty": 2,
+   "q": "What is the electronic configuration of Al (Z = 13)?",
+   "options": [
+    "1s² 2s² 2p⁶ 3s²",
+    "1s² 2s² 2p⁶ 3s² 3p⁶",
+    "1s² 2s² 2p⁶ 3s² 3p⁴",
+    "1s² 2s² 2p⁶ 3s² 3p¹"
+   ],
+   "answer": 3,
+   "explain": "Fill orbitals in order of increasing energy (Aufbau principle)."
+  },
+  {
+   "id": "CHEM-0014",
+   "topic": "General chemistry",
+   "difficulty": 1,
+   "q": "Sublimation is the change from:",
+   "options": [
+    "liquid to gas",
+    "solid directly to gas",
+    "gas to liquid",
+    "solid to liquid"
+   ],
+   "answer": 1,
+   "explain": "Standard chemistry fact."
+  },
+  {
+   "id": "CHEM-0015",
+   "topic": "Stoichiometry",
+   "difficulty": 2,
+   "q": "Using NaOH + HCl → NaCl + H₂O, how many grams of sodium chloride (with excess HCl) form from 40 g of sodium hydroxide?",
+   "options": [
+    "58.5 g",
+    "40 g",
+    "117 g",
+    "49.25 g"
+   ],
+   "answer": 0,
+   "explain": "Mass ratio from the equation: 40 g gives 58.5 g."
+  },
+  {
+   "id": "CHEM-0016",
+   "topic": "Solutions",
+   "difficulty": 2,
+   "q": "20 mL of 5 M solution is diluted to 100 mL. What is the new molarity?",
+   "options": [
+    "25 M",
+    "5.2 M",
+    "1 M",
+    "2 M"
+   ],
+   "answer": 2,
+   "explain": "M₁V₁ = M₂V₂."
+  },
+  {
+   "id": "CHEM-0017",
+   "topic": "Organic chemistry",
+   "difficulty": 1,
+   "q": "What is the molecular formula of butane?",
+   "options": [
+    "C4H8",
+    "C4H10",
+    "C4H6",
+    "C5H10"
+   ],
+   "answer": 1,
+   "explain": "Alkanes have the general formula CₙH₂ₙ₊₂."
+  },
+  {
+   "id": "CHEM-0018",
+   "topic": "Periodic table",
+   "difficulty": 2,
+   "q": "The number of protons in an atom defines its:",
+   "options": [
+    "mass number",
+    "valency only",
+    "number of isotopes",
+    "atomic number"
+   ],
+   "answer": 3,
+   "explain": "Standard periodic-table fact."
+  },
+  {
+   "id": "CHEM-0019",
+   "topic": "Gases",
+   "difficulty": 1,
+   "q": "What volume does 0.5 mol of an ideal gas occupy at STP? (Molar volume = 22.4 L)",
+   "options": [
+    "12 L",
+    "11.2 L",
+    "44.8 L",
+    "11.7 L"
+   ],
+   "answer": 1,
+   "explain": "V = n × 22.4 L at STP."
+  },
+  {
+   "id": "CHEM-0020",
+   "topic": "Periodic table",
+   "difficulty": 2,
+   "q": "Which noble gas is the lightest?",
+   "options": [
+    "Neon",
+    "Argon",
+    "Helium",
+    "Hydrogen"
+   ],
+   "answer": 2,
+   "explain": "Standard periodic-table fact."
+  },
+  {
+   "id": "CHEM-0021",
+   "topic": "Organic chemistry",
+   "difficulty": 1,
+   "q": "What is the molecular formula of methane?",
+   "options": [
+    "C1H2",
+    "C1H0",
+    "CH4",
+    "C2H4"
+   ],
+   "answer": 2,
+   "explain": "Alkanes have the general formula CₙH₂ₙ₊₂."
+  },
+  {
+   "id": "CHEM-0022",
+   "topic": "Organic chemistry",
+   "difficulty": 1,
+   "q": "How many carbon atoms does ethane have?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "1"
+   ],
+   "answer": 0,
+   "explain": "The prefix tells the carbon count: 2."
+  },
+  {
+   "id": "CHEM-0023",
+   "topic": "Solutions",
+   "difficulty": 2,
+   "q": "10 mL of 10 M solution is diluted to 100 mL. What is the new molarity?",
+   "options": [
+    "100 M",
+    "1 M",
+    "10.1 M",
+    "2 M"
+   ],
+   "answer": 1,
+   "explain": "M₁V₁ = M₂V₂."
+  },
+  {
+   "id": "CHEM-0024",
+   "topic": "Organic chemistry",
+   "difficulty": 1,
+   "q": "What is the molecular formula of octane?",
+   "options": [
+    "C8H16",
+    "C8H14",
+    "C9H18",
+    "C8H18"
+   ],
+   "answer": 3,
+   "explain": "Alkanes have the general formula CₙH₂ₙ₊₂."
+  },
+  {
+   "id": "CHEM-0025",
+   "topic": "Atomic structure",
+   "difficulty": 2,
+   "q": "Who discovered the neutron?",
+   "options": [
+    "Rutherford",
+    "Chadwick",
+    "Thomson",
+    "Bohr"
+   ],
+   "answer": 1,
+   "explain": "James Chadwick, 1932."
+  },
+  {
+   "id": "CHEM-0026",
+   "topic": "Solutions",
+   "difficulty": 2,
+   "q": "100 mL of 2 M solution is diluted to 400 mL. What is the new molarity?",
+   "options": [
+    "8 M",
+    "2.25 M",
+    "0.5 M",
+    "1 M"
+   ],
+   "answer": 2,
+   "explain": "M₁V₁ = M₂V₂."
+  },
+  {
+   "id": "CHEM-0027",
+   "topic": "Stoichiometry",
+   "difficulty": 2,
+   "q": "Using CaCO₃ → CaO + CO₂, how many grams of calcium oxide form from 200 g of calcium carbonate?",
+   "options": [
+    "200 g",
+    "112 g",
+    "224 g",
+    "156 g"
+   ],
+   "answer": 1,
+   "explain": "Mass ratio from the equation: 100 g gives 56 g."
+  },
+  {
+   "id": "CHEM-0028",
+   "topic": "Periodic table",
+   "difficulty": 2,
+   "q": "How many valence electrons does Al (Z = 13) have?",
+   "options": [
+    "13",
+    "3",
+    "5",
+    "6"
+   ],
+   "answer": 1,
+   "explain": "Count the electrons in the outermost shell."
+  },
+  {
+   "id": "CHEM-0029",
+   "topic": "Atomic structure",
+   "difficulty": 2,
+   "q": "The maximum number of electrons in the third shell (n = 3) is:",
+   "options": [
+    "8",
+    "18",
+    "32",
+    "9"
+   ],
+   "answer": 1,
+   "explain": "2n² = 18."
+  },
+  {
+   "id": "CHEM-0030",
+   "topic": "Redox",
+   "difficulty": 2,
+   "q": "What is the oxidation state of C in CO₂?",
+   "options": [
+    "+2",
+    "0",
+    "-4",
+    "+4"
+   ],
+   "answer": 3,
+   "explain": "Use the rule that the sum of oxidation states equals the charge."
+  },
+  {
+   "id": "CHEM-0031",
+   "topic": "Periodic table",
+   "difficulty": 2,
+   "q": "How many valence electrons does P (Z = 15) have?",
+   "options": [
+    "15",
+    "5",
+    "7",
+    "10"
+   ],
+   "answer": 1,
+   "explain": "Count the electrons in the outermost shell."
+  },
+  {
+   "id": "CHEM-0032",
+   "topic": "General chemistry",
+   "difficulty": 1,
+   "q": "Which is an allotrope of carbon?",
+   "options": [
+    "Dry ice",
+    "Diamond",
+    "Quartz",
+    "Brass"
+   ],
+   "answer": 1,
+   "explain": "Standard chemistry fact."
+  },
+  {
+   "id": "CHEM-0033",
+   "topic": "Mole concept",
+   "difficulty": 2,
+   "q": "How many moles are present in 50 g of CaCO₃? (Use standard atomic masses.)",
+   "options": [
+    "5 mol",
+    "0.5 mol",
+    "10 mol",
+    "1 mol"
+   ],
+   "answer": 1,
+   "explain": "moles = mass/molar mass = 50/100 = 0.5."
+  },
+  {
+   "id": "CHEM-0034",
+   "topic": "Acids and bases",
+   "difficulty": 3,
+   "q": "According to Lewis theory, a base is an:",
+   "options": [
+    "electron pair donor",
+    "electron pair acceptor",
+    "proton donor",
+    "hydroxide donor only"
+   ],
+   "answer": 0,
+   "explain": "Lewis bases donate an electron pair."
+  },
+  {
+   "id": "CHEM-0035",
+   "topic": "Applied chemistry",
+   "difficulty": 2,
+   "q": "The Haber process produces:",
+   "options": [
+    "sulfuric acid",
+    "ammonia",
+    "nitric acid",
+    "sodium hydroxide"
+   ],
+   "answer": 1,
+   "explain": "Standard chemistry fact."
+  },
+  {
+   "id": "CHEM-0036",
+   "topic": "Thermochemistry",
+   "difficulty": 3,
+   "q": "Reaction A has ΔH = 50 kJ and the following reaction B has ΔH = -120 kJ. By Hess's law, what is ΔH for A followed by B?",
+   "options": [
+    "170 kJ",
+    "-170 kJ",
+    "-70 kJ",
+    "70 kJ"
+   ],
+   "answer": 2,
+   "explain": "Hess's law: add the enthalpy changes of the steps."
+  },
+  {
+   "id": "CHEM-0037",
+   "topic": "Atomic structure",
+   "difficulty": 1,
+   "q": "How many neutrons are in an atom of 23Na (atomic number 11)?",
+   "options": [
+    "11",
+    "12",
+    "23",
+    "24"
+   ],
+   "answer": 1,
+   "explain": "neutrons = mass number - atomic number."
+  },
+  {
+   "id": "CHEM-0038",
+   "topic": "Chemical equilibrium",
+   "difficulty": 2,
+   "q": "For N₂ + 3H₂ ⇌ 2NH₃, increasing the pressure shifts the equilibrium:",
+   "options": [
+    "to the left",
+    "not at all",
+    "first right then left",
+    "to the right"
+   ],
+   "answer": 3,
+   "explain": "Fewer moles of gas on the right (Le Chatelier)."
+  },
+  {
+   "id": "CHEM-0039",
+   "topic": "Applied chemistry",
+   "difficulty": 2,
+   "q": "In a blast furnace, iron ore is reduced by:",
+   "options": [
+    "hydrogen only",
+    "oxygen",
+    "chlorine",
+    "carbon monoxide"
+   ],
+   "answer": 3,
+   "explain": "Standard chemistry fact."
+  },
+  {
+   "id": "CHEM-0040",
+   "topic": "Thermochemistry",
+   "difficulty": 3,
+   "q": "Reaction A has ΔH = -75 kJ and the following reaction B has ΔH = -25 kJ. By Hess's law, what is ΔH for A followed by B?",
+   "options": [
+    "-50 kJ",
+    "-100 kJ",
+    "50 kJ",
+    "100 kJ"
+   ],
+   "answer": 1,
+   "explain": "Hess's law: add the enthalpy changes of the steps."
+  },
+  {
+   "id": "CHEM-0041",
+   "topic": "Periodic table",
+   "difficulty": 2,
+   "q": "How many valence electrons does Mg (Z = 12) have?",
+   "options": [
+    "12",
+    "2",
+    "4",
+    "1"
+   ],
+   "answer": 1,
+   "explain": "Count the electrons in the outermost shell."
+  },
+  {
+   "id": "CHEM-0042",
+   "topic": "Chemical equilibrium",
+   "difficulty": 3,
+   "q": "For N₂O₄ ⇌ 2NO₂ at equilibrium, [NO₂] = 0.8 M and [N₂O₄] = 0.4 M. Find Kc.",
+   "options": [
+    "1.6",
+    "2",
+    "0.26",
+    "0.5"
+   ],
+   "answer": 0,
+   "explain": "Kc = [NO₂]²/[N₂O₄]."
+  },
+  {
+   "id": "CHEM-0043",
+   "topic": "Mole concept",
+   "difficulty": 3,
+   "q": "What is the percentage by mass of Mg in MgO? (Use standard atomic masses.)",
+   "options": [
+    "70%",
+    "50%",
+    "30%",
+    "60%"
+   ],
+   "answer": 3,
+   "explain": "% = (mass of element ÷ molar mass) × 100."
+  },
+  {
+   "id": "CHEM-0044",
+   "topic": "Electrochemistry",
+   "difficulty": 3,
+   "q": "E° for Zn²⁺/Zn = -0.76 V and Ag²⁺/Ag (or Ag⁺/Ag) = 0.8 V. What is E°cell for a cell with Zn as anode and Ag as cathode?",
+   "options": [
+    "1.76 V",
+    "0.78 V",
+    "0.04 V",
+    "1.56 V"
+   ],
+   "answer": 3,
+   "explain": "E°cell = E°cathode - E°anode."
+  },
+  {
+   "id": "CHEM-0045",
+   "topic": "Solutions",
+   "difficulty": 1,
+   "q": "0.2 mol of solute is dissolved to make 0.5 L of solution. What is the molarity?",
+   "options": [
+    "0.1 M",
+    "2.5 M",
+    "0.4 M",
+    "0.8 M"
+   ],
+   "answer": 2,
+   "explain": "M = moles ÷ litres."
+  },
+  {
+   "id": "CHEM-0046",
+   "topic": "Periodic table",
+   "difficulty": 2,
+   "q": "The most reactive alkali metal among these is:",
+   "options": [
+    "Lithium",
+    "Sodium",
+    "Potassium",
+    "Magnesium"
+   ],
+   "answer": 2,
+   "explain": "Standard periodic-table fact."
+  },
+  {
+   "id": "CHEM-0047",
+   "topic": "Applied chemistry",
+   "difficulty": 2,
+   "q": "The Ostwald process produces:",
+   "options": [
+    "ammonia",
+    "sulfuric acid",
+    "nitric acid",
+    "chlorine"
+   ],
+   "answer": 2,
+   "explain": "Standard chemistry fact."
+  },
+  {
+   "id": "CHEM-0048",
+   "topic": "Gases",
+   "difficulty": 2,
+   "q": "A gas occupies 10 L at 400 K. Its volume at 200 K and constant pressure is:",
+   "options": [
+    "20 L",
+    "-190 L",
+    "10 L",
+    "5 L"
+   ],
+   "answer": 3,
+   "explain": "Charles' law: V₁/T₁ = V₂/T₂."
+  },
+  {
+   "id": "CHEM-0049",
+   "topic": "Solutions",
+   "difficulty": 1,
+   "q": "3 mol of solute is dissolved to make 1.5 L of solution. What is the molarity?",
+   "options": [
+    "4.5 M",
+    "2 M",
+    "0.5 M",
+    "4 M"
+   ],
+   "answer": 1,
+   "explain": "M = moles ÷ litres."
+  },
+  {
+   "id": "CHEM-0050",
+   "topic": "Chemical bonding",
+   "difficulty": 2,
+   "q": "Diamond is hard because it has:",
+   "options": [
+    "ionic bonding",
+    "a giant covalent network",
+    "metallic bonding",
+    "weak van der Waals forces"
+   ],
+   "answer": 1,
+   "explain": "Each carbon is bonded to four others."
+  },
+  {
+   "id": "CHEM-0051",
+   "topic": "Organic chemistry",
+   "difficulty": 2,
+   "q": "The IUPAC name of CH₃COCH₃ is:",
+   "options": [
+    "propanone",
+    "propanal",
+    "propanol",
+    "ethanone"
+   ],
+   "answer": 0,
+   "explain": "Standard organic chemistry fact."
+  },
+  {
+   "id": "CHEM-0052",
+   "topic": "Organic chemistry",
+   "difficulty": 2,
+   "q": "Which test distinguishes alkenes from alkanes?",
+   "options": [
+    "Turns litmus red",
+    "Reacts with sodium",
+    "Gives a silver mirror",
+    "Decolourises bromine water"
+   ],
+   "answer": 3,
+   "explain": "Standard organic chemistry fact."
+  },
+  {
+   "id": "CHEM-0053",
+   "topic": "Chemical bonding",
+   "difficulty": 2,
+   "q": "The shape of an ammonia molecule is:",
+   "options": [
+    "tetrahedral",
+    "planar",
+    "bent",
+    "trigonal pyramidal"
+   ],
+   "answer": 3,
+   "explain": "Three bond pairs and one lone pair."
+  },
+  {
+   "id": "CHEM-0054",
+   "topic": "Gases",
+   "difficulty": 1,
+   "q": "What volume does 0.25 mol of an ideal gas occupy at STP? (Molar volume = 22.4 L)",
+   "options": [
+    "6 L",
+    "5.6 L",
+    "89.6 L",
+    "5.85 L"
+   ],
+   "answer": 1,
+   "explain": "V = n × 22.4 L at STP."
+  },
+  {
+   "id": "CHEM-0055",
+   "topic": "Atomic structure",
+   "difficulty": 3,
+   "q": "Hund's rule states that:",
+   "options": [
+    "electrons fill degenerate orbitals singly before pairing",
+    "no two electrons have the same quantum numbers",
+    "lowest energy orbitals fill first",
+    "electrons have opposite spin in an orbital"
+   ],
+   "answer": 0,
+   "explain": "Maximises spin multiplicity."
+  },
+  {
+   "id": "CHEM-0056",
+   "topic": "Stoichiometry",
+   "difficulty": 2,
+   "q": "Using C + O₂ → CO₂, how many grams of carbon dioxide form from 60 g of carbon?",
+   "options": [
+    "60 g",
+    "220 g",
+    "440 g",
+    "140 g"
+   ],
+   "answer": 1,
+   "explain": "Mass ratio from the equation: 12 g gives 44 g."
+  },
+  {
+   "id": "CHEM-0057",
+   "topic": "Acids and bases",
+   "difficulty": 2,
+   "q": "What is the pH of 0.0001 M HNO₃? (strong acid, fully ionised)",
+   "options": [
+    "10",
+    "8",
+    "4",
+    "2"
+   ],
+   "answer": 2,
+   "explain": "pH = -log[H⁺] = 4."
+  },
+  {
+   "id": "CHEM-0058",
+   "topic": "Chemical bonding",
+   "difficulty": 2,
+   "q": "The bond between the two atoms in O₂ is:",
+   "options": [
+    "a double covalent bond",
+    "a single covalent bond",
+    "a triple covalent bond",
+    "an ionic bond"
+   ],
+   "answer": 0,
+   "explain": "O=O."
+  },
+  {
+   "id": "CHEM-0059",
+   "topic": "Periodic table",
+   "difficulty": 2,
+   "q": "Which element has the highest electronegativity?",
+   "options": [
+    "Oxygen",
+    "Chlorine",
+    "Nitrogen",
+    "Fluorine"
+   ],
+   "answer": 3,
+   "explain": "Standard periodic-table fact."
+  },
+  {
+   "id": "CHEM-0060",
+   "topic": "Applied chemistry",
+   "difficulty": 2,
+   "q": "Vulcanisation of rubber uses:",
+   "options": [
+    "carbon",
+    "sulfur",
+    "chlorine",
+    "nitrogen"
+   ],
+   "answer": 1,
+   "explain": "Standard chemistry fact."
+  },
+  {
+   "id": "CHEM-0061",
+   "topic": "Stoichiometry",
+   "difficulty": 2,
+   "q": "Using 2Mg + O₂ → 2MgO, how many grams of magnesium oxide form from 24 g of magnesium?",
+   "options": [
+    "40 g",
+    "24 g",
+    "80 g",
+    "32 g"
+   ],
+   "answer": 0,
+   "explain": "Mass ratio from the equation: 24 g gives 40 g."
+  },
+  {
+   "id": "CHEM-0062",
+   "topic": "Redox",
+   "difficulty": 2,
+   "q": "What is the oxidation state of S in SO₂?",
+   "options": [
+    "+6",
+    "+2",
+    "+4",
+    "-2"
+   ],
+   "answer": 2,
+   "explain": "Use the rule that the sum of oxidation states equals the charge."
+  },
+  {
+   "id": "CHEM-0063",
+   "topic": "Chemical bonding",
+   "difficulty": 2,
+   "q": "The bond in NaCl is:",
+   "options": [
+    "covalent",
+    "metallic",
+    "ionic",
+    "hydrogen bond"
+   ],
+   "answer": 2,
+   "explain": "Transfer of an electron from Na to Cl."
+  },
+  {
+   "id": "CHEM-0064",
+   "topic": "Acids and bases",
+   "difficulty": 2,
+   "q": "What is the pH of 0.1 M NaOH at 25 °C?",
+   "options": [
+    "1",
+    "13",
+    "26",
+    "6.5"
+   ],
+   "answer": 1,
+   "explain": "pOH = 1, so pH = 14 - 1 = 13."
+  },
+  {
+   "id": "CHEM-0065",
+   "topic": "Acids and bases",
+   "difficulty": 2,
+   "q": "The conjugate acid of NH₃ is:",
+   "options": [
+    "NH₂⁻",
+    "N₂H₄",
+    "NH₄⁺",
+    "NH₃⁺"
+   ],
+   "answer": 2,
+   "explain": "Add one proton to NH₃."
+  },
+  {
+   "id": "CHEM-0066",
+   "topic": "Acids and bases",
+   "difficulty": 2,
+   "q": "A solution has pH 4. What is its [H⁺]?",
+   "options": [
+    "1 × 10^-10 M",
+    "4 M",
+    "1 × 10^-4 M",
+    "1 × 10^4 M"
+   ],
+   "answer": 2,
+   "explain": "[H⁺] = 10^(-pH)."
+  },
+  {
+   "id": "CHEM-0067",
+   "topic": "Stoichiometry",
+   "difficulty": 2,
+   "q": "Using CaCO₃ → CaO + CO₂, how many grams of calcium oxide form from 500 g of calcium carbonate?",
+   "options": [
+    "500 g",
+    "560 g",
+    "390 g",
+    "280 g"
+   ],
+   "answer": 3,
+   "explain": "Mass ratio from the equation: 100 g gives 56 g."
+  },
+  {
+   "id": "CHEM-0068",
+   "topic": "Acids and bases",
+   "difficulty": 2,
+   "q": "A solution has pH 1. What is its [H⁺]?",
+   "options": [
+    "1 × 10^-13 M",
+    "1 M",
+    "1 × 10^-1 M",
+    "1 × 10^1 M"
+   ],
+   "answer": 2,
+   "explain": "[H⁺] = 10^(-pH)."
+  },
+  {
+   "id": "CHEM-0069",
+   "topic": "Organic chemistry",
+   "difficulty": 2,
+   "q": "Esters are formed when an acid reacts with an:",
+   "options": [
+    "aldehyde",
+    "alcohol",
+    "alkane",
+    "amine"
+   ],
+   "answer": 1,
+   "explain": "Standard organic chemistry fact."
+  },
+  {
+   "id": "CHEM-0070",
+   "topic": "General chemistry",
+   "difficulty": 1,
+   "q": "A solution that cannot dissolve any more solute at a given temperature is:",
+   "options": [
+    "unsaturated",
+    "dilute",
+    "supersaturated only",
+    "saturated"
+   ],
+   "answer": 3,
+   "explain": "Standard chemistry fact."
+  },
+  {
+   "id": "CHEM-0071",
+   "topic": "Electrochemistry",
+   "difficulty": 3,
+   "q": "E° for Fe²⁺/Fe = -0.44 V and Cu²⁺/Cu (or Cu⁺/Cu) = 0.34 V. What is E°cell for a cell with Fe as anode and Cu as cathode?",
+   "options": [
+    "0.98 V",
+    "0.39 V",
+    "0.78 V",
+    "-0.10 V"
+   ],
+   "answer": 2,
+   "explain": "E°cell = E°cathode - E°anode."
+  },
+  {
+   "id": "CHEM-0072",
+   "topic": "Stoichiometry",
+   "difficulty": 3,
+   "q": "Which law states that mass is neither created nor destroyed in a chemical reaction?",
+   "options": [
+    "Law of definite proportions",
+    "Law of conservation of mass",
+    "Law of multiple proportions",
+    "Avogadro's law"
+   ],
+   "answer": 1,
+   "explain": "Lavoisier's law."
+  },
+  {
+   "id": "CHEM-0073",
+   "topic": "General chemistry",
+   "difficulty": 1,
+   "q": "Boyle's law relates:",
+   "options": [
+    "volume and temperature at constant pressure",
+    "pressure and temperature at constant volume",
+    "pressure and volume at constant temperature",
+    "mass and volume"
+   ],
+   "answer": 2,
+   "explain": "Standard chemistry fact."
+  },
+  {
+   "id": "CHEM-0074",
+   "topic": "Periodic table",
+   "difficulty": 2,
+   "q": "How many valence electrons does Li (Z = 3) have?",
+   "options": [
+    "3",
+    "2",
+    "1",
+    "0.5"
+   ],
+   "answer": 2,
+   "explain": "Count the electrons in the outermost shell."
+  },
+  {
+   "id": "CHEM-0075",
+   "topic": "Gases",
+   "difficulty": 2,
+   "q": "How many moles of gas are in 11.2 L at STP?",
+   "options": [
+    "1 mol",
+    "0.5 mol",
+    "11.2 mol",
+    "0.47 mol"
+   ],
+   "answer": 1,
+   "explain": "n = V/22.4."
+  },
+  {
+   "id": "CHEM-0076",
+   "topic": "Gases",
+   "difficulty": 1,
+   "q": "What volume does 2 mol of an ideal gas occupy at STP? (Molar volume = 22.4 L)",
+   "options": [
+    "48 L",
+    "11.2 L",
+    "46.8 L",
+    "44.8 L"
+   ],
+   "answer": 3,
+   "explain": "V = n × 22.4 L at STP."
+  },
+  {
+   "id": "CHEM-0077",
+   "topic": "Stoichiometry",
+   "difficulty": 2,
+   "q": "Using 2H₂ + O₂ → 2H₂O, how many grams of water form from 20 g of hydrogen?",
+   "options": [
+    "20 g",
+    "360 g",
+    "180 g",
+    "100 g"
+   ],
+   "answer": 2,
+   "explain": "Mass ratio from the equation: 4 g gives 36 g."
+  },
+  {
+   "id": "CHEM-0078",
+   "topic": "Applied chemistry",
+   "difficulty": 2,
+   "q": "Caustic soda is:",
+   "options": [
+    "KOH",
+    "Na₂CO₃",
+    "NaHCO₃",
+    "NaOH"
+   ],
+   "answer": 3,
+   "explain": "Standard chemistry fact."
+  },
+  {
+   "id": "CHEM-0079",
+   "topic": "Applied chemistry",
+   "difficulty": 2,
+   "q": "Rust is mainly:",
+   "options": [
+    "iron(II) chloride",
+    "iron carbonate",
+    "iron sulfide",
+    "hydrated iron(III) oxide"
+   ],
+   "answer": 3,
+   "explain": "Standard chemistry fact."
+  },
+  {
+   "id": "CHEM-0080",
+   "topic": "Acids and bases",
+   "difficulty": 2,
+   "q": "A buffer solution resists changes in:",
+   "options": [
+    "temperature",
+    "volume",
+    "pressure",
+    "pH"
+   ],
+   "answer": 3,
+   "explain": "A buffer has a weak acid and its conjugate base."
+  },
+  {
+   "id": "CHEM-0081",
+   "topic": "Gases",
+   "difficulty": 2,
+   "q": "A gas occupies 2 L at 300 K. Its volume at 600 K and constant pressure is:",
+   "options": [
+    "1 L",
+    "302 L",
+    "8 L",
+    "4 L"
+   ],
+   "answer": 3,
+   "explain": "Charles' law: V₁/T₁ = V₂/T₂."
+  },
+  {
+   "id": "CHEM-0082",
+   "topic": "General chemistry",
+   "difficulty": 1,
+   "q": "An element's allotropes differ in:",
+   "options": [
+    "number of protons",
+    "atomic number",
+    "mass number of the nucleus",
+    "structure"
+   ],
+   "answer": 3,
+   "explain": "Standard chemistry fact."
+  },
+  {
+   "id": "CHEM-0083",
+   "topic": "Acids and bases",
+   "difficulty": 2,
+   "q": "Which of these is a weak base?",
+   "options": [
+    "NaOH",
+    "KOH",
+    "NH₃",
+    "Ca(OH)₂"
+   ],
+   "answer": 2,
+   "explain": "Ammonia is only partly ionised in water."
+  },
+  {
+   "id": "CHEM-0084",
+   "topic": "Redox",
+   "difficulty": 2,
+   "q": "What is the oxidation state of Fe in Fe₂O₃?",
+   "options": [
+    "+3",
+    "+2",
+    "+6",
+    "+1"
+   ],
+   "answer": 0,
+   "explain": "Use the rule that the sum of oxidation states equals the charge."
+  },
+  {
+   "id": "CHEM-0085",
+   "topic": "General chemistry",
+   "difficulty": 1,
+   "q": "The boiling point of a liquid is when its vapour pressure equals the:",
+   "options": [
+    "critical pressure",
+    "osmotic pressure",
+    "external pressure",
+    "atmospheric temperature"
+   ],
+   "answer": 2,
+   "explain": "Standard chemistry fact."
+  },
+  {
+   "id": "CHEM-0086",
+   "topic": "Chemical bonding",
+   "difficulty": 2,
+   "q": "The bond angle in a water molecule is about:",
+   "options": [
+    "109.5°",
+    "120°",
+    "180°",
+    "104.5°"
+   ],
+   "answer": 3,
+   "explain": "Lone pair repulsion compresses the angle."
+  },
+  {
+   "id": "CHEM-0087",
+   "topic": "Applied chemistry",
+   "difficulty": 2,
+   "q": "The Solvay process is used to make:",
+   "options": [
+    "sodium hydroxide",
+    "ammonia",
+    "chlorine",
+    "sodium carbonate"
+   ],
+   "answer": 3,
+   "explain": "Standard chemistry fact."
+  },
+  {
+   "id": "CHEM-0088",
+   "topic": "General chemistry",
+   "difficulty": 1,
+   "q": "The compound NH₄Cl is:",
+   "options": [
+    "a covalent gas",
+    "an ionic salt",
+    "a metal",
+    "an organic acid"
+   ],
+   "answer": 1,
+   "explain": "Standard chemistry fact."
+  },
+  {
+   "id": "CHEM-0089",
+   "topic": "Chemical equilibrium",
+   "difficulty": 3,
+   "q": "For N₂O₄ ⇌ 2NO₂ at equilibrium, [NO₂] = 0.4 M and [N₂O₄] = 0.2 M. Find Kc.",
+   "options": [
+    "2",
+    "0.03",
+    "0.5",
+    "0.8"
+   ],
+   "answer": 3,
+   "explain": "Kc = [NO₂]²/[N₂O₄]."
+  },
+  {
+   "id": "CHEM-0090",
+   "topic": "Chemical kinetics",
+   "difficulty": 2,
+   "q": "The unit of the rate constant of a first-order reaction is:",
+   "options": [
+    "mol L⁻¹ s⁻¹",
+    "L mol⁻¹ s⁻¹",
+    "s⁻¹",
+    "mol s⁻¹"
+   ],
+   "answer": 2,
+   "explain": "Rate = k[A], so k has units of time⁻¹."
+  },
+  {
+   "id": "CHEM-0091",
+   "topic": "Chemical bonding",
+   "difficulty": 2,
+   "q": "The shape of a methane molecule is:",
+   "options": [
+    "square planar",
+    "tetrahedral",
+    "trigonal pyramidal",
+    "linear"
+   ],
+   "answer": 1,
+   "explain": "Four bond pairs, bond angle 109.5°."
+  },
+  {
+   "id": "CHEM-0092",
+   "topic": "Redox",
+   "difficulty": 2,
+   "q": "What is the oxidation state of Cr in K₂Cr₂O₇?",
+   "options": [
+    "+3",
+    "+7",
+    "+6",
+    "+2"
+   ],
+   "answer": 2,
+   "explain": "Use the rule that the sum of oxidation states equals the charge."
+  },
+  {
+   "id": "CHEM-0093",
+   "topic": "Stoichiometry",
+   "difficulty": 2,
+   "q": "Using 2Mg + O₂ → 2MgO, how many grams of magnesium oxide form from 120 g of magnesium?",
+   "options": [
+    "120 g",
+    "200 g",
+    "400 g",
+    "160 g"
+   ],
+   "answer": 1,
+   "explain": "Mass ratio from the equation: 24 g gives 40 g."
+  },
+  {
+   "id": "CHEM-0094",
+   "topic": "Gases",
+   "difficulty": 2,
+   "q": "How many moles of gas are in 2.24 L at STP?",
+   "options": [
+    "0.1 mol",
+    "0.2 mol",
+    "2.24 mol",
+    "0.09 mol"
+   ],
+   "answer": 0,
+   "explain": "n = V/22.4."
+  },
+  {
+   "id": "CHEM-0095",
+   "topic": "Chemical bonding",
+   "difficulty": 2,
+   "q": "The hybridisation of carbon in methane is:",
+   "options": [
+    "sp²",
+    "sp",
+    "sp³d",
+    "sp³"
+   ],
+   "answer": 3,
+   "explain": "Four sigma bonds."
+  },
+  {
+   "id": "CHEM-0096",
+   "topic": "General chemistry",
+   "difficulty": 1,
+   "q": "Which state of matter has a definite volume but no definite shape?",
+   "options": [
+    "Liquid",
+    "Solid",
+    "Gas",
+    "Plasma"
+   ],
+   "answer": 0,
+   "explain": "Standard chemistry fact."
+  },
+  {
+   "id": "CHEM-0097",
+   "topic": "Solutions",
+   "difficulty": 2,
+   "q": "100 mL of 3 M solution is diluted to 300 mL. What is the new molarity?",
+   "options": [
+    "9 M",
+    "3.33 M",
+    "1 M",
+    "2 M"
+   ],
+   "answer": 2,
+   "explain": "M₁V₁ = M₂V₂."
+  },
+  {
+   "id": "CHEM-0098",
+   "topic": "Applied chemistry",
+   "difficulty": 2,
+   "q": "Which is the most abundant metal in the Earth's crust?",
+   "options": [
+    "Aluminium",
+    "Iron",
+    "Copper",
+    "Calcium"
+   ],
+   "answer": 0,
+   "explain": "Standard chemistry fact."
+  },
+  {
+   "id": "CHEM-0099",
+   "topic": "Gases",
+   "difficulty": 2,
+   "q": "A gas occupies 3 L at 300 K. Its volume at 450 K and constant pressure is:",
+   "options": [
+    "2 L",
+    "4.5 L",
+    "153 L",
+    "9 L"
+   ],
+   "answer": 1,
+   "explain": "Charles' law: V₁/T₁ = V₂/T₂."
+  },
+  {
+   "id": "CHEM-0100",
+   "topic": "Mole concept",
+   "difficulty": 1,
+   "q": "What is the molar mass of C₆H₁₂O₆? (H = 1, C = 12, N = 14, O = 16, Na = 23, Mg = 24, Al = 27, P = 31, S = 32, Cl = 35.5, K = 39, Ca = 40, Fe = 56, Cu = 63.5)",
+   "options": [
+    "360 g/mol",
+    "90 g/mol",
+    "1800 g/mol",
+    "180 g/mol"
+   ],
+   "answer": 3,
+   "explain": "Add the atomic masses: 180 g/mol."
+  },
+  {
+   "id": "CHEM-0101",
+   "topic": "Atomic structure",
+   "difficulty": 1,
+   "q": "How many neutrons are in an atom of 40Ca (atomic number 20)?",
+   "options": [
+    "40",
+    "20",
+    "10",
+    "200"
+   ],
+   "answer": 1,
+   "explain": "neutrons = mass number - atomic number."
+  },
+  {
+   "id": "CHEM-0102",
+   "topic": "Organic chemistry",
+   "difficulty": 1,
+   "q": "How many carbon atoms does butane have?",
+   "options": [
+    "5",
+    "8",
+    "4",
+    "2"
+   ],
+   "answer": 2,
+   "explain": "The prefix tells the carbon count: 4."
+  },
+  {
+   "id": "CHEM-0103",
+   "topic": "General chemistry",
+   "difficulty": 1,
+   "q": "The formula of sodium sulfate is:",
+   "options": [
+    "NaSO₄",
+    "Na(SO₄)₂",
+    "Na₂SO₄",
+    "Na₂SO₃"
+   ],
+   "answer": 2,
+   "explain": "Standard chemistry fact."
+  },
+  {
+   "id": "CHEM-0104",
+   "topic": "Organic chemistry",
+   "difficulty": 1,
+   "q": "What is the molecular formula of ethane?",
+   "options": [
+    "C2H4",
+    "C2H2",
+    "C3H6",
+    "C2H6"
+   ],
+   "answer": 3,
+   "explain": "Alkanes have the general formula CₙH₂ₙ₊₂."
+  },
+  {
+   "id": "CHEM-0105",
+   "topic": "Chemical kinetics",
+   "difficulty": 3,
+   "q": "The half-life of a first-order reaction:",
+   "options": [
+    "doubles when concentration doubles",
+    "halves when concentration doubles",
+    "depends on volume only",
+    "is independent of the initial concentration"
+   ],
+   "answer": 3,
+   "explain": "t½ = 0.693/k."
+  },
+  {
+   "id": "CHEM-0106",
+   "topic": "Mole concept",
+   "difficulty": 2,
+   "q": "How many moles are present in 8 g of CH₄? (Use standard atomic masses.)",
+   "options": [
+    "5 mol",
+    "1.6 mol",
+    "1 mol",
+    "0.5 mol"
+   ],
+   "answer": 3,
+   "explain": "moles = mass/molar mass = 8/16 = 0.5."
+  },
+  {
+   "id": "CHEM-0107",
+   "topic": "General chemistry",
+   "difficulty": 1,
+   "q": "The SI unit of amount of substance is the:",
+   "options": [
+    "gram",
+    "litre",
+    "kelvin",
+    "mole"
+   ],
+   "answer": 3,
+   "explain": "Standard chemistry fact."
+  },
+  {
+   "id": "CHEM-0108",
+   "topic": "Gases",
+   "difficulty": 2,
+   "q": "A gas occupies 4 L at 200 K. Its volume at 400 K and constant pressure is:",
+   "options": [
+    "2 L",
+    "204 L",
+    "8 L",
+    "16 L"
+   ],
+   "answer": 2,
+   "explain": "Charles' law: V₁/T₁ = V₂/T₂."
+  },
+  {
+   "id": "CHEM-0109",
+   "topic": "Applied chemistry",
+   "difficulty": 2,
+   "q": "The pH of gastric juice is about:",
+   "options": [
+    "5 to 6",
+    "1.5 to 2",
+    "7",
+    "9"
+   ],
+   "answer": 1,
+   "explain": "Standard chemistry fact."
+  },
+  {
+   "id": "CHEM-0110",
+   "topic": "Stoichiometry",
+   "difficulty": 2,
+   "q": "The empirical formula of a compound with 40% C, 6.7% H and 53.3% O by mass is:",
+   "options": [
+    "C₂H₄O",
+    "CH₂O",
+    "CHO",
+    "C₂H₂O₂"
+   ],
+   "answer": 1,
+   "explain": "Mole ratio C : H : O = 3.33 : 6.7 : 3.33 = 1 : 2 : 1."
+  },
+  {
+   "id": "CHEM-0111",
+   "topic": "Acids and bases",
+   "difficulty": 2,
+   "q": "What is the pH of 0.001 M HCl? (strong acid, fully ionised)",
+   "options": [
+    "11",
+    "3",
+    "6",
+    "1.5"
+   ],
+   "answer": 1,
+   "explain": "pH = -log[H⁺] = 3."
+  },
+  {
+   "id": "CHEM-0112",
+   "topic": "Applied chemistry",
+   "difficulty": 2,
+   "q": "Brass is an alloy of:",
+   "options": [
+    "copper and zinc",
+    "copper and tin",
+    "iron and carbon",
+    "lead and tin"
+   ],
+   "answer": 0,
+   "explain": "Standard chemistry fact."
+  },
+  {
+   "id": "CHEM-0113",
+   "topic": "Solutions",
+   "difficulty": 1,
+   "q": "4 mol of solute is dissolved to make 2 L of solution. What is the molarity?",
+   "options": [
+    "2 M",
+    "8 M",
+    "0.5 M",
+    "4 M"
+   ],
+   "answer": 0,
+   "explain": "M = moles ÷ litres."
+  },
+  {
+   "id": "CHEM-0114",
+   "topic": "Periodic table",
+   "difficulty": 2,
+   "q": "Atomic size generally _____ down a group.",
+   "options": [
+    "decreases",
+    "increases",
+    "stays constant",
+    "first increases then decreases"
+   ],
+   "answer": 1,
+   "explain": "Standard periodic-table fact."
+  },
+  {
+   "id": "CHEM-0115",
+   "topic": "Acids and bases",
+   "difficulty": 2,
+   "q": "What is the pH of 0.01 M HCl? (strong acid, fully ionised)",
+   "options": [
+    "12",
+    "2",
+    "4",
+    "1"
+   ],
+   "answer": 1,
+   "explain": "pH = -log[H⁺] = 2."
+  },
+  {
+   "id": "CHEM-0116",
+   "topic": "Gases",
+   "difficulty": 2,
+   "q": "Which of these gases diffuses fastest at the same temperature?",
+   "options": [
+    "Oxygen",
+    "Nitrogen",
+    "Carbon dioxide",
+    "Hydrogen"
+   ],
+   "answer": 3,
+   "explain": "Graham's law: rate ∝ 1/√M, and H₂ is lightest."
+  },
+  {
+   "id": "CHEM-0117",
+   "topic": "Stoichiometry",
+   "difficulty": 2,
+   "q": "Using 2H₂ + O₂ → 2H₂O, how many grams of water form from 8 g of hydrogen?",
+   "options": [
+    "8 g",
+    "144 g",
+    "72 g",
+    "40 g"
+   ],
+   "answer": 2,
+   "explain": "Mass ratio from the equation: 4 g gives 36 g."
+  },
+  {
+   "id": "CHEM-0118",
+   "topic": "Stoichiometry",
+   "difficulty": 2,
+   "q": "Using NaOH + HCl → NaCl + H₂O, how many grams of sodium chloride (with excess HCl) form from 80 g of sodium hydroxide?",
+   "options": [
+    "80 g",
+    "234 g",
+    "117 g",
+    "98.5 g"
+   ],
+   "answer": 2,
+   "explain": "Mass ratio from the equation: 40 g gives 58.5 g."
+  },
+  {
+   "id": "CHEM-0119",
+   "topic": "Atomic structure",
+   "difficulty": 2,
+   "q": "What is the electronic configuration of Ca (Z = 20)?",
+   "options": [
+    "1s² 2s² 2p⁶ 3s² 3p⁶ 4s²",
+    "1s² 2s² 2p⁶ 3s²",
+    "1s² 2s² 2p⁶ 3s² 3p⁶",
+    "1s² 2s² 2p⁶ 3s² 3p⁴"
+   ],
+   "answer": 0,
+   "explain": "Fill orbitals in order of increasing energy (Aufbau principle)."
+  },
+  {
+   "id": "CHEM-0120",
+   "topic": "Organic chemistry",
+   "difficulty": 2,
+   "q": "How many structural isomers does butane have?",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "answer": 0,
+   "explain": "Standard organic chemistry fact."
+  },
+  {
+   "id": "CHEM-0121",
+   "topic": "Gases",
+   "difficulty": 2,
+   "q": "The ideal gas equation is:",
+   "options": [
+    "PV = nRT",
+    "P = nRTV",
+    "V = nRTP",
+    "PT = nRV"
+   ],
+   "answer": 0,
+   "explain": "Standard form."
+  },
+  {
+   "id": "CHEM-0122",
+   "topic": "Acids and bases",
+   "difficulty": 2,
+   "q": "Which of these is a strong acid?",
+   "options": [
+    "CH₃COOH",
+    "HCl",
+    "H₂CO₃",
+    "HF"
+   ],
+   "answer": 1,
+   "explain": "HCl ionises completely in water."
+  },
+  {
+   "id": "CHEM-0123",
+   "topic": "Mole concept",
+   "difficulty": 3,
+   "q": "What is the percentage by mass of Fe in Fe₂O₃? (Use standard atomic masses.)",
+   "options": [
+    "70%",
+    "80%",
+    "60%",
+    "35%"
+   ],
+   "answer": 0,
+   "explain": "% = (mass of element ÷ molar mass) × 100."
+  },
+  {
+   "id": "CHEM-0124",
+   "topic": "Acids and bases",
+   "difficulty": 2,
+   "q": "What is the pH of 0.00001 M HCl? (strong acid, fully ionised)",
+   "options": [
+    "9",
+    "5",
+    "10",
+    "2.5"
+   ],
+   "answer": 1,
+   "explain": "pH = -log[H⁺] = 5."
+  },
+  {
+   "id": "CHEM-0125",
+   "topic": "Periodic table",
+   "difficulty": 2,
+   "q": "How many valence electrons does Na (Z = 11) have?",
+   "options": [
+    "11",
+    "3",
+    "1",
+    "2"
+   ],
+   "answer": 2,
+   "explain": "Count the electrons in the outermost shell."
+  },
+  {
+   "id": "CHEM-0126",
+   "topic": "Applied chemistry",
+   "difficulty": 2,
+   "q": "Which gas turns lime water milky?",
+   "options": [
+    "O₂",
+    "H₂",
+    "CO₂",
+    "N₂"
+   ],
+   "answer": 2,
+   "explain": "Standard chemistry fact."
+  },
+  {
+   "id": "CHEM-0127",
+   "topic": "Stoichiometry",
+   "difficulty": 2,
+   "q": "Using NaOH + HCl → NaCl + H₂O, how many grams of sodium chloride (with excess HCl) form from 200 g of sodium hydroxide?",
+   "options": [
+    "200 g",
+    "585 g",
+    "246.25 g",
+    "292.5 g"
+   ],
+   "answer": 3,
+   "explain": "Mass ratio from the equation: 40 g gives 58.5 g."
+  },
+  {
+   "id": "CHEM-0128",
+   "topic": "Organic chemistry",
+   "difficulty": 1,
+   "q": "What is the molecular formula of pentane?",
+   "options": [
+    "C5H10",
+    "C5H12",
+    "C5H8",
+    "C6H12"
+   ],
+   "answer": 1,
+   "explain": "Alkanes have the general formula CₙH₂ₙ₊₂."
+  },
+  {
+   "id": "CHEM-0129",
+   "topic": "Redox",
+   "difficulty": 2,
+   "q": "What is the oxidation state of S in H₂SO₄?",
+   "options": [
+    "+6",
+    "+4",
+    "+2",
+    "-2"
+   ],
+   "answer": 0,
+   "explain": "Use the rule that the sum of oxidation states equals the charge."
+  },
+  {
+   "id": "CHEM-0130",
+   "topic": "Periodic table",
+   "difficulty": 2,
+   "q": "How many valence electrons does Si (Z = 14) have?",
+   "options": [
+    "4",
+    "14",
+    "6",
+    "8"
+   ],
+   "answer": 0,
+   "explain": "Count the electrons in the outermost shell."
+  },
+  {
+   "id": "CHEM-0131",
+   "topic": "Applied chemistry",
+   "difficulty": 2,
+   "q": "The chemical name of common salt is:",
+   "options": [
+    "sodium carbonate",
+    "potassium chloride",
+    "calcium chloride",
+    "sodium chloride"
+   ],
+   "answer": 3,
+   "explain": "Standard chemistry fact."
+  },
+  {
+   "id": "CHEM-0132",
+   "topic": "Mole concept",
+   "difficulty": 2,
+   "q": "How many moles are present in 34 g of NH₃? (Use standard atomic masses.)",
+   "options": [
+    "20 mol",
+    "1.7 mol",
+    "2 mol",
+    "4 mol"
+   ],
+   "answer": 2,
+   "explain": "moles = mass/molar mass = 34/17 = 2."
+  },
+  {
+   "id": "CHEM-0133",
+   "topic": "Chemical kinetics",
+   "difficulty": 2,
+   "q": "Increasing the temperature increases the rate because:",
+   "options": [
+    "more molecules have energy above the activation energy",
+    "activation energy decreases",
+    "ΔH becomes more negative",
+    "the number of molecules increases"
+   ],
+   "answer": 0,
+   "explain": "Collision theory."
+  },
+  {
+   "id": "CHEM-0134",
+   "topic": "Atomic structure",
+   "difficulty": 2,
+   "q": "Rutherford's gold-foil experiment led to the discovery of the:",
+   "options": [
+    "electron",
+    "nucleus",
+    "neutron",
+    "proton's charge"
+   ],
+   "answer": 1,
+   "explain": "A few alpha particles were deflected by a small, dense, positive nucleus."
+  },
+  {
+   "id": "CHEM-0135",
+   "topic": "Chemical equilibrium",
+   "difficulty": 3,
+   "q": "For N₂O₄ ⇌ 2NO₂ at equilibrium, [NO₂] = 0.6 M and [N₂O₄] = 0.2 M. Find Kc.",
+   "options": [
+    "3",
+    "0.07",
+    "0.33",
+    "1.8"
+   ],
+   "answer": 3,
+   "explain": "Kc = [NO₂]²/[N₂O₄]."
+  },
+  {
+   "id": "CHEM-0136",
+   "topic": "Atomic structure",
+   "difficulty": 3,
+   "q": "The Pauli exclusion principle states that:",
+   "options": [
+    "electrons fill degenerate orbitals singly first",
+    "energy levels fill in order of n + l only",
+    "no two electrons in an atom can have the same four quantum numbers",
+    "electrons are always paired"
+   ],
+   "answer": 2,
+   "explain": "Each orbital holds at most two electrons of opposite spin."
+  },
+  {
+   "id": "CHEM-0137",
+   "topic": "Thermochemistry",
+   "difficulty": 2,
+   "q": "The standard enthalpy of formation of an element in its standard state is:",
+   "options": [
+    "positive",
+    "negative",
+    "one",
+    "zero"
+   ],
+   "answer": 3,
+   "explain": "By definition."
+  },
+  {
+   "id": "CHEM-0138",
+   "topic": "Chemical equilibrium",
+   "difficulty": 3,
+   "q": "For N₂O₄ ⇌ 2NO₂ at equilibrium, [NO₂] = 0.2 M and [N₂O₄] = 0.1 M. Find Kc.",
+   "options": [
+    "0.4",
+    "2",
+    "0",
+    "0.5"
+   ],
+   "answer": 0,
+   "explain": "Kc = [NO₂]²/[N₂O₄]."
+  },
+  {
+   "id": "CHEM-0139",
+   "topic": "Periodic table",
+   "difficulty": 2,
+   "q": "How many valence electrons does Ar (Z = 18) have?",
+   "options": [
+    "18",
+    "10",
+    "8",
+    "16"
+   ],
+   "answer": 2,
+   "explain": "Count the electrons in the outermost shell."
+  },
+  {
+   "id": "CHEM-0140",
+   "topic": "Organic chemistry",
+   "difficulty": 2,
+   "q": "The functional group of alcohols is:",
+   "options": [
+    "-COOH",
+    "-CHO",
+    "-NH₂",
+    "-OH"
+   ],
+   "answer": 3,
+   "explain": "Standard organic chemistry fact."
+  },
+  {
+   "id": "CHEM-0141",
+   "topic": "Chemical bonding",
+   "difficulty": 2,
+   "q": "Which molecule is non-polar?",
+   "options": [
+    "H₂O",
+    "CO₂",
+    "NH₃",
+    "HCl"
+   ],
+   "answer": 1,
+   "explain": "The dipoles cancel in a linear molecule."
+  },
+  {
+   "id": "CHEM-0142",
+   "topic": "General chemistry",
+   "difficulty": 1,
+   "q": "The SI unit of pressure is:",
+   "options": [
+    "atmosphere",
+    "torr",
+    "pascal",
+    "bar"
+   ],
+   "answer": 2,
+   "explain": "Standard chemistry fact."
+  },
+  {
+   "id": "CHEM-0143",
+   "topic": "Applied chemistry",
+   "difficulty": 2,
+   "q": "Ozone layer depletion is caused mainly by:",
+   "options": [
+    "carbon dioxide",
+    "methane",
+    "chlorofluorocarbons (CFCs)",
+    "nitrogen"
+   ],
+   "answer": 2,
+   "explain": "Standard chemistry fact."
+  },
+  {
+   "id": "CHEM-0144",
+   "topic": "Electrochemistry",
+   "difficulty": 3,
+   "q": "E° for Mg²⁺/Mg = -2.37 V and Cu²⁺/Cu (or Cu⁺/Cu) = 0.34 V. What is E°cell for a cell with Mg as anode and Cu as cathode?",
+   "options": [
+    "2.71 V",
+    "2.91 V",
+    "1.35 V",
+    "-2.03 V"
+   ],
+   "answer": 0,
+   "explain": "E°cell = E°cathode - E°anode."
+  },
+  {
+   "id": "CHEM-0145",
+   "topic": "Mole concept",
+   "difficulty": 3,
+   "q": "What is the percentage by mass of S in SO₃? (Use standard atomic masses.)",
+   "options": [
+    "40%",
+    "50%",
+    "30%",
+    "20%"
+   ],
+   "answer": 0,
+   "explain": "% = (mass of element ÷ molar mass) × 100."
+  },
+  {
+   "id": "CHEM-0146",
+   "topic": "Gases",
+   "difficulty": 2,
+   "q": "How many moles of gas are in 67.2 L at STP?",
+   "options": [
+    "3 mol",
+    "6 mol",
+    "67.2 mol",
+    "2.8 mol"
+   ],
+   "answer": 0,
+   "explain": "n = V/22.4."
+  },
+  {
+   "id": "CHEM-0147",
+   "topic": "Chemical bonding",
+   "difficulty": 2,
+   "q": "The hybridisation of carbon in ethyne (C₂H₂) is:",
+   "options": [
+    "sp²",
+    "sp",
+    "sp³",
+    "sp³d"
+   ],
+   "answer": 1,
+   "explain": "Two sigma bonds on each carbon."
+  },
+  {
+   "id": "CHEM-0148",
+   "topic": "Organic chemistry",
+   "difficulty": 2,
+   "q": "The functional group of amines is:",
+   "options": [
+    "-OH",
+    "-NH₂",
+    "-COOH",
+    "-NO₂"
+   ],
+   "answer": 1,
+   "explain": "Standard organic chemistry fact."
+  },
+  {
+   "id": "CHEM-0149",
+   "topic": "Mole concept",
+   "difficulty": 1,
+   "q": "What is the molar mass of CaO? (H = 1, C = 12, N = 14, O = 16, Na = 23, Mg = 24, Al = 27, P = 31, S = 32, Cl = 35.5, K = 39, Ca = 40, Fe = 56, Cu = 63.5)",
+   "options": [
+    "112 g/mol",
+    "28 g/mol",
+    "56 g/mol",
+    "560 g/mol"
+   ],
+   "answer": 2,
+   "explain": "Add the atomic masses: 56 g/mol."
+  },
+  {
+   "id": "CHEM-0150",
+   "topic": "Solutions",
+   "difficulty": 2,
+   "q": "What mass of NaCl is needed to prepare 1 L of 2 M solution? (Molar mass = 58.5 g/mol)",
+   "options": [
+    "117 g",
+    "29.25 g",
+    "58.5 g",
+    "234 g"
+   ],
+   "answer": 0,
+   "explain": "mass = M × V × molar mass."
+  },
+  {
+   "id": "CHEM-0151",
+   "topic": "Mole concept",
+   "difficulty": 2,
+   "q": "What is the mass of 3 moles of H₂O? (Use standard atomic masses.)",
+   "options": [
+    "18 g",
+    "54 g",
+    "64 g",
+    "108 g"
+   ],
+   "answer": 1,
+   "explain": "mass = moles × molar mass = 3 × 18."
+  },
+  {
+   "id": "CHEM-0152",
+   "topic": "Redox",
+   "difficulty": 2,
+   "q": "What is the oxidation state of Cl in HClO₄?",
+   "options": [
+    "+5",
+    "+3",
+    "+7",
+    "-1"
+   ],
+   "answer": 2,
+   "explain": "Use the rule that the sum of oxidation states equals the charge."
+  },
+  {
+   "id": "CHEM-0153",
+   "topic": "Atomic structure",
+   "difficulty": 1,
+   "q": "How many neutrons are in an atom of 16O (atomic number 8)?",
+   "options": [
+    "16",
+    "8",
+    "4",
+    "80"
+   ],
+   "answer": 1,
+   "explain": "neutrons = mass number - atomic number."
+  },
+  {
+   "id": "CHEM-0154",
+   "topic": "Electrochemistry",
+   "difficulty": 2,
+   "q": "In an electrochemical cell, oxidation occurs at the:",
+   "options": [
+    "cathode",
+    "salt bridge",
+    "electrolyte surface only",
+    "anode"
+   ],
+   "answer": 3,
+   "explain": "Anode: oxidation."
+  },
+  {
+   "id": "CHEM-0155",
+   "topic": "Organic chemistry",
+   "difficulty": 2,
+   "q": "The polymer of ethene is:",
+   "options": [
+    "PVC",
+    "nylon",
+    "teflon",
+    "polythene"
+   ],
+   "answer": 3,
+   "explain": "Standard organic chemistry fact."
+  },
+  {
+   "id": "CHEM-0156",
+   "topic": "Chemical kinetics",
+   "difficulty": 2,
+   "q": "A catalyst increases the rate of reaction by:",
+   "options": [
+    "lowering the activation energy",
+    "raising the temperature",
+    "increasing ΔH",
+    "changing the equilibrium constant"
+   ],
+   "answer": 0,
+   "explain": "It gives an alternative pathway."
+  },
+  {
+   "id": "CHEM-0157",
+   "topic": "Stoichiometry",
+   "difficulty": 3,
+   "q": "In 2H₂ + O₂ → 2H₂O, 4 g of H₂ reacts with 16 g of O₂. The limiting reagent is:",
+   "options": [
+    "H₂",
+    "H₂O",
+    "O₂",
+    "neither"
+   ],
+   "answer": 2,
+   "explain": "4 g H₂ needs 32 g O₂ for full reaction, so O₂ runs out first."
+  },
+  {
+   "id": "CHEM-0158",
+   "topic": "Electrochemistry",
+   "difficulty": 3,
+   "q": "The charge needed to deposit 1 mol of copper from Cu²⁺ is:",
+   "options": [
+    "1F",
+    "3F",
+    "0.5F",
+    "2F"
+   ],
+   "answer": 3,
+   "explain": "Cu²⁺ + 2e⁻ → Cu."
+  },
+  {
+   "id": "CHEM-0159",
+   "topic": "Periodic table",
+   "difficulty": 2,
+   "q": "Ionisation energy generally _____ across a period from left to right.",
+   "options": [
+    "decreases",
+    "increases",
+    "stays constant",
+    "first decreases then stays constant"
+   ],
+   "answer": 1,
+   "explain": "Standard periodic-table fact."
+  },
+  {
+   "id": "CHEM-0160",
+   "topic": "General chemistry",
+   "difficulty": 1,
+   "q": "The chemical formula of glucose is:",
+   "options": [
+    "C₁₂H₂₂O₁₁",
+    "C₆H₁₀O₅",
+    "C₆H₁₂O₆",
+    "CH₂O₆"
+   ],
+   "answer": 2,
+   "explain": "Standard chemistry fact."
+  },
+  {
+   "id": "CHEM-0161",
+   "topic": "Atomic structure",
+   "difficulty": 1,
+   "q": "How many neutrons are in an atom of 39K (atomic number 19)?",
+   "options": [
+    "20",
+    "19",
+    "39",
+    "40"
+   ],
+   "answer": 0,
+   "explain": "neutrons = mass number - atomic number."
+  },
+  {
+   "id": "CHEM-0162",
+   "topic": "Acids and bases",
+   "difficulty": 2,
+   "q": "A solution has pH 3. What is its [H⁺]?",
+   "options": [
+    "1 × 10^-11 M",
+    "3 M",
+    "1 × 10^-3 M",
+    "1 × 10^3 M"
+   ],
+   "answer": 2,
+   "explain": "[H⁺] = 10^(-pH)."
+  },
+  {
+   "id": "CHEM-0163",
+   "topic": "Acids and bases",
+   "difficulty": 2,
+   "q": "What is the pH of 0.01 M NaOH at 25 °C?",
+   "options": [
+    "12",
+    "2",
+    "1",
+    "24"
+   ],
+   "answer": 0,
+   "explain": "pOH = 2, so pH = 14 - 2 = 12."
+  },
+  {
+   "id": "CHEM-0164",
+   "topic": "Gases",
+   "difficulty": 2,
+   "q": "How many moles of gas are in 5.6 L at STP?",
+   "options": [
+    "0.25 mol",
+    "0.5 mol",
+    "5.6 mol",
+    "0.23 mol"
+   ],
+   "answer": 0,
+   "explain": "n = V/22.4."
+  },
+  {
+   "id": "CHEM-0165",
+   "topic": "Mole concept",
+   "difficulty": 1,
+   "q": "What is the molar mass of MgO? (H = 1, C = 12, N = 14, O = 16, Na = 23, Mg = 24, Al = 27, P = 31, S = 32, Cl = 35.5, K = 39, Ca = 40, Fe = 56, Cu = 63.5)",
+   "options": [
+    "80 g/mol",
+    "40 g/mol",
+    "20 g/mol",
+    "400 g/mol"
+   ],
+   "answer": 1,
+   "explain": "Add the atomic masses: 40 g/mol."
+  },
+  {
+   "id": "CHEM-0166",
+   "topic": "General chemistry",
+   "difficulty": 1,
+   "q": "A mixture that has the same composition throughout is:",
+   "options": [
+    "heterogeneous",
+    "a compound",
+    "an element",
+    "homogeneous"
+   ],
+   "answer": 3,
+   "explain": "Standard chemistry fact."
+  },
+  {
+   "id": "CHEM-0167",
+   "topic": "Thermochemistry",
+   "difficulty": 2,
+   "q": "An exothermic reaction has:",
+   "options": [
+    "ΔH positive",
+    "ΔH negative",
+    "ΔH zero",
+    "ΔG always positive"
+   ],
+   "answer": 1,
+   "explain": "Heat is released to the surroundings."
+  },
+  {
+   "id": "CHEM-0168",
+   "topic": "Atomic structure",
+   "difficulty": 1,
+   "q": "How many neutrons are in an atom of 27Al (atomic number 13)?",
+   "options": [
+    "13",
+    "27",
+    "28",
+    "14"
+   ],
+   "answer": 3,
+   "explain": "neutrons = mass number - atomic number."
+  },
+  {
+   "id": "CHEM-0169",
+   "topic": "Periodic table",
+   "difficulty": 2,
+   "q": "Which of these is an alkaline earth metal?",
+   "options": [
+    "Sodium",
+    "Aluminium",
+    "Iron",
+    "Calcium"
+   ],
+   "answer": 3,
+   "explain": "Standard periodic-table fact."
+  },
+  {
+   "id": "CHEM-0170",
+   "topic": "General chemistry",
+   "difficulty": 1,
+   "q": "Which colligative property is used to determine molar mass using a freezing point change?",
+   "options": [
+    "Surface tension",
+    "Viscosity",
+    "Depression of freezing point",
+    "Refractive index"
+   ],
+   "answer": 2,
+   "explain": "Standard chemistry fact."
+  },
+  {
+   "id": "CHEM-0171",
+   "topic": "Chemical bonding",
+   "difficulty": 2,
+   "q": "The shape of CO₂ is:",
+   "options": [
+    "bent",
+    "linear",
+    "trigonal planar",
+    "tetrahedral"
+   ],
+   "answer": 1,
+   "explain": "O=C=O, no lone pairs on carbon."
+  },
+  {
+   "id": "CHEM-0172",
+   "topic": "Stoichiometry",
+   "difficulty": 2,
+   "q": "Using 2Mg + O₂ → 2MgO, how many grams of magnesium oxide form from 48 g of magnesium?",
+   "options": [
+    "48 g",
+    "160 g",
+    "64 g",
+    "80 g"
+   ],
+   "answer": 3,
+   "explain": "Mass ratio from the equation: 24 g gives 40 g."
+  },
+  {
+   "id": "CHEM-0173",
+   "topic": "Acids and bases",
+   "difficulty": 2,
+   "q": "The conjugate base of H₂O is:",
+   "options": [
+    "OH⁻",
+    "H₃O⁺",
+    "H₂",
+    "O²⁻"
+   ],
+   "answer": 0,
+   "explain": "Remove one proton from H₂O."
+  },
+  {
+   "id": "CHEM-0174",
+   "topic": "Mole concept",
+   "difficulty": 2,
+   "q": "How many moles are present in 88 g of CO₂? (Use standard atomic masses.)",
+   "options": [
+    "2 mol",
+    "20 mol",
+    "4.4 mol",
+    "4 mol"
+   ],
+   "answer": 0,
+   "explain": "moles = mass/molar mass = 88/44 = 2."
+  },
+  {
+   "id": "CHEM-0175",
+   "topic": "Atomic structure",
+   "difficulty": 2,
+   "q": "What is the electronic configuration of Fe (Z = 26)?",
+   "options": [
+    "1s² 2s² 2p⁶ 3s²",
+    "1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁶",
+    "1s² 2s² 2p⁶ 3s² 3p⁶",
+    "1s² 2s² 2p⁶ 3s² 3p⁴"
+   ],
+   "answer": 1,
+   "explain": "Fill orbitals in order of increasing energy (Aufbau principle)."
+  },
+  {
+   "id": "CHEM-0176",
+   "topic": "Thermochemistry",
+   "difficulty": 3,
+   "q": "Reaction A has ΔH = -100 kJ and the following reaction B has ΔH = -50 kJ. By Hess's law, what is ΔH for A followed by B?",
+   "options": [
+    "-150 kJ",
+    "-50 kJ",
+    "50 kJ",
+    "150 kJ"
+   ],
+   "answer": 0,
+   "explain": "Hess's law: add the enthalpy changes of the steps."
+  },
+  {
+   "id": "CHEM-0177",
+   "topic": "Atomic structure",
+   "difficulty": 1,
+   "q": "How many neutrons are in an atom of 24Mg (atomic number 12)?",
+   "options": [
+    "12",
+    "24",
+    "6",
+    "120"
+   ],
+   "answer": 0,
+   "explain": "neutrons = mass number - atomic number."
+  },
+  {
+   "id": "CHEM-0178",
+   "topic": "Applied chemistry",
+   "difficulty": 2,
+   "q": "The chemical formula of ozone is:",
+   "options": [
+    "O₂",
+    "O",
+    "O₃",
+    "O₄"
+   ],
+   "answer": 2,
+   "explain": "Standard chemistry fact."
+  },
+  {
+   "id": "CHEM-0179",
+   "topic": "Chemical bonding",
+   "difficulty": 2,
+   "q": "A sigma bond is formed by:",
+   "options": [
+    "sideways overlap of p orbitals",
+    "head-on overlap of orbitals",
+    "transfer of electrons",
+    "overlap of d orbitals only"
+   ],
+   "answer": 1,
+   "explain": "Sideways overlap gives a pi bond."
+  },
+  {
+   "id": "CHEM-0180",
+   "topic": "Periodic table",
+   "difficulty": 2,
+   "q": "How many valence electrons does Cl (Z = 17) have?",
+   "options": [
+    "17",
+    "9",
+    "7",
+    "14"
+   ],
+   "answer": 2,
+   "explain": "Count the electrons in the outermost shell."
+  },
+  {
+   "id": "CHEM-0181",
+   "topic": "Solutions",
+   "difficulty": 2,
+   "q": "What mass of NaOH is needed to prepare 1 L of 2 M solution? (Molar mass = 40 g/mol)",
+   "options": [
+    "20 g",
+    "80 g",
+    "40 g",
+    "160 g"
+   ],
+   "answer": 1,
+   "explain": "mass = M × V × molar mass."
+  },
+  {
+   "id": "CHEM-0182",
+   "topic": "Applied chemistry",
+   "difficulty": 2,
+   "q": "Which gas is released when a metal reacts with dilute acid?",
+   "options": [
+    "Hydrogen",
+    "Oxygen",
+    "Carbon dioxide",
+    "Chlorine"
+   ],
+   "answer": 0,
+   "explain": "Standard chemistry fact."
+  },
+  {
+   "id": "CHEM-0183",
+   "topic": "General chemistry",
+   "difficulty": 1,
+   "q": "Osmosis is the movement of solvent through a semi-permeable membrane from:",
+   "options": [
+    "concentrated to dilute solution",
+    "dilute to concentrated solution",
+    "hot to cold",
+    "solid to liquid"
+   ],
+   "answer": 1,
+   "explain": "Standard chemistry fact."
+  },
+  {
+   "id": "CHEM-0184",
+   "topic": "Atomic structure",
+   "difficulty": 2,
+   "q": "What is the electronic configuration of Cl (Z = 17)?",
+   "options": [
+    "1s² 2s² 2p⁶ 3s² 3p⁵",
+    "1s² 2s² 2p⁶ 3s²",
+    "1s² 2s² 2p⁶ 3s² 3p⁶",
+    "1s² 2s² 2p⁶ 3s² 3p⁴"
+   ],
+   "answer": 0,
+   "explain": "Fill orbitals in order of increasing energy (Aufbau principle)."
+  },
+  {
+   "id": "CHEM-0185",
+   "topic": "Mole concept",
+   "difficulty": 2,
+   "q": "How many moles are present in 20 g of NaOH? (Use standard atomic masses.)",
+   "options": [
+    "5 mol",
+    "0.5 mol",
+    "4 mol",
+    "1 mol"
+   ],
+   "answer": 1,
+   "explain": "moles = mass/molar mass = 20/40 = 0.5."
+  },
+  {
+   "id": "CHEM-0186",
+   "topic": "Electrochemistry",
+   "difficulty": 2,
+   "q": "In electrolysis of molten NaCl, chlorine gas forms at the:",
+   "options": [
+    "cathode",
+    "both electrodes",
+    "neither electrode",
+    "anode"
+   ],
+   "answer": 3,
+   "explain": "Cl⁻ is oxidised at the positive anode."
+  },
+  {
+   "id": "CHEM-0187",
+   "topic": "Solutions",
+   "difficulty": 1,
+   "q": "0.5 mol of solute is dissolved to make 0.25 L of solution. What is the molarity?",
+   "options": [
+    "0.12 M",
+    "2 M",
+    "0.5 M",
+    "4 M"
+   ],
+   "answer": 1,
+   "explain": "M = moles ÷ litres."
+  },
+  {
+   "id": "CHEM-0188",
+   "topic": "Redox",
+   "difficulty": 2,
+   "q": "What is the oxidation state of oxygen in H₂O₂?",
+   "options": [
+    "-2",
+    "-1",
+    "0",
+    "+1"
+   ],
+   "answer": 1,
+   "explain": "Use the rule that the sum of oxidation states equals the charge."
+  },
+  {
+   "id": "CHEM-0189",
+   "topic": "Mole concept",
+   "difficulty": 1,
+   "q": "What is the molar mass of CH₄? (H = 1, C = 12, N = 14, O = 16, Na = 23, Mg = 24, Al = 27, P = 31, S = 32, Cl = 35.5, K = 39, Ca = 40, Fe = 56, Cu = 63.5)",
+   "options": [
+    "16 g/mol",
+    "32 g/mol",
+    "8 g/mol",
+    "160 g/mol"
+   ],
+   "answer": 0,
+   "explain": "Add the atomic masses: 16 g/mol."
+  },
+  {
+   "id": "CHEM-0190",
+   "topic": "Chemical bonding",
+   "difficulty": 2,
+   "q": "Which substance has the highest melting point?",
+   "options": [
+    "CH₄",
+    "H₂O",
+    "CO₂",
+    "NaCl"
+   ],
+   "answer": 3,
+   "explain": "Strong ionic lattice."
+  },
+  {
+   "id": "CHEM-0191",
+   "topic": "Thermochemistry",
+   "difficulty": 3,
+   "q": "Reaction A has ΔH = -393 kJ and the following reaction B has ΔH = -283 kJ. By Hess's law, what is ΔH for A followed by B?",
+   "options": [
+    "-676 kJ",
+    "-110 kJ",
+    "110 kJ",
+    "676 kJ"
+   ],
+   "answer": 0,
+   "explain": "Hess's law: add the enthalpy changes of the steps."
+  },
+  {
+   "id": "CHEM-0192",
+   "topic": "Redox",
+   "difficulty": 3,
+   "q": "In Zn + CuSO₄ → ZnSO₄ + Cu, the reducing agent is:",
+   "options": [
+    "Cu",
+    "CuSO₄",
+    "ZnSO₄",
+    "Zn"
+   ],
+   "answer": 3,
+   "explain": "Zn loses electrons and is oxidised."
+  },
+  {
+   "id": "CHEM-0193",
+   "topic": "Solutions",
+   "difficulty": 2,
+   "q": "200 mL of 0.5 M solution is diluted to 500 mL. What is the new molarity?",
+   "options": [
+    "1.25 M",
+    "0.2 M",
+    "0.9 M",
+    "0.4 M"
+   ],
+   "answer": 1,
+   "explain": "M₁V₁ = M₂V₂."
+  },
+  {
+   "id": "CHEM-0194",
+   "topic": "Redox",
+   "difficulty": 2,
+   "q": "What is the oxidation state of C in CH₄?",
+   "options": [
+    "+4",
+    "-4",
+    "0",
+    "+2"
+   ],
+   "answer": 1,
+   "explain": "Use the rule that the sum of oxidation states equals the charge."
+  },
+  {
+   "id": "CHEM-0195",
+   "topic": "Mole concept",
+   "difficulty": 2,
+   "q": "How many molecules are in 0.5 moles of a substance? (Avogadro's number = 6.02 × 10²³)",
+   "options": [
+    "30.1 × 10²³",
+    "3.01 × 10²³",
+    "12.04 × 10²³",
+    "6.52 × 10²³"
+   ],
+   "answer": 1,
+   "explain": "N = n × Nₐ."
+  },
+  {
+   "id": "CHEM-0196",
+   "topic": "Mole concept",
+   "difficulty": 1,
+   "q": "What is the molar mass of CO₂? (H = 1, C = 12, N = 14, O = 16, Na = 23, Mg = 24, Al = 27, P = 31, S = 32, Cl = 35.5, K = 39, Ca = 40, Fe = 56, Cu = 63.5)",
+   "options": [
+    "44 g/mol",
+    "88 g/mol",
+    "22 g/mol",
+    "440 g/mol"
+   ],
+   "answer": 0,
+   "explain": "Add the atomic masses: 44 g/mol."
+  },
+  {
+   "id": "CHEM-0197",
+   "topic": "Electrochemistry",
+   "difficulty": 3,
+   "q": "E° for Zn²⁺/Zn = -0.76 V and Cu²⁺/Cu (or Cu⁺/Cu) = 0.34 V. What is E°cell for a cell with Zn as anode and Cu as cathode?",
+   "options": [
+    "1.30 V",
+    "1.10 V",
+    "0.55 V",
+    "-0.42 V"
+   ],
+   "answer": 1,
+   "explain": "E°cell = E°cathode - E°anode."
+  },
+  {
+   "id": "CHEM-0198",
+   "topic": "Solutions",
+   "difficulty": 2,
+   "q": "What mass of KOH is needed to prepare 1 L of 2 M solution? (Molar mass = 56 g/mol)",
+   "options": [
+    "28 g",
+    "112 g",
+    "56 g",
+    "224 g"
+   ],
+   "answer": 1,
+   "explain": "mass = M × V × molar mass."
+  },
+  {
+   "id": "CHEM-0199",
+   "topic": "Stoichiometry",
+   "difficulty": 2,
+   "q": "Using N₂ + 3H₂ → 2NH₃, how many grams of ammonia form from 56 g of nitrogen?",
+   "options": [
+    "68 g",
+    "56 g",
+    "136 g",
+    "62 g"
+   ],
+   "answer": 0,
+   "explain": "Mass ratio from the equation: 28 g gives 34 g."
+  },
+  {
+   "id": "CHEM-0200",
+   "topic": "General chemistry",
+   "difficulty": 1,
+   "q": "The solubility of most solids in water generally _____ with temperature.",
+   "options": [
+    "decreases",
+    "does not change",
+    "becomes zero",
+    "increases"
+   ],
+   "answer": 3,
+   "explain": "Standard chemistry fact."
+  },
+  {
+   "id": "CHEM-0201",
+   "topic": "Mole concept",
+   "difficulty": 1,
+   "q": "What is the molar mass of Fe₂O₃? (H = 1, C = 12, N = 14, O = 16, Na = 23, Mg = 24, Al = 27, P = 31, S = 32, Cl = 35.5, K = 39, Ca = 40, Fe = 56, Cu = 63.5)",
+   "options": [
+    "320 g/mol",
+    "80 g/mol",
+    "160 g/mol",
+    "1600 g/mol"
+   ],
+   "answer": 2,
+   "explain": "Add the atomic masses: 160 g/mol."
+  },
+  {
+   "id": "CHEM-0202",
+   "topic": "General chemistry",
+   "difficulty": 1,
+   "q": "Chromatography is used to:",
+   "options": [
+    "measure pH",
+    "separate mixtures",
+    "measure mass",
+    "produce gases"
+   ],
+   "answer": 1,
+   "explain": "Standard chemistry fact."
+  },
+  {
+   "id": "CHEM-0203",
+   "topic": "Gases",
+   "difficulty": 2,
+   "q": "At absolute zero, the volume of an ideal gas (by extrapolation) would be:",
+   "options": [
+    "infinite",
+    "1 L",
+    "equal to the molar volume",
+    "zero"
+   ],
+   "answer": 3,
+   "explain": "Charles' law extrapolated."
+  },
+  {
+   "id": "CHEM-0204",
+   "topic": "Redox",
+   "difficulty": 2,
+   "q": "What is the oxidation state of N in HNO₃?",
+   "options": [
+    "+3",
+    "+4",
+    "-3",
+    "+5"
+   ],
+   "answer": 3,
+   "explain": "Use the rule that the sum of oxidation states equals the charge."
+  },
+  {
+   "id": "CHEM-0205",
+   "topic": "Periodic table",
+   "difficulty": 2,
+   "q": "How many valence electrons does Be (Z = 4) have?",
+   "options": [
+    "4",
+    "2",
+    "1",
+    "20"
+   ],
+   "answer": 1,
+   "explain": "Count the electrons in the outermost shell."
+  },
+  {
+   "id": "CHEM-0206",
+   "topic": "Electrochemistry",
+   "difficulty": 3,
+   "q": "E° for Mg²⁺/Mg = -2.37 V and Zn²⁺/Zn (or Zn⁺/Zn) = -0.76 V. What is E°cell for a cell with Mg as anode and Zn as cathode?",
+   "options": [
+    "3.33 V",
+    "1.61 V",
+    "0.81 V",
+    "-3.13 V"
+   ],
+   "answer": 1,
+   "explain": "E°cell = E°cathode - E°anode."
+  },
+  {
+   "id": "CHEM-0207",
+   "topic": "Stoichiometry",
+   "difficulty": 2,
+   "q": "Using CaCO₃ → CaO + CO₂, how many grams of calcium oxide form from 100 g of calcium carbonate?",
+   "options": [
+    "100 g",
+    "112 g",
+    "78 g",
+    "56 g"
+   ],
+   "answer": 3,
+   "explain": "Mass ratio from the equation: 100 g gives 56 g."
+  },
+  {
+   "id": "CHEM-0208",
+   "topic": "Redox",
+   "difficulty": 2,
+   "q": "An oxidising agent:",
+   "options": [
+    "loses electrons",
+    "donates protons",
+    "gains electrons",
+    "is always oxygen"
+   ],
+   "answer": 2,
+   "explain": "It is itself reduced."
+  },
+  {
+   "id": "CHEM-0209",
+   "topic": "Chemical equilibrium",
+   "difficulty": 3,
+   "q": "For N₂O₄ ⇌ 2NO₂ at equilibrium, [NO₂] = 0.3 M and [N₂O₄] = 0.9 M. Find Kc.",
+   "options": [
+    "0.33",
+    "0.1",
+    "0.08",
+    "3"
+   ],
+   "answer": 1,
+   "explain": "Kc = [NO₂]²/[N₂O₄]."
+  },
+  {
+   "id": "CHEM-0210",
+   "topic": "Solutions",
+   "difficulty": 1,
+   "q": "5 mol of solute is dissolved to make 2.5 L of solution. What is the molarity?",
+   "options": [
+    "12.5 M",
+    "0.5 M",
+    "4 M",
+    "2 M"
+   ],
+   "answer": 3,
+   "explain": "M = moles ÷ litres."
+  },
+  {
+   "id": "CHEM-0211",
+   "topic": "Applied chemistry",
+   "difficulty": 2,
+   "q": "The Contact process produces:",
+   "options": [
+    "ammonia",
+    "nitric acid",
+    "hydrochloric acid",
+    "sulfuric acid"
+   ],
+   "answer": 3,
+   "explain": "Standard chemistry fact."
+  },
+  {
+   "id": "CHEM-0212",
+   "topic": "Periodic table",
+   "difficulty": 2,
+   "q": "How many valence electrons does S (Z = 16) have?",
+   "options": [
+    "16",
+    "6",
+    "8",
+    "12"
+   ],
+   "answer": 1,
+   "explain": "Count the electrons in the outermost shell."
+  },
+  {
+   "id": "CHEM-0213",
+   "topic": "Stoichiometry",
+   "difficulty": 2,
+   "q": "Using 2H₂ + O₂ → 2H₂O, how many grams of water form from 4 g of hydrogen?",
+   "options": [
+    "4 g",
+    "72 g",
+    "36 g",
+    "20 g"
+   ],
+   "answer": 2,
+   "explain": "Mass ratio from the equation: 4 g gives 36 g."
+  },
+  {
+   "id": "CHEM-0214",
+   "topic": "Periodic table",
+   "difficulty": 2,
+   "q": "How many valence electrons does N (Z = 7) have?",
+   "options": [
+    "7",
+    "10",
+    "2.5",
+    "5"
+   ],
+   "answer": 3,
+   "explain": "Count the electrons in the outermost shell."
+  },
+  {
+   "id": "CHEM-0215",
+   "topic": "Organic chemistry",
+   "difficulty": 2,
+   "q": "The IUPAC name of CH₃CH₂CH₂OH is:",
+   "options": [
+    "propan-2-ol",
+    "propan-1-ol",
+    "propanal",
+    "propanoic acid"
+   ],
+   "answer": 1,
+   "explain": "Standard organic chemistry fact."
+  },
+  {
+   "id": "CHEM-0216",
+   "topic": "Stoichiometry",
+   "difficulty": 2,
+   "q": "Using N₂ + 3H₂ → 2NH₃, how many grams of ammonia form from 140 g of nitrogen?",
+   "options": [
+    "140 g",
+    "340 g",
+    "155 g",
+    "170 g"
+   ],
+   "answer": 3,
+   "explain": "Mass ratio from the equation: 28 g gives 34 g."
+  },
+  {
+   "id": "CHEM-0217",
+   "topic": "General chemistry",
+   "difficulty": 1,
+   "q": "Adding salt to water makes its boiling point:",
+   "options": [
+    "rise",
+    "fall",
+    "stay the same",
+    "become zero"
+   ],
+   "answer": 0,
+   "explain": "Standard chemistry fact."
+  },
+  {
+   "id": "CHEM-0218",
+   "topic": "Atomic structure",
+   "difficulty": 1,
+   "q": "How many neutrons are in an atom of 63Cu (atomic number 29)?",
+   "options": [
+    "29",
+    "63",
+    "68",
+    "34"
+   ],
+   "answer": 3,
+   "explain": "neutrons = mass number - atomic number."
+  },
+  {
+   "id": "CHEM-0219",
+   "topic": "Gases",
+   "difficulty": 2,
+   "q": "A gas occupies 6 L at 300 K. Its volume at 150 K and constant pressure is:",
+   "options": [
+    "12 L",
+    "3 L",
+    "-144 L",
+    "6 L"
+   ],
+   "answer": 1,
+   "explain": "Charles' law: V₁/T₁ = V₂/T₂."
+  },
+  {
+   "id": "CHEM-0220",
+   "topic": "Periodic table",
+   "difficulty": 2,
+   "q": "Isotopes of an element have the same number of:",
+   "options": [
+    "protons",
+    "neutrons",
+    "mass number",
+    "nucleons"
+   ],
+   "answer": 0,
+   "explain": "Standard periodic-table fact."
+  },
+  {
+   "id": "CHEM-0221",
+   "topic": "Organic chemistry",
+   "difficulty": 2,
+   "q": "Benzene mostly undergoes:",
+   "options": [
+    "electrophilic substitution",
+    "addition reactions easily",
+    "nucleophilic addition",
+    "free radical addition"
+   ],
+   "answer": 0,
+   "explain": "Standard organic chemistry fact."
+  },
+  {
+   "id": "CHEM-0222",
+   "topic": "Atomic structure",
+   "difficulty": 2,
+   "q": "What is the electronic configuration of O (Z = 8)?",
+   "options": [
+    "1s² 2s² 2p⁴",
+    "1s² 2s² 2p⁶ 3s²",
+    "1s² 2s² 2p⁶ 3s² 3p⁶",
+    "1s² 2s² 2p⁶ 3s² 3p⁴"
+   ],
+   "answer": 0,
+   "explain": "Fill orbitals in order of increasing energy (Aufbau principle)."
+  },
+  {
+   "id": "CHEM-0223",
+   "topic": "Atomic structure",
+   "difficulty": 1,
+   "q": "How many neutrons are in an atom of 56Fe (atomic number 26)?",
+   "options": [
+    "26",
+    "56",
+    "60",
+    "30"
+   ],
+   "answer": 3,
+   "explain": "neutrons = mass number - atomic number."
+  },
+  {
+   "id": "CHEM-0224",
+   "topic": "Solutions",
+   "difficulty": 1,
+   "q": "1.5 mol of solute is dissolved to make 3 L of solution. What is the molarity?",
+   "options": [
+    "4.5 M",
+    "2 M",
+    "1 M",
+    "0.5 M"
+   ],
+   "answer": 3,
+   "explain": "M = moles ÷ litres."
+  },
+  {
+   "id": "CHEM-0225",
+   "topic": "Mole concept",
+   "difficulty": 2,
+   "q": "How many molecules are in 5 moles of a substance? (Avogadro's number = 6.02 × 10²³)",
+   "options": [
+    "30.1 × 10²³",
+    "301 × 10²³",
+    "1.2 × 10²³",
+    "11.02 × 10²³"
+   ],
+   "answer": 0,
+   "explain": "N = n × Nₐ."
+  },
+  {
+   "id": "CHEM-0226",
+   "topic": "Mole concept",
+   "difficulty": 2,
+   "q": "How many moles are present in 112 g of KOH? (Use standard atomic masses.)",
+   "options": [
+    "20 mol",
+    "5.6 mol",
+    "2 mol",
+    "4 mol"
+   ],
+   "answer": 2,
+   "explain": "moles = mass/molar mass = 112/56 = 2."
+  },
+  {
+   "id": "CHEM-0227",
+   "topic": "Acids and bases",
+   "difficulty": 2,
+   "q": "A solution has pH 6. What is its [H⁺]?",
+   "options": [
+    "1 × 10^-8 M",
+    "6 M",
+    "1 × 10^-6 M",
+    "1 × 10^6 M"
+   ],
+   "answer": 2,
+   "explain": "[H⁺] = 10^(-pH)."
+  },
+  {
+   "id": "CHEM-0228",
+   "topic": "Redox",
+   "difficulty": 2,
+   "q": "What is the oxidation state of Mn in KMnO₄?",
+   "options": [
+    "+7",
+    "+2",
+    "+4",
+    "+6"
+   ],
+   "answer": 0,
+   "explain": "Use the rule that the sum of oxidation states equals the charge."
+  },
+  {
+   "id": "CHEM-0229",
+   "topic": "Stoichiometry",
+   "difficulty": 2,
+   "q": "Balance: N₂ + H₂ → NH₃. The coefficients are:",
+   "options": [
+    "1, 3, 2",
+    "1, 1, 1",
+    "2, 3, 1",
+    "1, 2, 3"
+   ],
+   "answer": 0,
+   "explain": "N₂ + 3H₂ → 2NH₃."
+  },
+  {
+   "id": "CHEM-0230",
+   "topic": "Applied chemistry",
+   "difficulty": 2,
+   "q": "Bronze is an alloy of:",
+   "options": [
+    "copper and zinc",
+    "iron and nickel",
+    "tin and lead",
+    "copper and tin"
+   ],
+   "answer": 3,
+   "explain": "Standard chemistry fact."
+  },
+  {
+   "id": "CHEM-0231",
+   "topic": "Organic chemistry",
+   "difficulty": 2,
+   "q": "The simplest alkene is:",
+   "options": [
+    "ethene",
+    "methene",
+    "ethyne",
+    "propane"
+   ],
+   "answer": 0,
+   "explain": "Standard organic chemistry fact."
+  },
+  {
+   "id": "CHEM-0232",
+   "topic": "Thermochemistry",
+   "difficulty": 3,
+   "q": "A reaction is spontaneous at all temperatures when:",
+   "options": [
+    "ΔH > 0 and ΔS < 0",
+    "ΔH < 0 and ΔS < 0",
+    "ΔH < 0 and ΔS > 0",
+    "ΔH > 0 and ΔS > 0"
+   ],
+   "answer": 2,
+   "explain": "ΔG = ΔH - TΔS is always negative."
+  },
+  {
+   "id": "CHEM-0233",
+   "topic": "Chemical bonding",
+   "difficulty": 2,
+   "q": "The shape of a water molecule is:",
+   "options": [
+    "linear",
+    "tetrahedral",
+    "trigonal planar",
+    "bent (V-shaped)"
+   ],
+   "answer": 3,
+   "explain": "Two bond pairs and two lone pairs on oxygen."
+  },
+  {
+   "id": "CHEM-0234",
+   "topic": "Acids and bases",
+   "difficulty": 2,
+   "q": "According to Brønsted–Lowry theory, an acid is a:",
+   "options": [
+    "proton acceptor",
+    "proton donor",
+    "electron pair donor",
+    "electron donor"
+   ],
+   "answer": 1,
+   "explain": "Brønsted–Lowry acids donate H⁺."
+  },
+  {
+   "id": "CHEM-0235",
+   "topic": "Chemical bonding",
+   "difficulty": 2,
+   "q": "N₂ has a:",
+   "options": [
+    "double bond",
+    "single bond",
+    "ionic bond",
+    "triple bond"
+   ],
+   "answer": 3,
+   "explain": "N≡N."
+  },
+  {
+   "id": "CHEM-0236",
+   "topic": "Gases",
+   "difficulty": 2,
+   "q": "A gas occupies 5 L at 273 K. Its volume at 546 K and constant pressure is:",
+   "options": [
+    "2.5 L",
+    "10 L",
+    "278 L",
+    "20 L"
+   ],
+   "answer": 1,
+   "explain": "Charles' law: V₁/T₁ = V₂/T₂."
+  },
+  {
+   "id": "CHEM-0237",
+   "topic": "Organic chemistry",
+   "difficulty": 2,
+   "q": "Which of these is a natural polymer?",
+   "options": [
+    "Nylon",
+    "PVC",
+    "Starch",
+    "Teflon"
+   ],
+   "answer": 2,
+   "explain": "Standard organic chemistry fact."
+  },
+  {
+   "id": "CHEM-0238",
+   "topic": "Applied chemistry",
+   "difficulty": 2,
+   "q": "Which gas causes acid rain mainly?",
+   "options": [
+    "N₂",
+    "CO",
+    "H₂",
+    "SO₂"
+   ],
+   "answer": 3,
+   "explain": "Standard chemistry fact."
+  },
+  {
+   "id": "CHEM-0239",
+   "topic": "Chemical equilibrium",
+   "difficulty": 3,
+   "q": "For an exothermic reaction, raising the temperature:",
+   "options": [
+    "shifts equilibrium to the left and lowers Kc",
+    "shifts it right and raises Kc",
+    "shifts it right and lowers Kc",
+    "does not change Kc"
+   ],
+   "answer": 0,
+   "explain": "The system opposes the added heat."
+  },
+  {
+   "id": "CHEM-0240",
+   "topic": "Organic chemistry",
+   "difficulty": 2,
+   "q": "The IUPAC name of CH₃COOH is:",
+   "options": [
+    "methanoic acid",
+    "propanoic acid",
+    "ethanoic acid",
+    "ethanol"
+   ],
+   "answer": 2,
+   "explain": "Standard organic chemistry fact."
+  },
+  {
+   "id": "CHEM-0241",
+   "topic": "Gases",
+   "difficulty": 2,
+   "q": "How many moles of gas are in 44.8 L at STP?",
+   "options": [
+    "2 mol",
+    "4 mol",
+    "44.8 mol",
+    "1.87 mol"
+   ],
+   "answer": 0,
+   "explain": "n = V/22.4."
+  },
+  {
+   "id": "CHEM-0242",
+   "topic": "Chemical bonding",
+   "difficulty": 2,
+   "q": "Graphite conducts electricity because it has:",
+   "options": [
+    "delocalised electrons",
+    "free ions",
+    "metallic bonds",
+    "hydrogen bonds"
+   ],
+   "answer": 0,
+   "explain": "One electron per carbon is free to move between layers."
+  },
+  {
+   "id": "CHEM-0243",
+   "topic": "Applied chemistry",
+   "difficulty": 2,
+   "q": "Limestone is chemically:",
+   "options": [
+    "CaO",
+    "Ca(OH)₂",
+    "CaSO₄",
+    "CaCO₃"
+   ],
+   "answer": 3,
+   "explain": "Standard chemistry fact."
+  },
+  {
+   "id": "CHEM-0244",
+   "topic": "Acids and bases",
+   "difficulty": 2,
+   "q": "What is the pH of 0.0001 M NaOH at 25 °C?",
+   "options": [
+    "4",
+    "10",
+    "1",
+    "20"
+   ],
+   "answer": 1,
+   "explain": "pOH = 4, so pH = 14 - 4 = 10."
+  },
+  {
+   "id": "CHEM-0245",
+   "topic": "Mole concept",
+   "difficulty": 2,
+   "q": "How many molecules are in 0.25 moles of a substance? (Avogadro's number = 6.02 × 10²³)",
+   "options": [
+    "1.5 × 10²³",
+    "15.05 × 10²³",
+    "24.08 × 10²³",
+    "6.27 × 10²³"
+   ],
+   "answer": 0,
+   "explain": "N = n × Nₐ."
+  },
+  {
+   "id": "CHEM-0246",
+   "topic": "Thermochemistry",
+   "difficulty": 3,
+   "q": "Reaction A has ΔH = -200 kJ and the following reaction B has ΔH = 60 kJ. By Hess's law, what is ΔH for A followed by B?",
+   "options": [
+    "-260 kJ",
+    "260 kJ",
+    "-140 kJ",
+    "140 kJ"
+   ],
+   "answer": 2,
+   "explain": "Hess's law: add the enthalpy changes of the steps."
+  },
+  {
+   "id": "CHEM-0247",
+   "topic": "Mole concept",
+   "difficulty": 2,
+   "q": "What is the mass of 3 moles of NH₃? (Use standard atomic masses.)",
+   "options": [
+    "51 g",
+    "17 g",
+    "61 g",
+    "102 g"
+   ],
+   "answer": 0,
+   "explain": "mass = moles × molar mass = 3 × 17."
+  },
+  {
+   "id": "CHEM-0248",
+   "topic": "Atomic structure",
+   "difficulty": 1,
+   "q": "How many neutrons are in an atom of 65Zn (atomic number 30)?",
+   "options": [
+    "30",
+    "65",
+    "70",
+    "35"
+   ],
+   "answer": 3,
+   "explain": "neutrons = mass number - atomic number."
+  },
+  {
+   "id": "CHEM-0249",
+   "topic": "Acids and bases",
+   "difficulty": 2,
+   "q": "Methyl orange is yellow in:",
+   "options": [
+    "basic solution",
+    "strongly acidic solution",
+    "none of these",
+    "concentrated HCl only"
+   ],
+   "answer": 0,
+   "explain": "Methyl orange turns red in acid and yellow in base."
+  },
+  {
+   "id": "CHEM-0250",
+   "topic": "Atomic structure",
+   "difficulty": 1,
+   "q": "How many neutrons are in an atom of 14C (atomic number 6)?",
+   "options": [
+    "8",
+    "6",
+    "14",
+    "16"
+   ],
+   "answer": 0,
+   "explain": "neutrons = mass number - atomic number."
+  },
+  {
+   "id": "CHEM-0251",
+   "topic": "Electrochemistry",
+   "difficulty": 2,
+   "q": "The salt bridge in a galvanic cell:",
+   "options": [
+    "completes the circuit and keeps solutions neutral",
+    "produces the electrons",
+    "is the cathode",
+    "stops the reaction forever"
+   ],
+   "answer": 0,
+   "explain": "It allows ions to move between half-cells."
+  },
+  {
+   "id": "CHEM-0252",
+   "topic": "Thermochemistry",
+   "difficulty": 2,
+   "q": "Bond breaking is:",
+   "options": [
+    "endothermic",
+    "exothermic",
+    "neither",
+    "spontaneous always"
+   ],
+   "answer": 0,
+   "explain": "Energy is needed to break bonds."
+  },
+  {
+   "id": "CHEM-0253",
+   "topic": "Gases",
+   "difficulty": 2,
+   "q": "How many moles of gas are in 22.4 L at STP?",
+   "options": [
+    "2 mol",
+    "1 mol",
+    "22.4 mol",
+    "0.93 mol"
+   ],
+   "answer": 1,
+   "explain": "n = V/22.4."
+  },
+  {
+   "id": "CHEM-0254",
+   "topic": "Stoichiometry",
+   "difficulty": 2,
+   "q": "Using C + O₂ → CO₂, how many grams of carbon dioxide form from 12 g of carbon?",
+   "options": [
+    "44 g",
+    "12 g",
+    "88 g",
+    "28 g"
+   ],
+   "answer": 0,
+   "explain": "Mass ratio from the equation: 12 g gives 44 g."
+  },
+  {
+   "id": "CHEM-0255",
+   "topic": "Chemical equilibrium",
+   "difficulty": 2,
+   "q": "A catalyst at equilibrium:",
+   "options": [
+    "shifts it right",
+    "does not change the equilibrium position",
+    "shifts it left",
+    "changes Kc"
+   ],
+   "answer": 1,
+   "explain": "It speeds up both forward and reverse reactions equally."
+  },
+  {
+   "id": "CHEM-0256",
+   "topic": "Chemical bonding",
+   "difficulty": 2,
+   "q": "The hybridisation of carbon in ethene (C₂H₄) is:",
+   "options": [
+    "sp",
+    "sp³",
+    "sp³d",
+    "sp²"
+   ],
+   "answer": 3,
+   "explain": "Three sigma bonds and one pi bond."
+  },
+  {
+   "id": "CHEM-0257",
+   "topic": "Chemical bonding",
+   "difficulty": 2,
+   "q": "Hydrogen bonding is strongest in:",
+   "options": [
+    "H₂S",
+    "HCl",
+    "CH₄",
+    "H₂O"
+   ],
+   "answer": 3,
+   "explain": "Oxygen is highly electronegative and small."
+  },
+  {
+   "id": "CHEM-0258",
+   "topic": "Gases",
+   "difficulty": 1,
+   "q": "What volume does 3 mol of an ideal gas occupy at STP? (Molar volume = 22.4 L)",
+   "options": [
+    "72 L",
+    "67.2 L",
+    "7.47 L",
+    "70.2 L"
+   ],
+   "answer": 1,
+   "explain": "V = n × 22.4 L at STP."
+  },
+  {
+   "id": "CHEM-0259",
+   "topic": "Solutions",
+   "difficulty": 2,
+   "q": "What mass of HCl is needed to prepare 1 L of 2 M solution? (Molar mass = 36.5 g/mol)",
+   "options": [
+    "18.25 g",
+    "36.5 g",
+    "146 g",
+    "73 g"
+   ],
+   "answer": 3,
+   "explain": "mass = M × V × molar mass."
+  },
+  {
+   "id": "CHEM-0260",
+   "topic": "Gases",
+   "difficulty": 1,
+   "q": "What volume does 4 mol of an ideal gas occupy at STP? (Molar volume = 22.4 L)",
+   "options": [
+    "96 L",
+    "89.6 L",
+    "5.6 L",
+    "93.6 L"
+   ],
+   "answer": 1,
+   "explain": "V = n × 22.4 L at STP."
+  }
+ ]
+}

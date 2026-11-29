@@ -1,0 +1,133 @@
+{
+ "version": 1,
+ "updated": "2026-11-29",
+ "note": "Original practice questions written for MathArena Test Prep. Answers are zero-based option indexes.",
+ "subjects": [
+  {
+   "id": "math",
+   "name": "Maths",
+   "file": "math.json",
+   "count": 260,
+   "topics": [
+    "Algebra",
+    "Binomial theorem",
+    "Calculus",
+    "Complex numbers",
+    "Coordinate geometry",
+    "Geometry",
+    "Interest",
+    "Logarithms and exponents",
+    "Matrices",
+    "Mensuration",
+    "Number series",
+    "Number theory",
+    "Percentages",
+    "Permutations and combinations",
+    "Probability",
+    "Quadratics",
+    "Ratio and proportion",
+    "Sequences and series",
+    "Sets",
+    "Speed, time and work",
+    "Statistics",
+    "Trigonometry",
+    "Word problems"
+   ]
+  },
+  {
+   "id": "cs",
+   "name": "Computer Science",
+   "file": "cs.json",
+   "count": 260,
+   "topics": [
+    "Algorithms",
+    "Bitwise operations",
+    "Computer architecture",
+    "Computer fundamentals and security",
+    "Computer networks",
+    "Data representation",
+    "Data structures",
+    "Databases",
+    "Logic gates",
+    "Number systems",
+    "Operating systems",
+    "Programming and software",
+    "Programming basics",
+    "Recursion"
+   ]
+  },
+  {
+   "id": "physics",
+   "name": "Physics",
+   "file": "physics.json",
+   "count": 260,
+   "topics": [
+    "Capacitance",
+    "Circular motion",
+    "Current electricity",
+    "Electrostatics",
+    "Fluids",
+    "Gas laws",
+    "Gravitation",
+    "Heat and thermodynamics",
+    "Kinematics",
+    "Magnetism",
+    "Modern physics",
+    "Momentum",
+    "Newton's laws",
+    "Optics",
+    "Oscillations",
+    "Projectile motion",
+    "Properties of matter",
+    "Units and measurement",
+    "Waves",
+    "Work, energy and power"
+   ]
+  },
+  {
+   "id": "chemistry",
+   "name": "Chemistry",
+   "file": "chemistry.json",
+   "count": 260,
+   "topics": [
+    "Acids and bases",
+    "Applied chemistry",
+    "Atomic structure",
+    "Chemical bonding",
+    "Chemical equilibrium",
+    "Chemical kinetics",
+    "Electrochemistry",
+    "Gases",
+    "General chemistry",
+    "Mole concept",
+    "Organic chemistry",
+    "Periodic table",
+    "Redox",
+    "Solutions",
+    "Stoichiometry",
+    "Thermochemistry"
+   ]
+  },
+  {
+   "id": "biology",
+   "name": "Biology",
+   "file": "biology.json",
+   "count": 260,
+   "topics": [
+    "Bioenergetics",
+    "Biological molecules",
+    "Biotechnology",
+    "Cell biology",
+    "Cell division",
+    "Diversity of life",
+    "Ecology",
+    "Enzymes",
+    "Evolution",
+    "Genetics",
+    "Human physiology",
+    "Molecular biology",
+    "Plant biology"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3648 @@
+{
+ "subject": "cs",
+ "name": "Computer Science",
+ "version": 1,
+ "count": 260,
+ "questions": [
+  {
+   "id": "CS-0001",
+   "topic": "Programming basics",
+   "difficulty": 2,
+   "q": "How many times does the loop body run?\nfor i in range(8): print(i)",
+   "options": [
+    "7",
+    "8",
+    "9",
+    "16"
+   ],
+   "answer": 1,
+   "explain": "range(8) gives 0 to 7."
+  },
+  {
+   "id": "CS-0002",
+   "topic": "Computer fundamentals and security",
+   "difficulty": 1,
+   "q": "A digital signature is used to ensure:",
+   "options": [
+    "faster downloads",
+    "bigger storage",
+    "authenticity and integrity of a message",
+    "compression of data"
+   ],
+   "answer": 2,
+   "explain": "Standard computer-science fact."
+  },
+  {
+   "id": "CS-0003",
+   "topic": "Recursion",
+   "difficulty": 3,
+   "q": "A function is defined as f(0) = 0, f(1) = 1, f(n) = f(n-1) + f(n-2). What is f(8)?",
+   "options": [
+    "22",
+    "13",
+    "34",
+    "21"
+   ],
+   "answer": 3,
+   "explain": "This is the Fibonacci sequence."
+  },
+  {
+   "id": "CS-0004",
+   "topic": "Computer fundamentals and security",
+   "difficulty": 1,
+   "q": "Which of these is a lossless compression format?",
+   "options": [
+    "JPEG",
+    "MP3",
+    "MPEG",
+    "PNG"
+   ],
+   "answer": 3,
+   "explain": "Standard computer-science fact."
+  },
+  {
+   "id": "CS-0005",
+   "topic": "Number systems",
+   "difficulty": 3,
+   "q": "What is the 8-bit two's complement representation of -64?",
+   "options": [
+    "01000000",
+    "10111111",
+    "11000000",
+    "11000001"
+   ],
+   "answer": 2,
+   "explain": "Invert all bits of the positive number and add 1."
+  },
+  {
+   "id": "CS-0006",
+   "topic": "Logic gates",
+   "difficulty": 1,
+   "q": "What is the output of a NAND gate when A = 0 and B = 1?",
+   "options": [
+    "0",
+    "Undefined",
+    "Depends on the clock",
+    "1"
+   ],
+   "answer": 3,
+   "explain": "NAND truth table."
+  },
+  {
+   "id": "CS-0007",
+   "topic": "Algorithms",
+   "difficulty": 3,
+   "q": "One pass of bubble sort is applied to [9, 4, 6, 3] (ascending). What is the list after the pass?",
+   "options": [
+    "[4, 6, 3, 9]",
+    "[9, 4, 6, 3]",
+    "[3, 4, 6, 9]",
+    "[9, 6, 4, 3]"
+   ],
+   "answer": 0,
+   "explain": "Compare adjacent pairs and swap if out of order; the largest value moves to the end."
+  },
+  {
+   "id": "CS-0008",
+   "topic": "Data representation",
+   "difficulty": 2,
+   "q": "A pixel in a 24-bit colour image uses:",
+   "options": [
+    "3 bytes",
+    "1 byte",
+    "2 bytes",
+    "4 bits"
+   ],
+   "answer": 0,
+   "explain": "8 bits each for red, green and blue."
+  },
+  {
+   "id": "CS-0009",
+   "topic": "Operating systems",
+   "difficulty": 2,
+   "q": "The command line interpreter of an operating system is called the:",
+   "options": [
+    "kernel",
+    "shell",
+    "compiler",
+    "debugger"
+   ],
+   "answer": 1,
+   "explain": "Standard operating-system fact."
+  },
+  {
+   "id": "CS-0010",
+   "topic": "Computer fundamentals and security",
+   "difficulty": 1,
+   "q": "Machine learning is a branch of:",
+   "options": [
+    "networking",
+    "hardware design",
+    "artificial intelligence",
+    "database systems"
+   ],
+   "answer": 2,
+   "explain": "Standard computer-science fact."
+  },
+  {
+   "id": "CS-0011",
+   "topic": "Computer networks",
+   "difficulty": 3,
+   "q": "How many usable host addresses are there in a /26 IPv4 subnet?",
+   "options": [
+    "64",
+    "62",
+    "124",
+    "60"
+   ],
+   "answer": 1,
+   "explain": "2^(32-26) - 2 = 62."
+  },
+  {
+   "id": "CS-0012",
+   "topic": "Operating systems",
+   "difficulty": 2,
+   "q": "Which memory is fastest?",
+   "options": [
+    "Cache",
+    "RAM",
+    "Hard disk",
+    "Registers"
+   ],
+   "answer": 3,
+   "explain": "Standard operating-system fact."
+  },
+  {
+   "id": "CS-0013",
+   "topic": "Computer architecture",
+   "difficulty": 2,
+   "q": "The ALU performs:",
+   "options": [
+    "data storage",
+    "arithmetic and logic operations",
+    "printing",
+    "networking"
+   ],
+   "answer": 1,
+   "explain": "Standard architecture fact."
+  },
+  {
+   "id": "CS-0014",
+   "topic": "Operating systems",
+   "difficulty": 2,
+   "q": "Paging divides memory into:",
+   "options": [
+    "variable-size blocks",
+    "single block",
+    "fixed-size blocks",
+    "only disk blocks"
+   ],
+   "answer": 2,
+   "explain": "Standard operating-system fact."
+  },
+  {
+   "id": "CS-0015",
+   "topic": "Data structures",
+   "difficulty": 2,
+   "q": "Searching for an item in an unsorted array takes:",
+   "options": [
+    "O(n)",
+    "O(1)",
+    "O(log n)",
+    "O(n log n)"
+   ],
+   "answer": 0,
+   "explain": "Standard data-structure fact."
+  },
+  {
+   "id": "CS-0016",
+   "topic": "Programming and software",
+   "difficulty": 2,
+   "q": "Method overriding occurs when:",
+   "options": [
+    "two methods have different names",
+    "a subclass redefines a method of its superclass",
+    "a class has no methods",
+    "a method has no body"
+   ],
+   "answer": 1,
+   "explain": "Standard software fact."
+  },
+  {
+   "id": "CS-0017",
+   "topic": "Algorithms",
+   "difficulty": 3,
+   "q": "One pass of bubble sort is applied to [6, 1, 5, 2] (ascending). What is the list after the pass?",
+   "options": [
+    "[6, 1, 5, 2]",
+    "[1, 5, 2, 6]",
+    "[1, 2, 5, 6]",
+    "[6, 5, 2, 1]"
+   ],
+   "answer": 1,
+   "explain": "Compare adjacent pairs and swap if out of order; the largest value moves to the end."
+  },
+  {
+   "id": "CS-0018",
+   "topic": "Algorithms",
+   "difficulty": 2,
+   "q": "An algorithm that calls itself is:",
+   "options": [
+    "iterative",
+    "greedy",
+    "recursive",
+    "random"
+   ],
+   "answer": 2,
+   "explain": "Standard algorithms fact."
+  },
+  {
+   "id": "CS-0019",
+   "topic": "Operating systems",
+   "difficulty": 2,
+   "q": "Which scheduling algorithm can cause starvation?",
+   "options": [
+    "Round robin",
+    "FCFS",
+    "Priority scheduling",
+    "None of these"
+   ],
+   "answer": 2,
+   "explain": "Standard operating-system fact."
+  },
+  {
+   "id": "CS-0020",
+   "topic": "Data structures",
+   "difficulty": 2,
+   "q": "The maximum number of nodes at level k of a binary tree (root at level 0) is:",
+   "options": [
+    "k²",
+    "2ᵏ",
+    "2k",
+    "k"
+   ],
+   "answer": 1,
+   "explain": "Standard data-structure fact."
+  },
+  {
+   "id": "CS-0021",
+   "topic": "Number systems",
+   "difficulty": 2,
+   "q": "What is the binary sum of 1011 and 110?",
+   "options": [
+    "10010",
+    "10000",
+    "101",
+    "10001"
+   ],
+   "answer": 3,
+   "explain": "Add column by column with carries (1 + 1 = 10)."
+  },
+  {
+   "id": "CS-0022",
+   "topic": "Databases",
+   "difficulty": 2,
+   "q": "Which SQL clause filters rows?",
+   "options": [
+    "ORDER BY",
+    "GROUP BY",
+    "HAVING only",
+    "WHERE"
+   ],
+   "answer": 3,
+   "explain": "Standard database fact."
+  },
+  {
+   "id": "CS-0023",
+   "topic": "Algorithms",
+   "difficulty": 2,
+   "q": "Which sorting algorithm repeatedly selects the minimum element?",
+   "options": [
+    "Selection sort",
+    "Bubble sort",
+    "Merge sort",
+    "Heap sort"
+   ],
+   "answer": 0,
+   "explain": "Standard algorithms fact."
+  },
+  {
+   "id": "CS-0024",
+   "topic": "Data structures",
+   "difficulty": 2,
+   "q": "The time complexity of binary search is:",
+   "options": [
+    "O(n)",
+    "O(1)",
+    "O(log n)",
+    "O(n²)"
+   ],
+   "answer": 2,
+   "explain": "Standard data-structure fact."
+  },
+  {
+   "id": "CS-0025",
+   "topic": "Logic gates",
+   "difficulty": 2,
+   "q": "De Morgan's law states that NOT(A AND B) equals:",
+   "options": [
+    "(NOT A) AND (NOT B)",
+    "A OR B",
+    "(NOT A) OR (NOT B)",
+    "A XOR B"
+   ],
+   "answer": 2,
+   "explain": "The complement of a product is the sum of the complements."
+  },
+  {
+   "id": "CS-0026",
+   "topic": "Algorithms",
+   "difficulty": 2,
+   "q": "The best-case time complexity of insertion sort is:",
+   "options": [
+    "O(n²)",
+    "O(log n)",
+    "O(n)",
+    "O(n log n)"
+   ],
+   "answer": 2,
+   "explain": "Standard algorithms fact."
+  },
+  {
+   "id": "CS-0027",
+   "topic": "Computer fundamentals and security",
+   "difficulty": 1,
+   "q": "Two-factor authentication requires:",
+   "options": [
+    "two different kinds of proof of identity",
+    "two passwords of the same type",
+    "two users",
+    "two devices of the same type"
+   ],
+   "answer": 0,
+   "explain": "Standard computer-science fact."
+  },
+  {
+   "id": "CS-0028",
+   "topic": "Computer fundamentals and security",
+   "difficulty": 1,
+   "q": "SQL injection exploits:",
+   "options": [
+    "unsanitised user input in database queries",
+    "weak Wi-Fi",
+    "outdated monitors",
+    "slow CPUs"
+   ],
+   "answer": 0,
+   "explain": "Standard computer-science fact."
+  },
+  {
+   "id": "CS-0029",
+   "topic": "Computer fundamentals and security",
+   "difficulty": 1,
+   "q": "Encryption using the same key for encryption and decryption is:",
+   "options": [
+    "asymmetric encryption",
+    "symmetric encryption",
+    "hashing",
+    "steganography"
+   ],
+   "answer": 1,
+   "explain": "Standard computer-science fact."
+  },
+  {
+   "id": "CS-0030",
+   "topic": "Data structures",
+   "difficulty": 2,
+   "q": "A linked list node contains data and:",
+   "options": [
+    "the array index",
+    "the heap",
+    "a reference (pointer) to the next node",
+    "the stack pointer"
+   ],
+   "answer": 2,
+   "explain": "Standard data-structure fact."
+  },
+  {
+   "id": "CS-0031",
+   "topic": "Algorithms",
+   "difficulty": 2,
+   "q": "The average-case time complexity of quicksort is:",
+   "options": [
+    "O(n log n)",
+    "O(n²)",
+    "O(n)",
+    "O(log n)"
+   ],
+   "answer": 0,
+   "explain": "Standard algorithms fact."
+  },
+  {
+   "id": "CS-0032",
+   "topic": "Databases",
+   "difficulty": 2,
+   "q": "The SQL keyword to remove duplicate rows from results is:",
+   "options": [
+    "UNIQUE ROWS",
+    "DISTINCT",
+    "REMOVE",
+    "SINGLE"
+   ],
+   "answer": 1,
+   "explain": "Standard database fact."
+  },
+  {
+   "id": "CS-0033",
+   "topic": "Data structures",
+   "difficulty": 2,
+   "q": "A stack starts empty. After these operations, what is at the top? push 5, push 6, pop, pop, push 7",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "7"
+   ],
+   "answer": 3,
+   "explain": "A stack is last-in, first-out (LIFO)."
+  },
+  {
+   "id": "CS-0034",
+   "topic": "Programming and software",
+   "difficulty": 2,
+   "q": "The Python keyword to define a function is:",
+   "options": [
+    "def",
+    "function",
+    "fun",
+    "define"
+   ],
+   "answer": 0,
+   "explain": "Standard software fact."
+  },
+  {
+   "id": "CS-0035",
+   "topic": "Programming basics",
+   "difficulty": 1,
+   "q": "If a = [4, 8, 15, 16, 23] (zero-based indexing), what is a[2]?",
+   "options": [
+    "4",
+    "15",
+    "8",
+    "16"
+   ],
+   "answer": 1,
+   "explain": "Indexing starts at 0."
+  },
+  {
+   "id": "CS-0036",
+   "topic": "Programming and software",
+   "difficulty": 2,
+   "q": "Git is used for:",
+   "options": [
+    "image editing",
+    "version control",
+    "network routing",
+    "data encryption"
+   ],
+   "answer": 1,
+   "explain": "Standard software fact."
+  },
+  {
+   "id": "CS-0037",
+   "topic": "Algorithms",
+   "difficulty": 3,
+   "q": "In the worst case, about how many comparisons does binary search need for 128 sorted items?",
+   "options": [
+    "128",
+    "64",
+    "8",
+    "6"
+   ],
+   "answer": 2,
+   "explain": "log₂ n + 1 comparisons at most."
+  },
+  {
+   "id": "CS-0038",
+   "topic": "Programming basics",
+   "difficulty": 2,
+   "q": "How many times does the loop body run?\nfor i in range(6): print(i)",
+   "options": [
+    "5",
+    "7",
+    "6",
+    "12"
+   ],
+   "answer": 2,
+   "explain": "range(6) gives 0 to 5."
+  },
+  {
+   "id": "CS-0039",
+   "topic": "Databases",
+   "difficulty": 2,
+   "q": "The number of columns in a relation is its:",
+   "options": [
+    "cardinality",
+    "domain",
+    "schema",
+    "degree"
+   ],
+   "answer": 3,
+   "explain": "Standard database fact."
+  },
+  {
+   "id": "CS-0040",
+   "topic": "Logic gates",
+   "difficulty": 2,
+   "q": "A half adder adds two bits and produces:",
+   "options": [
+    "only a sum",
+    "a sum and a borrow",
+    "only a carry",
+    "a sum and a carry"
+   ],
+   "answer": 3,
+   "explain": "Sum = A XOR B, carry = A AND B."
+  },
+  {
+   "id": "CS-0041",
+   "topic": "Programming and software",
+   "difficulty": 2,
+   "q": "An array stores elements in:",
+   "options": [
+    "contiguous memory locations",
+    "random locations",
+    "a linked chain",
+    "the cache only"
+   ],
+   "answer": 0,
+   "explain": "Standard software fact."
+  },
+  {
+   "id": "CS-0042",
+   "topic": "Computer architecture",
+   "difficulty": 2,
+   "q": "Which of these is a secondary storage device?",
+   "options": [
+    "RAM",
+    "Cache",
+    "Register",
+    "SSD"
+   ],
+   "answer": 3,
+   "explain": "Standard architecture fact."
+  },
+  {
+   "id": "CS-0043",
+   "topic": "Computer architecture",
+   "difficulty": 2,
+   "q": "Which unit of the CPU holds the address of the next instruction?",
+   "options": [
+    "Accumulator",
+    "Stack pointer",
+    "Program counter",
+    "Instruction register"
+   ],
+   "answer": 2,
+   "explain": "Standard architecture fact."
+  },
+  {
+   "id": "CS-0044",
+   "topic": "Computer fundamentals and security",
+   "difficulty": 1,
+   "q": "The abbreviation URL stands for:",
+   "options": [
+    "Uniform Resource Locator",
+    "Universal Resource Link",
+    "Uniform Reference Locator",
+    "United Resource Locator"
+   ],
+   "answer": 0,
+   "explain": "Standard computer-science fact."
+  },
+  {
+   "id": "CS-0045",
+   "topic": "Programming basics",
+   "difficulty": 2,
+   "q": "How many times does the loop body run?\nfor i in range(3): print(i)",
+   "options": [
+    "2",
+    "4",
+    "3",
+    "6"
+   ],
+   "answer": 2,
+   "explain": "range(3) gives 0 to 2."
+  },
+  {
+   "id": "CS-0046",
+   "topic": "Recursion",
+   "difficulty": 3,
+   "q": "A function is defined as f(0) = 0, f(1) = 1, f(n) = f(n-1) + f(n-2). What is f(5)?",
+   "options": [
+    "6",
+    "3",
+    "5",
+    "8"
+   ],
+   "answer": 2,
+   "explain": "This is the Fibonacci sequence."
+  },
+  {
+   "id": "CS-0047",
+   "topic": "Computer networks",
+   "difficulty": 2,
+   "q": "The loopback IP address of a computer is:",
+   "options": [
+    "0.0.0.0",
+    "192.168.0.1",
+    "255.255.255.255",
+    "127.0.0.1"
+   ],
+   "answer": 3,
+   "explain": "Standard networking fact."
+  },
+  {
+   "id": "CS-0048",
+   "topic": "Data representation",
+   "difficulty": 2,
+   "q": "What is the ASCII code of 'S'?",
+   "options": [
+    "84",
+    "82",
+    "83",
+    "115"
+   ],
+   "answer": 2,
+   "explain": "A = 65, B = 66 and so on."
+  },
+  {
+   "id": "CS-0049",
+   "topic": "Computer fundamentals and security",
+   "difficulty": 1,
+   "q": "Which of these is an output device?",
+   "options": [
+    "Keyboard",
+    "Mouse",
+    "Scanner",
+    "Printer"
+   ],
+   "answer": 3,
+   "explain": "Standard computer-science fact."
+  },
+  {
+   "id": "CS-0050",
+   "topic": "Logic gates",
+   "difficulty": 2,
+   "q": "Which gate gives output 1 only when both inputs are 1?",
+   "options": [
+    "OR",
+    "XOR",
+    "AND",
+    "NOR"
+   ],
+   "answer": 2,
+   "explain": "Basic AND behaviour."
+  },
+  {
+   "id": "CS-0051",
+   "topic": "Databases",
+   "difficulty": 2,
+   "q": "The number of rows in a relation is its:",
+   "options": [
+    "degree",
+    "attribute",
+    "key",
+    "cardinality"
+   ],
+   "answer": 3,
+   "explain": "Standard database fact."
+  },
+  {
+   "id": "CS-0052",
+   "topic": "Data representation",
+   "difficulty": 2,
+   "q": "What is the ASCII code of 'P'?",
+   "options": [
+    "80",
+    "81",
+    "79",
+    "112"
+   ],
+   "answer": 0,
+   "explain": "A = 65, B = 66 and so on."
+  },
+  {
+   "id": "CS-0053",
+   "topic": "Recursion",
+   "difficulty": 3,
+   "q": "A function is defined as f(0) = 0, f(1) = 1, f(n) = f(n-1) + f(n-2). What is f(7)?",
+   "options": [
+    "13",
+    "14",
+    "8",
+    "21"
+   ],
+   "answer": 0,
+   "explain": "This is the Fibonacci sequence."
+  },
+  {
+   "id": "CS-0054",
+   "topic": "Programming basics",
+   "difficulty": 2,
+   "q": "What is printed by this pseudocode?\nresult = 1\nfor i = 1 to 4: result = result * i\nprint result",
+   "options": [
+    "25",
+    "10",
+    "256",
+    "24"
+   ],
+   "answer": 3,
+   "explain": "This computes 4!."
+  },
+  {
+   "id": "CS-0055",
+   "topic": "Computer architecture",
+   "difficulty": 2,
+   "q": "The fetch-decode-execute cycle is performed by the:",
+   "options": [
+    "CPU",
+    "hard disk",
+    "monitor",
+    "power supply"
+   ],
+   "answer": 0,
+   "explain": "Standard architecture fact."
+  },
+  {
+   "id": "CS-0056",
+   "topic": "Logic gates",
+   "difficulty": 2,
+   "q": "Which gate is called a universal gate?",
+   "options": [
+    "AND",
+    "OR",
+    "XOR",
+    "NAND"
+   ],
+   "answer": 3,
+   "explain": "NAND (and NOR) can build any logic circuit."
+  },
+  {
+   "id": "CS-0057",
+   "topic": "Programming and software",
+   "difficulty": 2,
+   "q": "Black-box testing tests:",
+   "options": [
+    "the internal code structure",
+    "hardware only",
+    "documentation only",
+    "functionality without looking at the code"
+   ],
+   "answer": 3,
+   "explain": "Standard software fact."
+  },
+  {
+   "id": "CS-0058",
+   "topic": "Bitwise operations",
+   "difficulty": 2,
+   "q": "What is 12 << 1 (left shift)?",
+   "options": [
+    "6",
+    "12",
+    "24",
+    "13"
+   ],
+   "answer": 2,
+   "explain": "Each left shift multiplies by 2."
+  },
+  {
+   "id": "CS-0059",
+   "topic": "Algorithms",
+   "difficulty": 2,
+   "q": "An algorithm with complexity O(2ⁿ) is:",
+   "options": [
+    "exponential",
+    "linear",
+    "logarithmic",
+    "quadratic"
+   ],
+   "answer": 0,
+   "explain": "Standard algorithms fact."
+  },
+  {
+   "id": "CS-0060",
+   "topic": "Algorithms",
+   "difficulty": 3,
+   "q": "One pass of bubble sort is applied to [8, 3, 7, 4] (ascending). What is the list after the pass?",
+   "options": [
+    "[8, 3, 7, 4]",
+    "[3, 7, 4, 8]",
+    "[3, 4, 7, 8]",
+    "[8, 7, 4, 3]"
+   ],
+   "answer": 1,
+   "explain": "Compare adjacent pairs and swap if out of order; the largest value moves to the end."
+  },
+  {
+   "id": "CS-0061",
+   "topic": "Computer networks",
+   "difficulty": 2,
+   "q": "Which service normally uses port 22?",
+   "options": [
+    "SSH",
+    "HTTP",
+    "HTTPS",
+    "SMTP"
+   ],
+   "answer": 0,
+   "explain": "Well-known port assignment."
+  },
+  {
+   "id": "CS-0062",
+   "topic": "Logic gates",
+   "difficulty": 1,
+   "q": "What is the output of a XOR gate when A = 0 and B = 1?",
+   "options": [
+    "1",
+    "0",
+    "Undefined",
+    "Depends on the clock"
+   ],
+   "answer": 0,
+   "explain": "XOR truth table."
+  },
+  {
+   "id": "CS-0063",
+   "topic": "Logic gates",
+   "difficulty": 3,
+   "q": "The Boolean expression A·(A' + B) simplifies to:",
+   "options": [
+    "A",
+    "B",
+    "A·B",
+    "A + B"
+   ],
+   "answer": 2,
+   "explain": "A·A' = 0, leaving A·B."
+  },
+  {
+   "id": "CS-0064",
+   "topic": "Bitwise operations",
+   "difficulty": 2,
+   "q": "What is 255 >> 4 (right shift)?",
+   "options": [
+    "15",
+    "4080",
+    "64",
+    "251"
+   ],
+   "answer": 0,
+   "explain": "Each right shift divides by 2 (integer division)."
+  },
+  {
+   "id": "CS-0065",
+   "topic": "Databases",
+   "difficulty": 2,
+   "q": "The SQL function that counts rows is:",
+   "options": [
+    "SUM()",
+    "AVG()",
+    "COUNT()",
+    "MAX()"
+   ],
+   "answer": 2,
+   "explain": "Standard database fact."
+  },
+  {
+   "id": "CS-0066",
+   "topic": "Computer architecture",
+   "difficulty": 2,
+   "q": "Von Neumann architecture stores:",
+   "options": [
+    "instructions and data in separate memories",
+    "instructions and data in the same memory",
+    "only instructions",
+    "only data"
+   ],
+   "answer": 1,
+   "explain": "Standard architecture fact."
+  },
+  {
+   "id": "CS-0067",
+   "topic": "Algorithms",
+   "difficulty": 2,
+   "q": "An algorithm is a:",
+   "options": [
+    "finite sequence of well-defined steps to solve a problem",
+    "programming language",
+    "type of hardware",
+    "type of memory"
+   ],
+   "answer": 0,
+   "explain": "Standard algorithms fact."
+  },
+  {
+   "id": "CS-0068",
+   "topic": "Computer architecture",
+   "difficulty": 2,
+   "q": "An assembler converts:",
+   "options": [
+    "C code to assembly",
+    "assembly language to machine code",
+    "machine code to Java",
+    "HTML to CSS"
+   ],
+   "answer": 1,
+   "explain": "Standard architecture fact."
+  },
+  {
+   "id": "CS-0069",
+   "topic": "Computer architecture",
+   "difficulty": 2,
+   "q": "An interpreter:",
+   "options": [
+    "executes source code line by line",
+    "translates everything at once into an executable",
+    "stores the data",
+    "draws pictures"
+   ],
+   "answer": 0,
+   "explain": "Standard architecture fact."
+  },
+  {
+   "id": "CS-0070",
+   "topic": "Algorithms",
+   "difficulty": 2,
+   "q": "O(1) means:",
+   "options": [
+    "linear time",
+    "constant time",
+    "logarithmic time",
+    "exponential time"
+   ],
+   "answer": 1,
+   "explain": "Standard algorithms fact."
+  },
+  {
+   "id": "CS-0071",
+   "topic": "Programming basics",
+   "difficulty": 1,
+   "q": "What does this print?\nx = 7\nif x % 2 == 0: print('even') else: print('odd')",
+   "options": [
+    "odd",
+    "even",
+    "error",
+    "nothing"
+   ],
+   "answer": 0,
+   "explain": "7 % 2 = 1."
+  },
+  {
+   "id": "CS-0072",
+   "topic": "Recursion",
+   "difficulty": 2,
+   "q": "Every recursive function needs:",
+   "options": [
+    "a global variable",
+    "a base case",
+    "a loop",
+    "a pointer"
+   ],
+   "answer": 1,
+   "explain": "Without it the recursion never stops."
+  },
+  {
+   "id": "CS-0073",
+   "topic": "Number systems",
+   "difficulty": 1,
+   "q": "What is the binary representation of decimal 200?",
+   "options": [
+    "11001001",
+    "11000111",
+    "11001000",
+    "11001010"
+   ],
+   "answer": 2,
+   "explain": "Repeatedly divide 200 by 2 and read the remainders upward."
+  },
+  {
+   "id": "CS-0074",
+   "topic": "Data structures",
+   "difficulty": 2,
+   "q": "A stack starts empty. After these operations, what is at the top? push 1, push 2, push 3, pop",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "answer": 0,
+   "explain": "A stack is last-in, first-out (LIFO)."
+  },
+  {
+   "id": "CS-0075",
+   "topic": "Databases",
+   "difficulty": 2,
+   "q": "SQL stands for:",
+   "options": [
+    "Simple Query Language",
+    "Sequential Query Language",
+    "Structured Query Language",
+    "Standard Question Language"
+   ],
+   "answer": 2,
+   "explain": "Standard database fact."
+  },
+  {
+   "id": "CS-0076",
+   "topic": "Operating systems",
+   "difficulty": 2,
+   "q": "Virtual memory allows:",
+   "options": [
+    "programs larger than physical memory to run",
+    "faster hardware",
+    "unlimited disk space",
+    "internet access"
+   ],
+   "answer": 0,
+   "explain": "Standard operating-system fact."
+  },
+  {
+   "id": "CS-0077",
+   "topic": "Algorithms",
+   "difficulty": 2,
+   "q": "A greedy algorithm:",
+   "options": [
+    "tries all possibilities",
+    "makes the locally best choice at each step",
+    "always uses recursion",
+    "never finishes"
+   ],
+   "answer": 1,
+   "explain": "Standard algorithms fact."
+  },
+  {
+   "id": "CS-0078",
+   "topic": "Computer fundamentals and security",
+   "difficulty": 1,
+   "q": "Which of these is an input device?",
+   "options": [
+    "Monitor",
+    "Scanner",
+    "Printer",
+    "Speaker"
+   ],
+   "answer": 1,
+   "explain": "Standard computer-science fact."
+  },
+  {
+   "id": "CS-0079",
+   "topic": "Algorithms",
+   "difficulty": 2,
+   "q": "The worst-case time complexity of bubble sort is:",
+   "options": [
+    "O(n)",
+    "O(n²)",
+    "O(n log n)",
+    "O(log n)"
+   ],
+   "answer": 1,
+   "explain": "Standard algorithms fact."
+  },
+  {
+   "id": "CS-0080",
+   "topic": "Bitwise operations",
+   "difficulty": 2,
+   "q": "What is the result of 12 & 10 (bitwise AND)?",
+   "options": [
+    "14",
+    "6",
+    "8",
+    "22"
+   ],
+   "answer": 2,
+   "explain": "AND gives 1 only where both bits are 1."
+  },
+  {
+   "id": "CS-0081",
+   "topic": "Computer networks",
+   "difficulty": 2,
+   "q": "UDP is a:",
+   "options": [
+    "connection-oriented protocol",
+    "encryption protocol",
+    "routing protocol",
+    "connectionless protocol"
+   ],
+   "answer": 3,
+   "explain": "Standard networking fact."
+  },
+  {
+   "id": "CS-0082",
+   "topic": "Bitwise operations",
+   "difficulty": 2,
+   "q": "What is the result of 25 | 14 (bitwise OR)?",
+   "options": [
+    "8",
+    "31",
+    "23",
+    "39"
+   ],
+   "answer": 1,
+   "explain": "OR gives 1 where either bit is 1."
+  },
+  {
+   "id": "CS-0083",
+   "topic": "Data structures",
+   "difficulty": 2,
+   "q": "Which data structure is used in breadth-first search?",
+   "options": [
+    "Stack",
+    "Heap",
+    "Tree",
+    "Queue"
+   ],
+   "answer": 3,
+   "explain": "Standard data-structure fact."
+  },
+  {
+   "id": "CS-0084",
+   "topic": "Programming and software",
+   "difficulty": 2,
+   "q": "In Python, which of these is immutable?",
+   "options": [
+    "list",
+    "dictionary",
+    "set",
+    "tuple"
+   ],
+   "answer": 3,
+   "explain": "Standard software fact."
+  },
+  {
+   "id": "CS-0085",
+   "topic": "Bitwise operations",
+   "difficulty": 2,
+   "q": "What is 7 << 3 (left shift)?",
+   "options": [
+    "0",
+    "21",
+    "56",
+    "10"
+   ],
+   "answer": 2,
+   "explain": "Each left shift multiplies by 2."
+  },
+  {
+   "id": "CS-0086",
+   "topic": "Bitwise operations",
+   "difficulty": 2,
+   "q": "What is the result of 21 | 13 (bitwise OR)?",
+   "options": [
+    "5",
+    "24",
+    "29",
+    "34"
+   ],
+   "answer": 2,
+   "explain": "OR gives 1 where either bit is 1."
+  },
+  {
+   "id": "CS-0087",
+   "topic": "Data structures",
+   "difficulty": 2,
+   "q": "The height of a balanced binary tree with n nodes is about:",
+   "options": [
+    "n",
+    "log₂ n",
+    "n²",
+    "√n"
+   ],
+   "answer": 1,
+   "explain": "Standard data-structure fact."
+  },
+  {
+   "id": "CS-0088",
+   "topic": "Programming and software",
+   "difficulty": 2,
+   "q": "Which of these is NOT an object-oriented language?",
+   "options": [
+    "Java",
+    "C++",
+    "C",
+    "Python"
+   ],
+   "answer": 2,
+   "explain": "Standard software fact."
+  },
+  {
+   "id": "CS-0089",
+   "topic": "Operating systems",
+   "difficulty": 2,
+   "q": "A system call is made by:",
+   "options": [
+    "the user to the keyboard",
+    "the CPU to the disk",
+    "a program to request a service from the kernel",
+    "the router to the internet"
+   ],
+   "answer": 2,
+   "explain": "Standard operating-system fact."
+  },
+  {
+   "id": "CS-0090",
+   "topic": "Bitwise operations",
+   "difficulty": 2,
+   "q": "What is 100 >> 2 (right shift)?",
+   "options": [
+    "400",
+    "51",
+    "25",
+    "98"
+   ],
+   "answer": 2,
+   "explain": "Each right shift divides by 2 (integer division)."
+  },
+  {
+   "id": "CS-0091",
+   "topic": "Programming basics",
+   "difficulty": 1,
+   "q": "What does this print?\nx = 10\nif x % 2 == 0: print('even') else: print('odd')",
+   "options": [
+    "odd",
+    "error",
+    "even",
+    "nothing"
+   ],
+   "answer": 2,
+   "explain": "10 % 2 = 0."
+  },
+  {
+   "id": "CS-0092",
+   "topic": "Operating systems",
+   "difficulty": 2,
+   "q": "A process is:",
+   "options": [
+    "a file on disk",
+    "a compiler",
+    "a program in execution",
+    "a type of memory"
+   ],
+   "answer": 2,
+   "explain": "Standard operating-system fact."
+  },
+  {
+   "id": "CS-0093",
+   "topic": "Programming basics",
+   "difficulty": 1,
+   "q": "What is printed by this pseudocode?\nsum = 0\nfor i = 1 to 3: sum = sum + i\nprint sum",
+   "options": [
+    "5",
+    "7",
+    "6",
+    "9"
+   ],
+   "answer": 2,
+   "explain": "1 + 2 + … + 3 = 6."
+  },
+  {
+   "id": "CS-0094",
+   "topic": "Data structures",
+   "difficulty": 2,
+   "q": "Which data structure uses FIFO order?",
+   "options": [
+    "Queue",
+    "Stack",
+    "Tree",
+    "Graph"
+   ],
+   "answer": 0,
+   "explain": "Standard data-structure fact."
+  },
+  {
+   "id": "CS-0095",
+   "topic": "Bitwise operations",
+   "difficulty": 3,
+   "q": "What is the result of 25 ^ 14 (bitwise XOR)?",
+   "options": [
+    "23",
+    "8",
+    "31",
+    "11"
+   ],
+   "answer": 0,
+   "explain": "XOR gives 1 where the bits differ."
+  },
+  {
+   "id": "CS-0096",
+   "topic": "Logic gates",
+   "difficulty": 3,
+   "q": "A full adder has how many inputs?",
+   "options": [
+    "2",
+    "4",
+    "1",
+    "3"
+   ],
+   "answer": 3,
+   "explain": "Two bits plus a carry-in."
+  },
+  {
+   "id": "CS-0097",
+   "topic": "Computer networks",
+   "difficulty": 2,
+   "q": "Which service normally uses port 80?",
+   "options": [
+    "HTTP",
+    "HTTPS",
+    "SMTP",
+    "DNS"
+   ],
+   "answer": 0,
+   "explain": "Well-known port assignment."
+  },
+  {
+   "id": "CS-0098",
+   "topic": "Programming basics",
+   "difficulty": 2,
+   "q": "What is printed by this pseudocode?\nresult = 1\nfor i = 1 to 6: result = result * i\nprint result",
+   "options": [
+    "720",
+    "721",
+    "21",
+    "46656"
+   ],
+   "answer": 0,
+   "explain": "This computes 6!."
+  },
+  {
+   "id": "CS-0099",
+   "topic": "Data structures",
+   "difficulty": 2,
+   "q": "A graph with no cycles that is connected is a:",
+   "options": [
+    "complete graph",
+    "bipartite graph only",
+    "directed graph",
+    "tree"
+   ],
+   "answer": 3,
+   "explain": "Standard data-structure fact."
+  },
+  {
+   "id": "CS-0100",
+   "topic": "Number systems",
+   "difficulty": 1,
+   "q": "What is the binary representation of decimal 150?",
+   "options": [
+    "10010111",
+    "10010110",
+    "10010101",
+    "10011000"
+   ],
+   "answer": 1,
+   "explain": "Repeatedly divide 150 by 2 and read the remainders upward."
+  },
+  {
+   "id": "CS-0101",
+   "topic": "Programming basics",
+   "difficulty": 1,
+   "q": "In most languages, what is 25 % 4?",
+   "options": [
+    "6",
+    "2",
+    "1",
+    "4"
+   ],
+   "answer": 2,
+   "explain": "The remainder after integer division."
+  },
+  {
+   "id": "CS-0102",
+   "topic": "Computer fundamentals and security",
+   "difficulty": 1,
+   "q": "Which of these is an example of open-source software?",
+   "options": [
+    "Windows",
+    "Linux",
+    "macOS",
+    "Adobe Photoshop"
+   ],
+   "answer": 1,
+   "explain": "Standard computer-science fact."
+  },
+  {
+   "id": "CS-0103",
+   "topic": "Data representation",
+   "difficulty": 2,
+   "q": "What is the ASCII code of 'M'?",
+   "options": [
+    "78",
+    "76",
+    "77",
+    "109"
+   ],
+   "answer": 2,
+   "explain": "A = 65, B = 66 and so on."
+  },
+  {
+   "id": "CS-0104",
+   "topic": "Programming basics",
+   "difficulty": 1,
+   "q": "If a = [5, 9, 2, 7] (zero-based indexing), what is a[3]?",
+   "options": [
+    "5",
+    "7",
+    "9",
+    "2"
+   ],
+   "answer": 1,
+   "explain": "Indexing starts at 0."
+  },
+  {
+   "id": "CS-0105",
+   "topic": "Number systems",
+   "difficulty": 2,
+   "q": "What is the hexadecimal representation of decimal 47?",
+   "options": [
+    "2F",
+    "30",
+    "2E",
+    "3F"
+   ],
+   "answer": 0,
+   "explain": "Divide by 16 and read the remainders upward."
+  },
+  {
+   "id": "CS-0106",
+   "topic": "Databases",
+   "difficulty": 2,
+   "q": "ACID stands for:",
+   "options": [
+    "Atomicity, Consistency, Isolation, Durability",
+    "Accuracy, Control, Integrity, Data",
+    "Atomicity, Concurrency, Integrity, Durability",
+    "Access, Consistency, Isolation, Design"
+   ],
+   "answer": 0,
+   "explain": "Standard database fact."
+  },
+  {
+   "id": "CS-0107",
+   "topic": "Computer networks",
+   "difficulty": 2,
+   "q": "The OSI model has how many layers?",
+   "options": [
+    "4",
+    "5",
+    "7",
+    "6"
+   ],
+   "answer": 2,
+   "explain": "Standard networking fact."
+  },
+  {
+   "id": "CS-0108",
+   "topic": "Computer fundamentals and security",
+   "difficulty": 1,
+   "q": "HTTPS provides:",
+   "options": [
+    "faster hardware",
+    "free storage",
+    "encrypted communication",
+    "a new IP address"
+   ],
+   "answer": 2,
+   "explain": "Standard computer-science fact."
+  },
+  {
+   "id": "CS-0109",
+   "topic": "Logic gates",
+   "difficulty": 1,
+   "q": "What is the output of a NAND gate when A = 1 and B = 1?",
+   "options": [
+    "1",
+    "Undefined",
+    "Depends on the clock",
+    "0"
+   ],
+   "answer": 3,
+   "explain": "NAND truth table."
+  },
+  {
+   "id": "CS-0110",
+   "topic": "Computer architecture",
+   "difficulty": 2,
+   "q": "1 GHz means:",
+   "options": [
+    "10⁶ cycles per second",
+    "10⁹ bytes",
+    "10⁹ clock cycles per second",
+    "one cycle per second"
+   ],
+   "answer": 2,
+   "explain": "Standard architecture fact."
+  },
+  {
+   "id": "CS-0111",
+   "topic": "Computer architecture",
+   "difficulty": 2,
+   "q": "Which bus carries the memory address?",
+   "options": [
+    "Data bus",
+    "Control bus",
+    "Power bus",
+    "Address bus"
+   ],
+   "answer": 3,
+   "explain": "Standard architecture fact."
+  },
+  {
+   "id": "CS-0112",
+   "topic": "Databases",
+   "difficulty": 2,
+   "q": "An ER diagram is used to:",
+   "options": [
+    "design hardware",
+    "write code",
+    "model entities and relationships",
+    "plan networks"
+   ],
+   "answer": 2,
+   "explain": "Standard database fact."
+  },
+  {
+   "id": "CS-0113",
+   "topic": "Computer networks",
+   "difficulty": 2,
+   "q": "Which OSI layer is responsible for routing?",
+   "options": [
+    "Transport layer",
+    "Network layer",
+    "Data link layer",
+    "Session layer"
+   ],
+   "answer": 1,
+   "explain": "Standard networking fact."
+  },
+  {
+   "id": "CS-0114",
+   "topic": "Computer architecture",
+   "difficulty": 2,
+   "q": "Moore's law observes that the number of transistors on a chip roughly:",
+   "options": [
+    "doubles about every two years",
+    "halves every year",
+    "stays constant",
+    "increases ten times a year"
+   ],
+   "answer": 0,
+   "explain": "Standard architecture fact."
+  },
+  {
+   "id": "CS-0115",
+   "topic": "Computer architecture",
+   "difficulty": 2,
+   "q": "The unit of CPU speed is:",
+   "options": [
+    "hertz",
+    "byte",
+    "pixel",
+    "watt"
+   ],
+   "answer": 0,
+   "explain": "Standard architecture fact."
+  },
+  {
+   "id": "CS-0116",
+   "topic": "Number systems",
+   "difficulty": 2,
+   "q": "1 kilobyte (KB) in binary notation is:",
+   "options": [
+    "1000 bytes",
+    "1024 bytes",
+    "1024 bits",
+    "100 bytes"
+   ],
+   "answer": 1,
+   "explain": "2¹⁰ bytes."
+  },
+  {
+   "id": "CS-0117",
+   "topic": "Bitwise operations",
+   "difficulty": 2,
+   "q": "What is 40 >> 3 (right shift)?",
+   "options": [
+    "320",
+    "14",
+    "5",
+    "37"
+   ],
+   "answer": 2,
+   "explain": "Each right shift divides by 2 (integer division)."
+  },
+  {
+   "id": "CS-0118",
+   "topic": "Data structures",
+   "difficulty": 2,
+   "q": "A queue starts empty. After these operations, what is at the front? enqueue 4, enqueue 8, enqueue 1, dequeue, dequeue",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "1"
+   ],
+   "answer": 3,
+   "explain": "A queue is first-in, first-out (FIFO)."
+  },
+  {
+   "id": "CS-0119",
+   "topic": "Computer fundamentals and security",
+   "difficulty": 1,
+   "q": "The binary number system uses the digits:",
+   "options": [
+    "0 to 7",
+    "0 to 9",
+    "1 and 2",
+    "0 and 1"
+   ],
+   "answer": 3,
+   "explain": "Standard computer-science fact."
+  },
+  {
+   "id": "CS-0120",
+   "topic": "Algorithms",
+   "difficulty": 3,
+   "q": "In the worst case, about how many comparisons does binary search need for 32 sorted items?",
+   "options": [
+    "32",
+    "6",
+    "16",
+    "4"
+   ],
+   "answer": 1,
+   "explain": "log₂ n + 1 comparisons at most."
+  },
+  {
+   "id": "CS-0121",
+   "topic": "Number systems",
+   "difficulty": 1,
+   "q": "What is the binary representation of decimal 25?",
+   "options": [
+    "11010",
+    "11001",
+    "11000",
+    "11011"
+   ],
+   "answer": 1,
+   "explain": "Repeatedly divide 25 by 2 and read the remainders upward."
+  },
+  {
+   "id": "CS-0122",
+   "topic": "Operating systems",
+   "difficulty": 2,
+   "q": "A semaphore is used for:",
+   "options": [
+    "process synchronisation",
+    "file compression",
+    "printing",
+    "drawing"
+   ],
+   "answer": 0,
+   "explain": "Standard operating-system fact."
+  },
+  {
+   "id": "CS-0123",
+   "topic": "Recursion",
+   "difficulty": 3,
+   "q": "A function is defined as f(0) = 0, f(1) = 1, f(n) = f(n-1) + f(n-2). What is f(4)?",
+   "options": [
+    "3",
+    "4",
+    "2",
+    "5"
+   ],
+   "answer": 0,
+   "explain": "This is the Fibonacci sequence."
+  },
+  {
+   "id": "CS-0124",
+   "topic": "Databases",
+   "difficulty": 2,
+   "q": "Which SQL clause sorts the results?",
+   "options": [
+    "GROUP BY",
+    "WHERE",
+    "ORDER BY",
+    "JOIN"
+   ],
+   "answer": 2,
+   "explain": "Standard database fact."
+  },
+  {
+   "id": "CS-0125",
+   "topic": "Programming and software",
+   "difficulty": 2,
+   "q": "The output of print(2 ** 3) in Python is:",
+   "options": [
+    "6",
+    "9",
+    "8",
+    "5"
+   ],
+   "answer": 2,
+   "explain": "Standard software fact."
+  },
+  {
+   "id": "CS-0126",
+   "topic": "Programming and software",
+   "difficulty": 2,
+   "q": "UML is used to:",
+   "options": [
+    "model software designs",
+    "write assembly code",
+    "design circuits",
+    "manage networks"
+   ],
+   "answer": 0,
+   "explain": "Standard software fact."
+  },
+  {
+   "id": "CS-0127",
+   "topic": "Databases",
+   "difficulty": 2,
+   "q": "Which normal form removes transitive dependencies?",
+   "options": [
+    "First normal form (1NF)",
+    "Second normal form (2NF)",
+    "None of these",
+    "Third normal form (3NF)"
+   ],
+   "answer": 3,
+   "explain": "Standard database fact."
+  },
+  {
+   "id": "CS-0128",
+   "topic": "Algorithms",
+   "difficulty": 2,
+   "q": "Merge sort has a worst-case time complexity of:",
+   "options": [
+    "O(n²)",
+    "O(n)",
+    "O(log n)",
+    "O(n log n)"
+   ],
+   "answer": 3,
+   "explain": "Standard algorithms fact."
+  },
+  {
+   "id": "CS-0129",
+   "topic": "Databases",
+   "difficulty": 2,
+   "q": "Which SQL command retrieves data from a table?",
+   "options": [
+    "SELECT",
+    "INSERT",
+    "UPDATE",
+    "CREATE"
+   ],
+   "answer": 0,
+   "explain": "Standard database fact."
+  },
+  {
+   "id": "CS-0130",
+   "topic": "Databases",
+   "difficulty": 2,
+   "q": "The SQL wildcard that matches any string of characters in LIKE is:",
+   "options": [
+    "%",
+    "_",
+    "*",
+    "#"
+   ],
+   "answer": 0,
+   "explain": "Standard database fact."
+  },
+  {
+   "id": "CS-0131",
+   "topic": "Operating systems",
+   "difficulty": 2,
+   "q": "The kernel is the:",
+   "options": [
+    "hardware part",
+    "word processor",
+    "core part of the operating system",
+    "web browser"
+   ],
+   "answer": 2,
+   "explain": "Standard operating-system fact."
+  },
+  {
+   "id": "CS-0132",
+   "topic": "Programming basics",
+   "difficulty": 1,
+   "q": "What does this print?\nx = 3\nif x % 2 == 0: print('even') else: print('odd')",
+   "options": [
+    "odd",
+    "even",
+    "error",
+    "nothing"
+   ],
+   "answer": 0,
+   "explain": "3 % 2 = 1."
+  },
+  {
+   "id": "CS-0133",
+   "topic": "Computer architecture",
+   "difficulty": 2,
+   "q": "A 32-bit address bus can address up to:",
+   "options": [
+    "32 GB",
+    "4 GB of memory",
+    "1 GB",
+    "64 KB"
+   ],
+   "answer": 1,
+   "explain": "Standard architecture fact."
+  },
+  {
+   "id": "CS-0134",
+   "topic": "Data structures",
+   "difficulty": 2,
+   "q": "Inserting at the beginning of a singly linked list takes:",
+   "options": [
+    "O(n)",
+    "O(log n)",
+    "O(n²)",
+    "O(1)"
+   ],
+   "answer": 3,
+   "explain": "Standard data-structure fact."
+  },
+  {
+   "id": "CS-0135",
+   "topic": "Number systems",
+   "difficulty": 2,
+   "q": "What is the octal representation of decimal 100?",
+   "options": [
+    "145",
+    "143",
+    "154",
+    "144"
+   ],
+   "answer": 3,
+   "explain": "Divide by 8 and read the remainders upward."
+  },
+  {
+   "id": "CS-0136",
+   "topic": "Programming basics",
+   "difficulty": 1,
+   "q": "What is printed by this pseudocode?\nsum = 0\nfor i = 1 to 7: sum = sum + i\nprint sum",
+   "options": [
+    "27",
+    "29",
+    "49",
+    "28"
+   ],
+   "answer": 3,
+   "explain": "1 + 2 + … + 7 = 28."
+  },
+  {
+   "id": "CS-0137",
+   "topic": "Computer networks",
+   "difficulty": 2,
+   "q": "Which service normally uses port 53?",
+   "options": [
+    "HTTP",
+    "HTTPS",
+    "SMTP",
+    "DNS"
+   ],
+   "answer": 3,
+   "explain": "Well-known port assignment."
+  },
+  {
+   "id": "CS-0138",
+   "topic": "Logic gates",
+   "difficulty": 1,
+   "q": "What is the output of a NOR gate when A = 0 and B = 0?",
+   "options": [
+    "1",
+    "0",
+    "Undefined",
+    "Depends on the clock"
+   ],
+   "answer": 0,
+   "explain": "NOR truth table."
+  },
+  {
+   "id": "CS-0139",
+   "topic": "Computer architecture",
+   "difficulty": 2,
+   "q": "RISC stands for:",
+   "options": [
+    "Reduced Instruction Set Computer",
+    "Rapid Instruction Set Computer",
+    "Random Instruction Set Computer",
+    "Reduced Internal Storage Computer"
+   ],
+   "answer": 0,
+   "explain": "Standard architecture fact."
+  },
+  {
+   "id": "CS-0140",
+   "topic": "Number systems",
+   "difficulty": 2,
+   "q": "What is the octal representation of decimal 511?",
+   "options": [
+    "777",
+    "1000",
+    "776",
+    "1007"
+   ],
+   "answer": 0,
+   "explain": "Divide by 8 and read the remainders upward."
+  },
+  {
+   "id": "CS-0141",
+   "topic": "Recursion",
+   "difficulty": 2,
+   "q": "Infinite recursion normally causes:",
+   "options": [
+    "a syntax error",
+    "a compile-time warning only",
+    "faster execution",
+    "a stack overflow"
+   ],
+   "answer": 3,
+   "explain": "Each call uses stack memory."
+  },
+  {
+   "id": "CS-0142",
+   "topic": "Operating systems",
+   "difficulty": 2,
+   "q": "BIOS stands for:",
+   "options": [
+    "Binary Input Output Signal",
+    "Basic Internal Operating System",
+    "Basic Input/Output System",
+    "Base Interface of Software"
+   ],
+   "answer": 2,
+   "explain": "Standard operating-system fact."
+  },
+  {
+   "id": "CS-0143",
+   "topic": "Data structures",
+   "difficulty": 2,
+   "q": "An in-order traversal of a binary search tree gives the keys in:",
+   "options": [
+    "sorted order",
+    "reverse order",
+    "random order",
+    "level order"
+   ],
+   "answer": 0,
+   "explain": "Standard data-structure fact."
+  },
+  {
+   "id": "CS-0144",
+   "topic": "Data representation",
+   "difficulty": 2,
+   "q": "Unicode UTF-8 uses between:",
+   "options": [
+    "exactly 2 bytes",
+    "exactly 4 bytes",
+    "1 and 4 bytes per character",
+    "1 bit"
+   ],
+   "answer": 2,
+   "explain": "A variable-length encoding."
+  },
+  {
+   "id": "CS-0145",
+   "topic": "Logic gates",
+   "difficulty": 3,
+   "q": "The Boolean expression A + A·B simplifies to:",
+   "options": [
+    "B",
+    "A·B",
+    "A",
+    "A + B"
+   ],
+   "answer": 2,
+   "explain": "Absorption law."
+  },
+  {
+   "id": "CS-0146",
+   "topic": "Computer networks",
+   "difficulty": 2,
+   "q": "A MAC address is:",
+   "options": [
+    "a logical address",
+    "a web address",
+    "a port number",
+    "a hardware address of a network card"
+   ],
+   "answer": 3,
+   "explain": "Standard networking fact."
+  },
+  {
+   "id": "CS-0147",
+   "topic": "Computer fundamentals and security",
+   "difficulty": 1,
+   "q": "The Turing test evaluates:",
+   "options": [
+    "processor speed",
+    "memory size",
+    "whether a machine's behaviour is indistinguishable from a human's",
+    "network latency"
+   ],
+   "answer": 2,
+   "explain": "Standard computer-science fact."
+  },
+  {
+   "id": "CS-0148",
+   "topic": "Operating systems",
+   "difficulty": 2,
+   "q": "A deadlock is a situation in which:",
+   "options": [
+    "a process runs too fast",
+    "memory is full of data",
+    "processes wait for each other forever",
+    "the CPU overheats"
+   ],
+   "answer": 2,
+   "explain": "Standard operating-system fact."
+  },
+  {
+   "id": "CS-0149",
+   "topic": "Data representation",
+   "difficulty": 2,
+   "q": "What is the ASCII code of 'Y'?",
+   "options": [
+    "89",
+    "90",
+    "88",
+    "121"
+   ],
+   "answer": 0,
+   "explain": "A = 65, B = 66 and so on."
+  },
+  {
+   "id": "CS-0150",
+   "topic": "Programming and software",
+   "difficulty": 2,
+   "q": "Which of these is a client-side scripting language?",
+   "options": [
+    "PHP",
+    "SQL",
+    "C++",
+    "JavaScript"
+   ],
+   "answer": 3,
+   "explain": "Standard software fact."
+  },
+  {
+   "id": "CS-0151",
+   "topic": "Computer fundamentals and security",
+   "difficulty": 1,
+   "q": "In supervised learning, the training data is:",
+   "options": [
+    "unlabelled",
+    "random noise",
+    "labelled",
+    "only images"
+   ],
+   "answer": 2,
+   "explain": "Standard computer-science fact."
+  },
+  {
+   "id": "CS-0152",
+   "topic": "Operating systems",
+   "difficulty": 2,
+   "q": "Which of these is NOT a necessary condition for deadlock?",
+   "options": [
+    "Preemption",
+    "Mutual exclusion",
+    "Hold and wait",
+    "Circular wait"
+   ],
+   "answer": 0,
+   "explain": "Standard operating-system fact."
+  },
+  {
+   "id": "CS-0153",
+   "topic": "Data representation",
+   "difficulty": 2,
+   "q": "What is the ASCII code of 'A'?",
+   "options": [
+    "65",
+    "66",
+    "64",
+    "97"
+   ],
+   "answer": 0,
+   "explain": "A = 65, B = 66 and so on."
+  },
+  {
+   "id": "CS-0154",
+   "topic": "Number systems",
+   "difficulty": 1,
+   "q": "What is the binary representation of decimal 42?",
+   "options": [
+    "101010",
+    "101011",
+    "101001",
+    "101100"
+   ],
+   "answer": 0,
+   "explain": "Repeatedly divide 42 by 2 and read the remainders upward."
+  },
+  {
+   "id": "CS-0155",
+   "topic": "Number systems",
+   "difficulty": 1,
+   "q": "What is the decimal value of binary 100101?",
+   "options": [
+    "38",
+    "36",
+    "74",
+    "37"
+   ],
+   "answer": 3,
+   "explain": "Add the place values of the 1 bits."
+  },
+  {
+   "id": "CS-0156",
+   "topic": "Logic gates",
+   "difficulty": 1,
+   "q": "What is the output of a OR gate when A = 1 and B = 1?",
+   "options": [
+    "0",
+    "Undefined",
+    "Depends on the clock",
+    "1"
+   ],
+   "answer": 3,
+   "explain": "OR truth table."
+  },
+  {
+   "id": "CS-0157",
+   "topic": "Programming basics",
+   "difficulty": 1,
+   "q": "If a = [1, 3, 5, 7, 9] (zero-based indexing), what is a[4]?",
+   "options": [
+    "1",
+    "3",
+    "9",
+    "5"
+   ],
+   "answer": 2,
+   "explain": "Indexing starts at 0."
+  },
+  {
+   "id": "CS-0158",
+   "topic": "Data structures",
+   "difficulty": 2,
+   "q": "A queue starts empty. After these operations, what is at the front? enqueue 1, enqueue 2, enqueue 3, dequeue",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "answer": 0,
+   "explain": "A queue is first-in, first-out (FIFO)."
+  },
+  {
+   "id": "CS-0159",
+   "topic": "Data representation",
+   "difficulty": 3,
+   "q": "An image of 100 × 100 pixels at 8 bits per pixel needs how many bytes?",
+   "options": [
+    "10,000",
+    "80,000",
+    "1,000",
+    "100,000"
+   ],
+   "answer": 0,
+   "explain": "100 × 100 × 1 byte."
+  },
+  {
+   "id": "CS-0160",
+   "topic": "Operating systems",
+   "difficulty": 2,
+   "q": "Which of these is a function of the file system?",
+   "options": [
+    "Drawing graphics",
+    "Sending email",
+    "Organising and storing files",
+    "Compiling code"
+   ],
+   "answer": 2,
+   "explain": "Standard operating-system fact."
+  },
+  {
+   "id": "CS-0161",
+   "topic": "Bitwise operations",
+   "difficulty": 2,
+   "q": "What is the result of 12 | 10 (bitwise OR)?",
+   "options": [
+    "8",
+    "14",
+    "6",
+    "22"
+   ],
+   "answer": 1,
+   "explain": "OR gives 1 where either bit is 1."
+  },
+  {
+   "id": "CS-0162",
+   "topic": "Data representation",
+   "difficulty": 2,
+   "q": "What is the ASCII code of 'G'?",
+   "options": [
+    "71",
+    "72",
+    "70",
+    "103"
+   ],
+   "answer": 0,
+   "explain": "A = 65, B = 66 and so on."
+  },
+  {
+   "id": "CS-0163",
+   "topic": "Computer networks",
+   "difficulty": 2,
+   "q": "Which service normally uses port 443?",
+   "options": [
+    "HTTP",
+    "SMTP",
+    "HTTPS",
+    "DNS"
+   ],
+   "answer": 2,
+   "explain": "Well-known port assignment."
+  },
+  {
+   "id": "CS-0164",
+   "topic": "Bitwise operations",
+   "difficulty": 2,
+   "q": "What is 3 << 2 (left shift)?",
+   "options": [
+    "12",
+    "0",
+    "6",
+    "5"
+   ],
+   "answer": 0,
+   "explain": "Each left shift multiplies by 2."
+  },
+  {
+   "id": "CS-0165",
+   "topic": "Operating systems",
+   "difficulty": 2,
+   "q": "A thread is:",
+   "options": [
+    "a type of file",
+    "the smallest unit of CPU execution within a process",
+    "a kind of cable",
+    "a database table"
+   ],
+   "answer": 1,
+   "explain": "Standard operating-system fact."
+  },
+  {
+   "id": "CS-0166",
+   "topic": "Number systems",
+   "difficulty": 2,
+   "q": "How many different values can be represented with 16 bits?",
+   "options": [
+    "65535",
+    "131072",
+    "65536",
+    "32768"
+   ],
+   "answer": 2,
+   "explain": "2ⁿ combinations."
+  },
+  {
+   "id": "CS-0167",
+   "topic": "Operating systems",
+   "difficulty": 2,
+   "q": "Booting is the process of:",
+   "options": [
+    "installing a printer",
+    "loading the operating system into memory",
+    "copying files",
+    "compiling code"
+   ],
+   "answer": 1,
+   "explain": "Standard operating-system fact."
+  },
+  {
+   "id": "CS-0168",
+   "topic": "Computer networks",
+   "difficulty": 2,
+   "q": "HTTP stands for:",
+   "options": [
+    "Hypertext Transfer Protocol",
+    "Hypertext Transmission Process",
+    "High Transfer Text Protocol",
+    "Hyperlink Text Transfer Program"
+   ],
+   "answer": 0,
+   "explain": "Standard networking fact."
+  },
+  {
+   "id": "CS-0169",
+   "topic": "Programming and software",
+   "difficulty": 2,
+   "q": "In Python, the output type of 7 / 2 is:",
+   "options": [
+    "int",
+    "float",
+    "str",
+    "bool"
+   ],
+   "answer": 1,
+   "explain": "Standard software fact."
+  },
+  {
+   "id": "CS-0170",
+   "topic": "Programming and software",
+   "difficulty": 2,
+   "q": "In Python, len('hello') returns:",
+   "options": [
+    "4",
+    "5",
+    "6",
+    "hello"
+   ],
+   "answer": 1,
+   "explain": "Standard software fact."
+  },
+  {
+   "id": "CS-0171",
+   "topic": "Databases",
+   "difficulty": 2,
+   "q": "An INNER JOIN returns:",
+   "options": [
+    "all rows from the left table only",
+    "all rows from both tables",
+    "rows that match in both tables",
+    "only unmatched rows"
+   ],
+   "answer": 2,
+   "explain": "Standard database fact."
+  },
+  {
+   "id": "CS-0172",
+   "topic": "Data structures",
+   "difficulty": 2,
+   "q": "Which data structure is best for implementing recursion internally?",
+   "options": [
+    "Stack",
+    "Queue",
+    "Heap",
+    "Hash table"
+   ],
+   "answer": 0,
+   "explain": "Standard data-structure fact."
+  },
+  {
+   "id": "CS-0173",
+   "topic": "Computer architecture",
+   "difficulty": 2,
+   "q": "Pipelining improves:",
+   "options": [
+    "screen resolution",
+    "disk size",
+    "instruction throughput",
+    "battery capacity"
+   ],
+   "answer": 2,
+   "explain": "Standard architecture fact."
+  },
+  {
+   "id": "CS-0174",
+   "topic": "Data representation",
+   "difficulty": 2,
+   "q": "What is the ASCII code of 'V'?",
+   "options": [
+    "87",
+    "85",
+    "86",
+    "118"
+   ],
+   "answer": 2,
+   "explain": "A = 65, B = 66 and so on."
+  },
+  {
+   "id": "CS-0175",
+   "topic": "Logic gates",
+   "difficulty": 1,
+   "q": "What is the output of a XNOR gate when A = 1 and B = 1?",
+   "options": [
+    "0",
+    "1",
+    "Undefined",
+    "Depends on the clock"
+   ],
+   "answer": 1,
+   "explain": "XNOR truth table."
+  },
+  {
+   "id": "CS-0176",
+   "topic": "Recursion",
+   "difficulty": 3,
+   "q": "A function is defined as f(0) = 0, f(1) = 1, f(n) = f(n-1) + f(n-2). What is f(6)?",
+   "options": [
+    "9",
+    "5",
+    "8",
+    "13"
+   ],
+   "answer": 2,
+   "explain": "This is the Fibonacci sequence."
+  },
+  {
+   "id": "CS-0177",
+   "topic": "Databases",
+   "difficulty": 2,
+   "q": "DBMS stands for:",
+   "options": [
+    "Data Backup Management System",
+    "Database Management System",
+    "Database Memory Storage",
+    "Digital Base Management Software"
+   ],
+   "answer": 1,
+   "explain": "Standard database fact."
+  },
+  {
+   "id": "CS-0178",
+   "topic": "Computer networks",
+   "difficulty": 2,
+   "q": "LAN stands for:",
+   "options": [
+    "Local Area Network",
+    "Large Area Network",
+    "Long Access Network",
+    "Linked Area Node"
+   ],
+   "answer": 0,
+   "explain": "Standard networking fact."
+  },
+  {
+   "id": "CS-0179",
+   "topic": "Computer architecture",
+   "difficulty": 2,
+   "q": "Cache memory is located:",
+   "options": [
+    "close to or inside the CPU",
+    "on the hard disk",
+    "inside the monitor",
+    "in the network card"
+   ],
+   "answer": 0,
+   "explain": "Standard architecture fact."
+  },
+  {
+   "id": "CS-0180",
+   "topic": "Databases",
+   "difficulty": 2,
+   "q": "A relation in a relational database is a:",
+   "options": [
+    "row",
+    "table",
+    "column",
+    "key only"
+   ],
+   "answer": 1,
+   "explain": "Standard database fact."
+  },
+  {
+   "id": "CS-0181",
+   "topic": "Databases",
+   "difficulty": 2,
+   "q": "A primary key:",
+   "options": [
+    "can contain duplicates",
+    "uniquely identifies each row",
+    "can be null",
+    "links to another database"
+   ],
+   "answer": 1,
+   "explain": "Standard database fact."
+  },
+  {
+   "id": "CS-0182",
+   "topic": "Number systems",
+   "difficulty": 2,
+   "q": "How many different values can be represented with 5 bits?",
+   "options": [
+    "31",
+    "64",
+    "32",
+    "16"
+   ],
+   "answer": 2,
+   "explain": "2ⁿ combinations."
+  },
+  {
+   "id": "CS-0183",
+   "topic": "Computer architecture",
+   "difficulty": 2,
+   "q": "A compiler:",
+   "options": [
+    "executes the source line by line",
+    "translates the whole source code into machine code",
+    "only checks spelling",
+    "connects to the internet"
+   ],
+   "answer": 1,
+   "explain": "Standard architecture fact."
+  },
+  {
+   "id": "CS-0184",
+   "topic": "Data representation",
+   "difficulty": 2,
+   "q": "What is the ASCII code of 'J'?",
+   "options": [
+    "75",
+    "73",
+    "74",
+    "106"
+   ],
+   "answer": 2,
+   "explain": "A = 65, B = 66 and so on."
+  },
+  {
+   "id": "CS-0185",
+   "topic": "Computer fundamentals and security",
+   "difficulty": 1,
+   "q": "The second generation of computers used:",
+   "options": [
+    "vacuum tubes",
+    "transistors",
+    "microprocessors",
+    "artificial intelligence"
+   ],
+   "answer": 1,
+   "explain": "Standard computer-science fact."
+  },
+  {
+   "id": "CS-0186",
+   "topic": "Algorithms",
+   "difficulty": 3,
+   "q": "One pass of bubble sort is applied to [5, 2, 9, 1] (ascending). What is the list after the pass?",
+   "options": [
+    "[5, 2, 9, 1]",
+    "[2, 5, 1, 9]",
+    "[1, 2, 5, 9]",
+    "[9, 5, 2, 1]"
+   ],
+   "answer": 1,
+   "explain": "Compare adjacent pairs and swap if out of order; the largest value moves to the end."
+  },
+  {
+   "id": "CS-0187",
+   "topic": "Operating systems",
+   "difficulty": 2,
+   "q": "The scheduling algorithm that gives each process a fixed time slice is:",
+   "options": [
+    "Round robin",
+    "First come first served",
+    "Shortest job first",
+    "Priority scheduling"
+   ],
+   "answer": 0,
+   "explain": "Standard operating-system fact."
+  },
+  {
+   "id": "CS-0188",
+   "topic": "Logic gates",
+   "difficulty": 1,
+   "q": "What is the output of a NOR gate when A = 0 and B = 1?",
+   "options": [
+    "1",
+    "0",
+    "Undefined",
+    "Depends on the clock"
+   ],
+   "answer": 1,
+   "explain": "NOR truth table."
+  },
+  {
+   "id": "CS-0189",
+   "topic": "Computer architecture",
+   "difficulty": 2,
+   "q": "ROM is:",
+   "options": [
+    "volatile memory",
+    "a register",
+    "non-volatile memory",
+    "a cache only"
+   ],
+   "answer": 2,
+   "explain": "Standard architecture fact."
+  },
+  {
+   "id": "CS-0190",
+   "topic": "Algorithms",
+   "difficulty": 3,
+   "q": "In the worst case, about how many comparisons does binary search need for 64 sorted items?",
+   "options": [
+    "64",
+    "7",
+    "32",
+    "5"
+   ],
+   "answer": 1,
+   "explain": "log₂ n + 1 comparisons at most."
+  },
+  {
+   "id": "CS-0191",
+   "topic": "Computer networks",
+   "difficulty": 2,
+   "q": "An IPv4 address has:",
+   "options": [
+    "32 bits",
+    "64 bits",
+    "128 bits",
+    "16 bits"
+   ],
+   "answer": 0,
+   "explain": "Standard networking fact."
+  },
+  {
+   "id": "CS-0192",
+   "topic": "Computer networks",
+   "difficulty": 3,
+   "q": "How many usable host addresses are there in a /28 IPv4 subnet?",
+   "options": [
+    "14",
+    "16",
+    "28",
+    "12"
+   ],
+   "answer": 0,
+   "explain": "2^(32-28) - 2 = 14."
+  },
+  {
+   "id": "CS-0193",
+   "topic": "Databases",
+   "difficulty": 2,
+   "q": "Which SQL command removes rows?",
+   "options": [
+    "DELETE",
+    "DROP COLUMN only",
+    "TRUNCATE the schema",
+    "REMOVE"
+   ],
+   "answer": 0,
+   "explain": "Standard database fact."
+  },
+  {
+   "id": "CS-0194",
+   "topic": "Programming basics",
+   "difficulty": 1,
+   "q": "What does this print?\nx = 15\nif x % 2 == 0: print('even') else: print('odd')",
+   "options": [
+    "even",
+    "error",
+    "nothing",
+    "odd"
+   ],
+   "answer": 3,
+   "explain": "15 % 2 = 1."
+  },
+  {
+   "id": "CS-0195",
+   "topic": "Databases",
+   "difficulty": 2,
+   "q": "Which SQL command adds new rows?",
+   "options": [
+    "SELECT",
+    "DELETE",
+    "INSERT",
+    "ALTER"
+   ],
+   "answer": 2,
+   "explain": "Standard database fact."
+  },
+  {
+   "id": "CS-0196",
+   "topic": "Programming and software",
+   "difficulty": 2,
+   "q": "The command to save changes to a local Git repository is:",
+   "options": [
+    "git clone",
+    "git push",
+    "git commit",
+    "git init"
+   ],
+   "answer": 2,
+   "explain": "Standard software fact."
+  },
+  {
+   "id": "CS-0197",
+   "topic": "Data representation",
+   "difficulty": 2,
+   "q": "What is the ASCII code of the digit '0'?",
+   "options": [
+    "0",
+    "30",
+    "48",
+    "64"
+   ],
+   "answer": 2,
+   "explain": "Digits start at 48."
+  },
+  {
+   "id": "CS-0198",
+   "topic": "Computer networks",
+   "difficulty": 2,
+   "q": "IP operates at the:",
+   "options": [
+    "transport layer",
+    "network layer",
+    "data link layer",
+    "application layer"
+   ],
+   "answer": 1,
+   "explain": "Standard networking fact."
+  },
+  {
+   "id": "CS-0199",
+   "topic": "Number systems",
+   "difficulty": 2,
+   "q": "What is the decimal value of hexadecimal A5?",
+   "options": [
+    "166",
+    "164",
+    "181",
+    "165"
+   ],
+   "answer": 3,
+   "explain": "Multiply each digit by its power of 16."
+  },
+  {
+   "id": "CS-0200",
+   "topic": "Recursion",
+   "difficulty": 2,
+   "q": "A function is defined as f(1) = 1, f(n) = n × f(n-1). What is f(4)?",
+   "options": [
+    "28",
+    "24",
+    "16",
+    "10"
+   ],
+   "answer": 1,
+   "explain": "This is the factorial."
+  },
+  {
+   "id": "CS-0201",
+   "topic": "Algorithms",
+   "difficulty": 2,
+   "q": "Dijkstra's algorithm finds:",
+   "options": [
+    "the minimum spanning tree",
+    "the shortest path in a weighted graph",
+    "a topological order",
+    "strongly connected components"
+   ],
+   "answer": 1,
+   "explain": "Standard algorithms fact."
+  },
+  {
+   "id": "CS-0202",
+   "topic": "Bitwise operations",
+   "difficulty": 2,
+   "q": "What is 64 >> 4 (right shift)?",
+   "options": [
+    "4",
+    "1024",
+    "17",
+    "60"
+   ],
+   "answer": 0,
+   "explain": "Each right shift divides by 2 (integer division)."
+  },
+  {
+   "id": "CS-0203",
+   "topic": "Computer architecture",
+   "difficulty": 2,
+   "q": "The language directly understood by a computer is:",
+   "options": [
+    "assembly language",
+    "Python",
+    "machine language",
+    "SQL"
+   ],
+   "answer": 2,
+   "explain": "Standard architecture fact."
+  },
+  {
+   "id": "CS-0204",
+   "topic": "Operating systems",
+   "difficulty": 2,
+   "q": "Which memory is volatile?",
+   "options": [
+    "RAM",
+    "ROM",
+    "Hard disk",
+    "SSD"
+   ],
+   "answer": 0,
+   "explain": "Standard operating-system fact."
+  },
+  {
+   "id": "CS-0205",
+   "topic": "Algorithms",
+   "difficulty": 3,
+   "q": "In the worst case, about how many comparisons does binary search need for 1024 sorted items?",
+   "options": [
+    "1024",
+    "512",
+    "11",
+    "9"
+   ],
+   "answer": 2,
+   "explain": "log₂ n + 1 comparisons at most."
+  },
+  {
+   "id": "CS-0206",
+   "topic": "Bitwise operations",
+   "difficulty": 2,
+   "q": "What is 5 << 1 (left shift)?",
+   "options": [
+    "2",
+    "10",
+    "5",
+    "6"
+   ],
+   "answer": 1,
+   "explain": "Each left shift multiplies by 2."
+  },
+  {
+   "id": "CS-0207",
+   "topic": "Recursion",
+   "difficulty": 3,
+   "q": "A function is defined as f(0) = 0, f(1) = 1, f(n) = f(n-1) + f(n-2). What is f(10)?",
+   "options": [
+    "56",
+    "34",
+    "89",
+    "55"
+   ],
+   "answer": 3,
+   "explain": "This is the Fibonacci sequence."
+  },
+  {
+   "id": "CS-0208",
+   "topic": "Data representation",
+   "difficulty": 2,
+   "q": "What is the ASCII code of 'D'?",
+   "options": [
+    "69",
+    "67",
+    "68",
+    "100"
+   ],
+   "answer": 2,
+   "explain": "A = 65, B = 66 and so on."
+  },
+  {
+   "id": "CS-0209",
+   "topic": "Number systems",
+   "difficulty": 2,
+   "q": "What is the decimal value of hexadecimal 3A?",
+   "options": [
+    "59",
+    "57",
+    "58",
+    "74"
+   ],
+   "answer": 2,
+   "explain": "Multiply each digit by its power of 16."
+  },
+  {
+   "id": "CS-0210",
+   "topic": "Number systems",
+   "difficulty": 2,
+   "q": "What is the hexadecimal representation of decimal 200?",
+   "options": [
+    "C9",
+    "C7",
+    "D8",
+    "C8"
+   ],
+   "answer": 3,
+   "explain": "Divide by 16 and read the remainders upward."
+  },
+  {
+   "id": "CS-0211",
+   "topic": "Computer networks",
+   "difficulty": 2,
+   "q": "Which device connects different networks and forwards packets?",
+   "options": [
+    "Hub",
+    "Repeater",
+    "Modem",
+    "Router"
+   ],
+   "answer": 3,
+   "explain": "Standard networking fact."
+  },
+  {
+   "id": "CS-0212",
+   "topic": "Logic gates",
+   "difficulty": 1,
+   "q": "What is the output of a XOR gate when A = 1 and B = 1?",
+   "options": [
+    "0",
+    "1",
+    "Undefined",
+    "Depends on the clock"
+   ],
+   "answer": 0,
+   "explain": "XOR truth table."
+  },
+  {
+   "id": "CS-0213",
+   "topic": "Data structures",
+   "difficulty": 2,
+   "q": "Which data structure uses LIFO order?",
+   "options": [
+    "Queue",
+    "Array",
+    "Linked list only",
+    "Stack"
+   ],
+   "answer": 3,
+   "explain": "Standard data-structure fact."
+  },
+  {
+   "id": "CS-0214",
+   "topic": "Number systems",
+   "difficulty": 2,
+   "q": "What is the hexadecimal representation of decimal 60?",
+   "options": [
+    "3D",
+    "3B",
+    "3C",
+    "4C"
+   ],
+   "answer": 2,
+   "explain": "Divide by 16 and read the remainders upward."
+  },
+  {
+   "id": "CS-0215",
+   "topic": "Logic gates",
+   "difficulty": 2,
+   "q": "A flip-flop can store:",
+   "options": [
+    "one byte",
+    "one word",
+    "one bit",
+    "no data"
+   ],
+   "answer": 2,
+   "explain": "It is the basic memory element."
+  },
+  {
+   "id": "CS-0216",
+   "topic": "Bitwise operations",
+   "difficulty": 2,
+   "q": "What is the result of 255 | 15 (bitwise OR)?",
+   "options": [
+    "255",
+    "15",
+    "240",
+    "270"
+   ],
+   "answer": 0,
+   "explain": "OR gives 1 where either bit is 1."
+  },
+  {
+   "id": "CS-0217",
+   "topic": "Data structures",
+   "difficulty": 2,
+   "q": "A queue starts empty. After these operations, what is at the front? enqueue 5, enqueue 6, dequeue, enqueue 7",
+   "options": [
+    "1",
+    "2",
+    "6",
+    "3"
+   ],
+   "answer": 2,
+   "explain": "A queue is first-in, first-out (FIFO)."
+  },
+  {
+   "id": "CS-0218",
+   "topic": "Logic gates",
+   "difficulty": 1,
+   "q": "What is the output of a XOR gate when A = 0 and B = 0?",
+   "options": [
+    "1",
+    "0",
+    "Undefined",
+    "Depends on the clock"
+   ],
+   "answer": 1,
+   "explain": "XOR truth table."
+  },
+  {
+   "id": "CS-0219",
+   "topic": "Computer architecture",
+   "difficulty": 2,
+   "q": "DMA allows:",
+   "options": [
+    "the CPU to run faster",
+    "devices to transfer data to memory without the CPU",
+    "the user to type faster",
+    "the screen to refresh"
+   ],
+   "answer": 1,
+   "explain": "Standard architecture fact."
+  },
+  {
+   "id": "CS-0220",
+   "topic": "Programming basics",
+   "difficulty": 1,
+   "q": "In most languages, what is 100 % 7?",
+   "options": [
+    "14",
+    "3",
+    "2",
+    "7"
+   ],
+   "answer": 2,
+   "explain": "The remainder after integer division."
+  },
+  {
+   "id": "CS-0221",
+   "topic": "Programming basics",
+   "difficulty": 1,
+   "q": "If a = [10, 20, 30, 40] (zero-based indexing), what is a[0]?",
+   "options": [
+    "10",
+    "20",
+    "30",
+    "40"
+   ],
+   "answer": 0,
+   "explain": "Indexing starts at 0."
+  },
+  {
+   "id": "CS-0222",
+   "topic": "Programming and software",
+   "difficulty": 2,
+   "q": "In most languages the operator == is used to:",
+   "options": [
+    "assign a value",
+    "add two values",
+    "declare a variable",
+    "compare two values for equality"
+   ],
+   "answer": 3,
+   "explain": "Standard software fact."
+  },
+  {
+   "id": "CS-0223",
+   "topic": "Data structures",
+   "difficulty": 2,
+   "q": "A stack starts empty. After these operations, what is at the top? push 4, push 8, push 1, pop, pop",
+   "options": [
+    "4",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 0,
+   "explain": "A stack is last-in, first-out (LIFO)."
+  },
+  {
+   "id": "CS-0224",
+   "topic": "Bitwise operations",
+   "difficulty": 2,
+   "q": "What is the result of 15 | 9 (bitwise OR)?",
+   "options": [
+    "9",
+    "6",
+    "24",
+    "15"
+   ],
+   "answer": 3,
+   "explain": "OR gives 1 where either bit is 1."
+  },
+  {
+   "id": "CS-0225",
+   "topic": "Bitwise operations",
+   "difficulty": 2,
+   "q": "What is 1 << 4 (left shift)?",
+   "options": [
+    "16",
+    "0",
+    "4",
+    "5"
+   ],
+   "answer": 0,
+   "explain": "Each left shift multiplies by 2."
+  },
+  {
+   "id": "CS-0226",
+   "topic": "Computer fundamentals and security",
+   "difficulty": 1,
+   "q": "The hexadecimal system has base:",
+   "options": [
+    "8",
+    "10",
+    "16",
+    "2"
+   ],
+   "answer": 2,
+   "explain": "Standard computer-science fact."
+  },
+  {
+   "id": "CS-0227",
+   "topic": "Computer fundamentals and security",
+   "difficulty": 1,
+   "q": "A neural network is inspired by:",
+   "options": [
+    "the structure of the heart",
+    "computer networks",
+    "the internet",
+    "the structure of the brain"
+   ],
+   "answer": 3,
+   "explain": "Standard computer-science fact."
+  },
+  {
+   "id": "CS-0228",
+   "topic": "Computer fundamentals and security",
+   "difficulty": 1,
+   "q": "Malware that encrypts files and demands payment is:",
+   "options": [
+    "spyware",
+    "ransomware",
+    "adware",
+    "a worm only"
+   ],
+   "answer": 1,
+   "explain": "Standard computer-science fact."
+  },
+  {
+   "id": "CS-0229",
+   "topic": "Algorithms",
+   "difficulty": 2,
+   "q": "A nested loop where each runs n times has complexity:",
+   "options": [
+    "O(n)",
+    "O(2n)",
+    "O(n²)",
+    "O(log n)"
+   ],
+   "answer": 2,
+   "explain": "Standard algorithms fact."
+  },
+  {
+   "id": "CS-0230",
+   "topic": "Computer fundamentals and security",
+   "difficulty": 1,
+   "q": "Cloud computing provides:",
+   "options": [
+    "only local storage",
+    "only printers",
+    "computing resources over the internet on demand",
+    "only email"
+   ],
+   "answer": 2,
+   "explain": "Standard computer-science fact."
+  },
+  {
+   "id": "CS-0231",
+   "topic": "Data structures",
+   "difficulty": 2,
+   "q": "The time complexity of accessing an array element by index is:",
+   "options": [
+    "O(n)",
+    "O(log n)",
+    "O(1)",
+    "O(n²)"
+   ],
+   "answer": 2,
+   "explain": "Standard data-structure fact."
+  },
+  {
+   "id": "CS-0232",
+   "topic": "Databases",
+   "difficulty": 2,
+   "q": "Which normal form removes partial dependencies?",
+   "options": [
+    "First normal form (1NF)",
+    "Third normal form (3NF)",
+    "Boyce–Codd normal form only",
+    "Second normal form (2NF)"
+   ],
+   "answer": 3,
+   "explain": "Standard database fact."
+  },
+  {
+   "id": "CS-0233",
+   "topic": "Computer fundamentals and security",
+   "difficulty": 1,
+   "q": "RSA is an example of:",
+   "options": [
+    "asymmetric (public-key) encryption",
+    "symmetric encryption",
+    "a hash function",
+    "a compression method"
+   ],
+   "answer": 0,
+   "explain": "Standard computer-science fact."
+  },
+  {
+   "id": "CS-0234",
+   "topic": "Programming basics",
+   "difficulty": 1,
+   "q": "What is printed by this pseudocode?\nsum = 0\nfor i = 1 to 4: sum = sum + i\nprint sum",
+   "options": [
+    "9",
+    "10",
+    "11",
+    "16"
+   ],
+   "answer": 1,
+   "explain": "1 + 2 + … + 4 = 10."
+  },
+  {
+   "id": "CS-0235",
+   "topic": "Programming and software",
+   "difficulty": 2,
+   "q": "The output of print('ab' * 3) in Python is:",
+   "options": [
+    "ababab",
+    "ab3",
+    "aabbab",
+    "error"
+   ],
+   "answer": 0,
+   "explain": "Standard software fact."
+  },
+  {
+   "id": "CS-0236",
+   "topic": "Computer architecture",
+   "difficulty": 2,
+   "q": "The CPU is made up of the ALU, the control unit and:",
+   "options": [
+    "hard disk",
+    "monitor",
+    "registers",
+    "keyboard"
+   ],
+   "answer": 2,
+   "explain": "Standard architecture fact."
+  },
+  {
+   "id": "CS-0237",
+   "topic": "Programming and software",
+   "difficulty": 2,
+   "q": "The waterfall model is:",
+   "options": [
+    "an iterative model only",
+    "a testing tool",
+    "a database model",
+    "a sequential software development model"
+   ],
+   "answer": 3,
+   "explain": "Standard software fact."
+  },
+  {
+   "id": "CS-0238",
+   "topic": "Bitwise operations",
+   "difficulty": 2,
+   "q": "What is the result of 60 | 45 (bitwise OR)?",
+   "options": [
+    "44",
+    "17",
+    "105",
+    "61"
+   ],
+   "answer": 3,
+   "explain": "OR gives 1 where either bit is 1."
+  },
+  {
+   "id": "CS-0239",
+   "topic": "Number systems",
+   "difficulty": 2,
+   "q": "How many different values can be represented with 6 bits?",
+   "options": [
+    "64",
+    "63",
+    "128",
+    "32"
+   ],
+   "answer": 0,
+   "explain": "2ⁿ combinations."
+  },
+  {
+   "id": "CS-0240",
+   "topic": "Logic gates",
+   "difficulty": 1,
+   "q": "What is the output of a OR gate when A = 0 and B = 1?",
+   "options": [
+    "1",
+    "0",
+    "Undefined",
+    "Depends on the clock"
+   ],
+   "answer": 0,
+   "explain": "OR truth table."
+  },
+  {
+   "id": "CS-0241",
+   "topic": "Programming and software",
+   "difficulty": 2,
+   "q": "Agile development emphasises:",
+   "options": [
+    "a single big release",
+    "iterative development and collaboration",
+    "no testing",
+    "strict documentation only"
+   ],
+   "answer": 1,
+   "explain": "Standard software fact."
+  },
+  {
+   "id": "CS-0242",
+   "topic": "Bitwise operations",
+   "difficulty": 2,
+   "q": "What is the result of 15 & 9 (bitwise AND)?",
+   "options": [
+    "15",
+    "9",
+    "6",
+    "24"
+   ],
+   "answer": 1,
+   "explain": "AND gives 1 only where both bits are 1."
+  },
+  {
+   "id": "CS-0243",
+   "topic": "Logic gates",
+   "difficulty": 1,
+   "q": "What is the output of a XNOR gate when A = 0 and B = 0?",
+   "options": [
+    "1",
+    "0",
+    "Undefined",
+    "Depends on the clock"
+   ],
+   "answer": 0,
+   "explain": "XNOR truth table."
+  },
+  {
+   "id": "CS-0244",
+   "topic": "Computer networks",
+   "difficulty": 3,
+   "q": "How many usable host addresses are there in a /24 IPv4 subnet?",
+   "options": [
+    "254",
+    "256",
+    "508",
+    "252"
+   ],
+   "answer": 0,
+   "explain": "2^(32-24) - 2 = 254."
+  },
+  {
+   "id": "CS-0245",
+   "topic": "Logic gates",
+   "difficulty": 1,
+   "q": "What is the output of a NAND gate when A = 0 and B = 0?",
+   "options": [
+    "0",
+    "Undefined",
+    "Depends on the clock",
+    "1"
+   ],
+   "answer": 3,
+   "explain": "NAND truth table."
+  },
+  {
+   "id": "CS-0246",
+   "topic": "Number systems",
+   "difficulty": 2,
+   "q": "What is the hexadecimal representation of decimal 31?",
+   "options": [
+    "20",
+    "1E",
+    "1F",
+    "2F"
+   ],
+   "answer": 2,
+   "explain": "Divide by 16 and read the remainders upward."
+  },
+  {
+   "id": "CS-0247",
+   "topic": "Bitwise operations",
+   "difficulty": 3,
+   "q": "What is the result of 21 ^ 13 (bitwise XOR)?",
+   "options": [
+    "24",
+    "5",
+    "29",
+    "8"
+   ],
+   "answer": 0,
+   "explain": "XOR gives 1 where the bits differ."
+  },
+  {
+   "id": "CS-0248",
+   "topic": "Computer networks",
+   "difficulty": 2,
+   "q": "Bandwidth is a measure of:",
+   "options": [
+    "screen size",
+    "memory size",
+    "number of users only",
+    "data transfer capacity"
+   ],
+   "answer": 3,
+   "explain": "Standard networking fact."
+  },
+  {
+   "id": "CS-0249",
+   "topic": "Operating systems",
+   "difficulty": 2,
+   "q": "Thrashing occurs when:",
+   "options": [
+    "the CPU is idle",
+    "the disk is empty",
+    "there are too few processes",
+    "the system spends most time swapping pages"
+   ],
+   "answer": 3,
+   "explain": "Standard operating-system fact."
+  },
+  {
+   "id": "CS-0250",
+   "topic": "Computer networks",
+   "difficulty": 3,
+   "q": "How many usable host addresses are there in a /25 IPv4 subnet?",
+   "options": [
+    "128",
+    "126",
+    "252",
+    "124"
+   ],
+   "answer": 1,
+   "explain": "2^(32-25) - 2 = 126."
+  },
+  {
+   "id": "CS-0251",
+   "topic": "Programming basics",
+   "difficulty": 1,
+   "q": "What does this print?\nx = 4\nif x % 2 == 0: print('even') else: print('odd')",
+   "options": [
+    "even",
+    "odd",
+    "error",
+    "nothing"
+   ],
+   "answer": 0,
+   "explain": "4 % 2 = 0."
+  },
+  {
+   "id": "CS-0252",
+   "topic": "Operating systems",
+   "difficulty": 2,
+   "q": "The main function of an operating system is to:",
+   "options": [
+    "compile programs only",
+    "manage hardware and software resources",
+    "browse the internet",
+    "design websites"
+   ],
+   "answer": 1,
+   "explain": "Standard operating-system fact."
+  },
+  {
+   "id": "CS-0253",
+   "topic": "Computer networks",
+   "difficulty": 2,
+   "q": "Which device forwards frames using MAC addresses?",
+   "options": [
+    "Router",
+    "Hub",
+    "Gateway only",
+    "Switch"
+   ],
+   "answer": 3,
+   "explain": "Standard networking fact."
+  },
+  {
+   "id": "CS-0254",
+   "topic": "Programming and software",
+   "difficulty": 2,
+   "q": "Inheritance allows:",
+   "options": [
+    "a class to hide data",
+    "objects to be deleted",
+    "a class to reuse features of another class",
+    "variables to change type"
+   ],
+   "answer": 2,
+   "explain": "Standard software fact."
+  },
+  {
+   "id": "CS-0255",
+   "topic": "Number systems",
+   "difficulty": 2,
+   "q": "What is the decimal value of hexadecimal 1F?",
+   "options": [
+    "32",
+    "31",
+    "30",
+    "47"
+   ],
+   "answer": 1,
+   "explain": "Multiply each digit by its power of 16."
+  },
+  {
+   "id": "CS-0256",
+   "topic": "Recursion",
+   "difficulty": 2,
+   "q": "A function is defined as f(1) = 1, f(n) = n × f(n-1). What is f(5)?",
+   "options": [
+    "125",
+    "120",
+    "25",
+    "15"
+   ],
+   "answer": 1,
+   "explain": "This is the factorial."
+  },
+  {
+   "id": "CS-0257",
+   "topic": "Bitwise operations",
+   "difficulty": 2,
+   "q": "What is the result of 25 & 14 (bitwise AND)?",
+   "options": [
+    "8",
+    "31",
+    "23",
+    "39"
+   ],
+   "answer": 0,
+   "explain": "AND gives 1 only where both bits are 1."
+  },
+  {
+   "id": "CS-0258",
+   "topic": "Databases",
+   "difficulty": 2,
+   "q": "A transaction that is either fully completed or not done at all follows the property of:",
+   "options": [
+    "durability",
+    "atomicity",
+    "isolation",
+    "consistency only"
+   ],
+   "answer": 1,
+   "explain": "Standard database fact."
+  },
+  {
+   "id": "CS-0259",
+   "topic": "Programming and software",
+   "difficulty": 2,
+   "q": "Polymorphism means:",
+   "options": [
+    "the same interface with different behaviours",
+    "one class only",
+    "hiding all data",
+    "creating a database"
+   ],
+   "answer": 0,
+   "explain": "Standard software fact."
+  },
+  {
+   "id": "CS-0260",
+   "topic": "Data structures",
+   "difficulty": 2,
+   "q": "A complete graph with n vertices has how many edges?",
+   "options": [
+    "n²",
+    "n",
+    "2n",
+    "n(n-1)/2"
+   ],
+   "answer": 3,
+   "explain": "Standard data-structure fact."
+  }
+ ]
+}

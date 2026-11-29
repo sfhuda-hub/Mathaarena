@@ -1,0 +1,3648 @@
+{
+ "subject": "biology",
+ "name": "Biology",
+ "version": 1,
+ "count": 260,
+ "questions": [
+  {
+   "id": "BIO-0001",
+   "topic": "Biotechnology",
+   "difficulty": 1,
+   "q": "Human insulin is made commercially using:",
+   "options": [
+    "pig cells only",
+    "human cells",
+    "genetically engineered bacteria",
+    "plants"
+   ],
+   "answer": 2,
+   "explain": "The human insulin gene is inserted into E. coli."
+  },
+  {
+   "id": "BIO-0002",
+   "topic": "Human physiology",
+   "difficulty": 2,
+   "q": "The antibodies are produced by:",
+   "options": [
+    "T cytotoxic cells",
+    "plasma cells (B lymphocytes)",
+    "neutrophils",
+    "platelets"
+   ],
+   "answer": 1,
+   "explain": "Activated B cells differentiate."
+  },
+  {
+   "id": "BIO-0003",
+   "topic": "Molecular biology",
+   "difficulty": 1,
+   "q": "The central dogma of molecular biology is:",
+   "options": [
+    "protein → RNA → DNA",
+    "RNA → DNA → protein",
+    "DNA → protein → RNA",
+    "DNA → RNA → protein"
+   ],
+   "answer": 3,
+   "explain": "Flow of genetic information."
+  },
+  {
+   "id": "BIO-0004",
+   "topic": "Human physiology",
+   "difficulty": 1,
+   "q": "Which blood cells are mainly responsible for immunity?",
+   "options": [
+    "Red blood cells",
+    "White blood cells",
+    "Platelets",
+    "Plasma proteins only"
+   ],
+   "answer": 1,
+   "explain": "Including lymphocytes and phagocytes."
+  },
+  {
+   "id": "BIO-0005",
+   "topic": "Plant biology",
+   "difficulty": 3,
+   "q": "The triploid tissue in the seed of angiosperms is the:",
+   "options": [
+    "embryo",
+    "endosperm",
+    "seed coat",
+    "cotyledon"
+   ],
+   "answer": 1,
+   "explain": "Formed from two polar nuclei and one sperm."
+  },
+  {
+   "id": "BIO-0006",
+   "topic": "Human physiology",
+   "difficulty": 2,
+   "q": "The tuberculosis bacterium is:",
+   "options": [
+    "Streptococcus pneumoniae",
+    "Mycobacterium tuberculosis",
+    "Vibrio cholerae",
+    "Salmonella typhi"
+   ],
+   "answer": 1,
+   "explain": "It mainly affects the lungs."
+  },
+  {
+   "id": "BIO-0007",
+   "topic": "Cell biology",
+   "difficulty": 2,
+   "q": "Centrioles are involved in:",
+   "options": [
+    "protein synthesis",
+    "photosynthesis",
+    "lipid storage",
+    "formation of the spindle during cell division"
+   ],
+   "answer": 3,
+   "explain": "They organise microtubules in animal cells."
+  },
+  {
+   "id": "BIO-0008",
+   "topic": "Biotechnology",
+   "difficulty": 2,
+   "q": "Restriction enzymes cut DNA at:",
+   "options": [
+    "specific recognition sequences",
+    "random places",
+    "only at the ends",
+    "only at promoters"
+   ],
+   "answer": 0,
+   "explain": "They act as molecular scissors."
+  },
+  {
+   "id": "BIO-0009",
+   "topic": "Cell biology",
+   "difficulty": 2,
+   "q": "Movement of molecules against a concentration gradient using ATP is:",
+   "options": [
+    "simple diffusion",
+    "active transport",
+    "osmosis",
+    "facilitated diffusion"
+   ],
+   "answer": 1,
+   "explain": "It requires energy and carrier proteins."
+  },
+  {
+   "id": "BIO-0010",
+   "topic": "Cell biology",
+   "difficulty": 1,
+   "q": "Which organelle is called the powerhouse of the cell?",
+   "options": [
+    "Ribosome",
+    "Golgi body",
+    "Mitochondrion",
+    "Lysosome"
+   ],
+   "answer": 2,
+   "explain": "Most ATP is made in mitochondria by aerobic respiration."
+  },
+  {
+   "id": "BIO-0011",
+   "topic": "Cell biology",
+   "difficulty": 2,
+   "q": "The cytoskeleton is made of microtubules, microfilaments and:",
+   "options": [
+    "intermediate filaments",
+    "cellulose",
+    "chitin",
+    "glycogen"
+   ],
+   "answer": 0,
+   "explain": "It provides shape and transport tracks."
+  },
+  {
+   "id": "BIO-0012",
+   "topic": "Cell division",
+   "difficulty": 1,
+   "q": "Meiosis reduces the chromosome number from:",
+   "options": [
+    "haploid to diploid",
+    "diploid to triploid",
+    "diploid to haploid",
+    "haploid to haploid"
+   ],
+   "answer": 2,
+   "explain": "This keeps the species chromosome number constant across generations."
+  },
+  {
+   "id": "BIO-0013",
+   "topic": "Biological molecules",
+   "difficulty": 1,
+   "q": "The storage polysaccharide in animals is:",
+   "options": [
+    "starch",
+    "glycogen",
+    "cellulose",
+    "chitin"
+   ],
+   "answer": 1,
+   "explain": "Stored in liver and muscle."
+  },
+  {
+   "id": "BIO-0014",
+   "topic": "Human physiology",
+   "difficulty": 2,
+   "q": "The part of the ear responsible for hearing is the:",
+   "options": [
+    "semicircular canals",
+    "cochlea",
+    "eustachian tube",
+    "pinna"
+   ],
+   "answer": 1,
+   "explain": "It contains the organ of Corti."
+  },
+  {
+   "id": "BIO-0015",
+   "topic": "Molecular biology",
+   "difficulty": 2,
+   "q": "Chargaff's rule says that in DNA:",
+   "options": [
+    "A = T and G = C",
+    "A = G",
+    "A + T = G + C",
+    "A = C"
+   ],
+   "answer": 0,
+   "explain": "The amount of purines equals pyrimidines."
+  },
+  {
+   "id": "BIO-0016",
+   "topic": "Evolution",
+   "difficulty": 2,
+   "q": "The Hardy–Weinberg equation is:",
+   "options": [
+    "p + q = 2",
+    "p² + 2pq + q² = 1",
+    "p² - q² = 1",
+    "p² + q² = 1"
+   ],
+   "answer": 1,
+   "explain": "Used to calculate genotype frequencies."
+  },
+  {
+   "id": "BIO-0017",
+   "topic": "Cell biology",
+   "difficulty": 1,
+   "q": "The movement of water across a semi-permeable membrane is called:",
+   "options": [
+    "diffusion of solute",
+    "active transport",
+    "osmosis",
+    "phagocytosis"
+   ],
+   "answer": 2,
+   "explain": "Water moves from higher to lower water potential."
+  },
+  {
+   "id": "BIO-0018",
+   "topic": "Plant biology",
+   "difficulty": 2,
+   "q": "Cytokinins promote:",
+   "options": [
+    "leaf fall",
+    "seed dormancy",
+    "cell division",
+    "stomatal closure"
+   ],
+   "answer": 2,
+   "explain": "They delay senescence."
+  },
+  {
+   "id": "BIO-0019",
+   "topic": "Enzymes",
+   "difficulty": 1,
+   "q": "Enzymes are mostly:",
+   "options": [
+    "proteins",
+    "lipids",
+    "carbohydrates",
+    "nucleic acids only"
+   ],
+   "answer": 0,
+   "explain": "Globular proteins that act as biological catalysts."
+  },
+  {
+   "id": "BIO-0020",
+   "topic": "Biotechnology",
+   "difficulty": 1,
+   "q": "The polymerase chain reaction (PCR) is used to:",
+   "options": [
+    "sequence proteins",
+    "amplify DNA",
+    "destroy DNA",
+    "make RNA only"
+   ],
+   "answer": 1,
+   "explain": "It copies a specific DNA segment many times."
+  },
+  {
+   "id": "BIO-0021",
+   "topic": "Genetics",
+   "difficulty": 1,
+   "q": "Which scientist is called the father of genetics?",
+   "options": [
+    "Charles Darwin",
+    "Gregor Mendel",
+    "Thomas Morgan",
+    "James Watson"
+   ],
+   "answer": 1,
+   "explain": "He worked on pea plants."
+  },
+  {
+   "id": "BIO-0022",
+   "topic": "Cell biology",
+   "difficulty": 1,
+   "q": "Which organelle contains digestive enzymes?",
+   "options": [
+    "Ribosome",
+    "Vacuole only in plants",
+    "Centrosome",
+    "Lysosome"
+   ],
+   "answer": 3,
+   "explain": "Lysosomes digest worn-out organelles and engulfed material."
+  },
+  {
+   "id": "BIO-0023",
+   "topic": "Biological molecules",
+   "difficulty": 1,
+   "q": "The Benedict's test detects:",
+   "options": [
+    "starch",
+    "proteins",
+    "reducing sugars",
+    "lipids"
+   ],
+   "answer": 2,
+   "explain": "Brick-red precipitate on heating."
+  },
+  {
+   "id": "BIO-0024",
+   "topic": "Biotechnology",
+   "difficulty": 2,
+   "q": "Gel electrophoresis separates DNA fragments by:",
+   "options": [
+    "colour",
+    "charge only",
+    "temperature",
+    "size"
+   ],
+   "answer": 3,
+   "explain": "Smaller fragments move farther."
+  },
+  {
+   "id": "BIO-0025",
+   "topic": "Diversity of life",
+   "difficulty": 1,
+   "q": "Penicillin was discovered by:",
+   "options": [
+    "Louis Pasteur",
+    "Robert Koch",
+    "Alexander Fleming",
+    "Joseph Lister"
+   ],
+   "answer": 2,
+   "explain": "From the fungus Penicillium."
+  },
+  {
+   "id": "BIO-0026",
+   "topic": "Human physiology",
+   "difficulty": 1,
+   "q": "The muscle that separates the thorax from the abdomen is the:",
+   "options": [
+    "intercostal muscle",
+    "biceps",
+    "trapezius",
+    "diaphragm"
+   ],
+   "answer": 3,
+   "explain": "It contracts during inhalation."
+  },
+  {
+   "id": "BIO-0027",
+   "topic": "Ecology",
+   "difficulty": 2,
+   "q": "Which gas is mainly responsible for global warming from rice fields and cattle?",
+   "options": [
+    "Oxygen",
+    "Methane",
+    "Helium",
+    "Nitrogen"
+   ],
+   "answer": 1,
+   "explain": "A potent greenhouse gas."
+  },
+  {
+   "id": "BIO-0028",
+   "topic": "Cell biology",
+   "difficulty": 2,
+   "q": "Plasmolysis occurs when a plant cell is placed in a:",
+   "options": [
+    "hypotonic solution",
+    "hypertonic solution",
+    "isotonic solution",
+    "distilled water"
+   ],
+   "answer": 1,
+   "explain": "Water leaves and the protoplast shrinks from the wall."
+  },
+  {
+   "id": "BIO-0029",
+   "topic": "Cell biology",
+   "difficulty": 1,
+   "q": "Which structure is present in plant cells but absent in animal cells?",
+   "options": [
+    "Plasma membrane",
+    "Cell wall",
+    "Mitochondrion",
+    "Ribosome"
+   ],
+   "answer": 1,
+   "explain": "Plant cell walls are made of cellulose."
+  },
+  {
+   "id": "BIO-0030",
+   "topic": "Diversity of life",
+   "difficulty": 1,
+   "q": "The binomial nomenclature system was introduced by:",
+   "options": [
+    "Aristotle",
+    "Darwin",
+    "Carolus Linnaeus",
+    "Whittaker"
+   ],
+   "answer": 2,
+   "explain": "Genus followed by species."
+  },
+  {
+   "id": "BIO-0031",
+   "topic": "Ecology",
+   "difficulty": 1,
+   "q": "The percentage of energy transferred between trophic levels is about:",
+   "options": [
+    "50%",
+    "10%",
+    "90%",
+    "1%"
+   ],
+   "answer": 1,
+   "explain": "The 10% law."
+  },
+  {
+   "id": "BIO-0032",
+   "topic": "Molecular biology",
+   "difficulty": 2,
+   "q": "Reverse transcriptase makes:",
+   "options": [
+    "RNA from DNA",
+    "protein from RNA",
+    "DNA from an RNA template",
+    "RNA from RNA"
+   ],
+   "answer": 2,
+   "explain": "It is found in retroviruses such as HIV."
+  },
+  {
+   "id": "BIO-0033",
+   "topic": "Biological molecules",
+   "difficulty": 2,
+   "q": "Which vitamin is fat-soluble?",
+   "options": [
+    "Vitamin C",
+    "Vitamin B₁",
+    "Vitamin A",
+    "Vitamin B₁₂"
+   ],
+   "answer": 2,
+   "explain": "A, D, E and K are fat-soluble."
+  },
+  {
+   "id": "BIO-0034",
+   "topic": "Biological molecules",
+   "difficulty": 2,
+   "q": "Beriberi is caused by deficiency of:",
+   "options": [
+    "vitamin B₁ (thiamine)",
+    "vitamin B₂",
+    "vitamin C",
+    "vitamin K"
+   ],
+   "answer": 0,
+   "explain": "Affects nerves and heart."
+  },
+  {
+   "id": "BIO-0035",
+   "topic": "Bioenergetics",
+   "difficulty": 2,
+   "q": "The number of ATP molecules from one glucose in aerobic respiration is about:",
+   "options": [
+    "2",
+    "4",
+    "30 to 32",
+    "80"
+   ],
+   "answer": 2,
+   "explain": "Older textbooks quote 36 to 38."
+  },
+  {
+   "id": "BIO-0036",
+   "topic": "Biological molecules",
+   "difficulty": 2,
+   "q": "The emulsion test is used to detect:",
+   "options": [
+    "proteins",
+    "starch",
+    "glucose",
+    "lipids"
+   ],
+   "answer": 3,
+   "explain": "A cloudy white emulsion forms."
+  },
+  {
+   "id": "BIO-0037",
+   "topic": "Human physiology",
+   "difficulty": 2,
+   "q": "Most carbon dioxide is carried in the blood as:",
+   "options": [
+    "dissolved CO₂",
+    "carboxyhaemoglobin",
+    "bicarbonate ions",
+    "carbonic acid only"
+   ],
+   "answer": 2,
+   "explain": "About 70%."
+  },
+  {
+   "id": "BIO-0038",
+   "topic": "Diversity of life",
+   "difficulty": 1,
+   "q": "Insects have how many legs?",
+   "options": [
+    "6",
+    "8",
+    "4",
+    "10"
+   ],
+   "answer": 0,
+   "explain": "Three pairs of legs."
+  },
+  {
+   "id": "BIO-0039",
+   "topic": "Bioenergetics",
+   "difficulty": 2,
+   "q": "The light-dependent reactions occur in the:",
+   "options": [
+    "stroma",
+    "thylakoid membranes",
+    "cytoplasm",
+    "mitochondria"
+   ],
+   "answer": 1,
+   "explain": "Chlorophyll absorbs light there."
+  },
+  {
+   "id": "BIO-0040",
+   "topic": "Ecology",
+   "difficulty": 2,
+   "q": "The first organisms to colonise bare rock are:",
+   "options": [
+    "lichens",
+    "trees",
+    "grasses",
+    "shrubs"
+   ],
+   "answer": 0,
+   "explain": "Pioneer species begin primary succession."
+  },
+  {
+   "id": "BIO-0041",
+   "topic": "Enzymes",
+   "difficulty": 3,
+   "q": "A non-competitive inhibitor:",
+   "options": [
+    "binds the active site",
+    "increases Vmax",
+    "has no effect on rate",
+    "binds away from the active site"
+   ],
+   "answer": 3,
+   "explain": "It changes the enzyme's shape and lowers Vmax."
+  },
+  {
+   "id": "BIO-0042",
+   "topic": "Diversity of life",
+   "difficulty": 1,
+   "q": "Which kingdom includes yeast and mushrooms?",
+   "options": [
+    "Plantae",
+    "Fungi",
+    "Protista",
+    "Monera"
+   ],
+   "answer": 1,
+   "explain": "Heterotrophic and absorbs nutrients."
+  },
+  {
+   "id": "BIO-0043",
+   "topic": "Biological molecules",
+   "difficulty": 1,
+   "q": "The primary structure of a protein is:",
+   "options": [
+    "the α-helix",
+    "the 3D folding",
+    "its subunit arrangement",
+    "its amino acid sequence"
+   ],
+   "answer": 3,
+   "explain": "Determined by the gene."
+  },
+  {
+   "id": "BIO-0044",
+   "topic": "Evolution",
+   "difficulty": 1,
+   "q": "Natural selection was proposed by:",
+   "options": [
+    "Jean Lamarck",
+    "Gregor Mendel",
+    "Hugo de Vries",
+    "Charles Darwin"
+   ],
+   "answer": 3,
+   "explain": "Published in On the Origin of Species (1859)."
+  },
+  {
+   "id": "BIO-0045",
+   "topic": "Cell biology",
+   "difficulty": 2,
+   "q": "Which plastid stores starch?",
+   "options": [
+    "Chloroplast",
+    "Chromoplast",
+    "Elaioplast",
+    "Amyloplast"
+   ],
+   "answer": 3,
+   "explain": "Leucoplasts such as amyloplasts store food."
+  },
+  {
+   "id": "BIO-0046",
+   "topic": "Evolution",
+   "difficulty": 2,
+   "q": "Industrial melanism in peppered moths is evidence for:",
+   "options": [
+    "genetic drift",
+    "Lamarckism",
+    "speciation by polyploidy",
+    "natural selection"
+   ],
+   "answer": 3,
+   "explain": "Dark moths survived better in polluted areas."
+  },
+  {
+   "id": "BIO-0047",
+   "topic": "Evolution",
+   "difficulty": 2,
+   "q": "Vestigial organs are:",
+   "options": [
+    "new organs",
+    "organs with increased function",
+    "reduced structures that have lost their original function",
+    "organs found in fossils only"
+   ],
+   "answer": 2,
+   "explain": "Example: the human appendix."
+  },
+  {
+   "id": "BIO-0048",
+   "topic": "Genetics",
+   "difficulty": 1,
+   "q": "The universal blood donor group is:",
+   "options": [
+    "AB positive",
+    "A positive",
+    "B negative",
+    "O negative"
+   ],
+   "answer": 3,
+   "explain": "No A, B or Rh antigens."
+  },
+  {
+   "id": "BIO-0049",
+   "topic": "Plant biology",
+   "difficulty": 1,
+   "q": "Monocot leaves typically have:",
+   "options": [
+    "parallel venation",
+    "reticulate venation",
+    "no veins",
+    "pinnate veins only"
+   ],
+   "answer": 0,
+   "explain": "Such as in wheat and maize."
+  },
+  {
+   "id": "BIO-0050",
+   "topic": "Genetics",
+   "difficulty": 2,
+   "q": "Aa × aa produces offspring in the ratio:",
+   "options": [
+    "3:1",
+    "1:2:1",
+    "1:1",
+    "all the same"
+   ],
+   "answer": 2,
+   "explain": "Half Aa, half aa."
+  },
+  {
+   "id": "BIO-0051",
+   "topic": "Human physiology",
+   "difficulty": 1,
+   "q": "Which enzyme in saliva begins starch digestion?",
+   "options": [
+    "Salivary amylase",
+    "Pepsin",
+    "Lipase",
+    "Trypsin"
+   ],
+   "answer": 0,
+   "explain": "It acts in the mouth at near neutral pH."
+  },
+  {
+   "id": "BIO-0052",
+   "topic": "Cell biology",
+   "difficulty": 1,
+   "q": "Which of these is a prokaryotic cell feature?",
+   "options": [
+    "Presence of mitochondria",
+    "No membrane-bound nucleus",
+    "Presence of Golgi bodies",
+    "Presence of linear chromosomes"
+   ],
+   "answer": 1,
+   "explain": "Bacteria have a nucleoid, not a nucleus."
+  },
+  {
+   "id": "BIO-0053",
+   "topic": "Cell biology",
+   "difficulty": 1,
+   "q": "Which organelle is the site of protein synthesis?",
+   "options": [
+    "Lysosome",
+    "Ribosome",
+    "Golgi body",
+    "Centriole"
+   ],
+   "answer": 1,
+   "explain": "Ribosomes translate mRNA into polypeptides."
+  },
+  {
+   "id": "BIO-0054",
+   "topic": "Diversity of life",
+   "difficulty": 1,
+   "q": "Pine trees belong to:",
+   "options": [
+    "angiosperms",
+    "pteridophytes",
+    "bryophytes",
+    "gymnosperms"
+   ],
+   "answer": 3,
+   "explain": "Naked seeds in cones."
+  },
+  {
+   "id": "BIO-0055",
+   "topic": "Enzymes",
+   "difficulty": 3,
+   "q": "Michaelis constant (Km) is the substrate concentration at:",
+   "options": [
+    "Vmax",
+    "zero rate",
+    "double Vmax",
+    "half of Vmax"
+   ],
+   "answer": 3,
+   "explain": "A lower Km means higher affinity."
+  },
+  {
+   "id": "BIO-0056",
+   "topic": "Molecular biology",
+   "difficulty": 2,
+   "q": "Introns are:",
+   "options": [
+    "coding sequences",
+    "non-coding sequences removed from pre-mRNA",
+    "start codons",
+    "enzymes"
+   ],
+   "answer": 1,
+   "explain": "Exons are joined together."
+  },
+  {
+   "id": "BIO-0057",
+   "topic": "Biotechnology",
+   "difficulty": 3,
+   "q": "Monoclonal antibodies are produced by:",
+   "options": [
+    "hybridoma cells",
+    "red blood cells",
+    "platelets",
+    "bacteria only"
+   ],
+   "answer": 0,
+   "explain": "Fusion of B cells with myeloma cells."
+  },
+  {
+   "id": "BIO-0058",
+   "topic": "Cell biology",
+   "difficulty": 2,
+   "q": "Which organelle contains its own DNA besides the nucleus?",
+   "options": [
+    "Golgi body",
+    "Mitochondrion",
+    "Lysosome",
+    "Ribosome only"
+   ],
+   "answer": 1,
+   "explain": "Mitochondria and chloroplasts have their own circular DNA."
+  },
+  {
+   "id": "BIO-0059",
+   "topic": "Biological molecules",
+   "difficulty": 2,
+   "q": "Phospholipids have:",
+   "options": [
+    "hydrophobic heads only",
+    "hydrophilic tails only",
+    "a hydrophilic head and hydrophobic tails",
+    "no polar parts"
+   ],
+   "answer": 2,
+   "explain": "This makes the bilayer."
+  },
+  {
+   "id": "BIO-0060",
+   "topic": "Molecular biology",
+   "difficulty": 2,
+   "q": "tRNA carries:",
+   "options": [
+    "DNA to the nucleus",
+    "amino acids to the ribosome",
+    "mRNA to the Golgi",
+    "ribosomes to the ER"
+   ],
+   "answer": 1,
+   "explain": "Its anticodon pairs with the mRNA codon."
+  },
+  {
+   "id": "BIO-0061",
+   "topic": "Evolution",
+   "difficulty": 2,
+   "q": "Fossils are most commonly found in:",
+   "options": [
+    "igneous rocks",
+    "sedimentary rocks",
+    "metamorphic rocks",
+    "volcanic ash only"
+   ],
+   "answer": 1,
+   "explain": "They form in layers of sediment."
+  },
+  {
+   "id": "BIO-0062",
+   "topic": "Human physiology",
+   "difficulty": 2,
+   "q": "Growth hormone is secreted by the:",
+   "options": [
+    "thyroid",
+    "adrenal medulla",
+    "anterior pituitary",
+    "pancreas"
+   ],
+   "answer": 2,
+   "explain": "Excess in childhood causes gigantism."
+  },
+  {
+   "id": "BIO-0063",
+   "topic": "Genetics",
+   "difficulty": 2,
+   "q": "A person with blood group AB has genotype:",
+   "options": [
+    "IᴬIᴬ",
+    "ii",
+    "IᴬIᴮ",
+    "Iᴮi"
+   ],
+   "answer": 2,
+   "explain": "Both A and B antigens are expressed."
+  },
+  {
+   "id": "BIO-0064",
+   "topic": "Molecular biology",
+   "difficulty": 2,
+   "q": "The start codon is:",
+   "options": [
+    "AUG",
+    "UAA",
+    "UGA",
+    "UAG"
+   ],
+   "answer": 0,
+   "explain": "It codes for methionine."
+  },
+  {
+   "id": "BIO-0065",
+   "topic": "Enzymes",
+   "difficulty": 1,
+   "q": "The region of an enzyme where the substrate binds is the:",
+   "options": [
+    "allosteric site",
+    "active site",
+    "cofactor",
+    "prosthetic group"
+   ],
+   "answer": 1,
+   "explain": "Its shape is complementary to the substrate."
+  },
+  {
+   "id": "BIO-0066",
+   "topic": "Genetics",
+   "difficulty": 1,
+   "q": "Mendel's law of segregation states that:",
+   "options": [
+    "genes are always linked",
+    "alleles separate during gamete formation",
+    "alleles blend in offspring",
+    "traits are never inherited"
+   ],
+   "answer": 1,
+   "explain": "Each gamete carries one allele of each gene."
+  },
+  {
+   "id": "BIO-0067",
+   "topic": "Plant biology",
+   "difficulty": 1,
+   "q": "Stomata are opened and closed by:",
+   "options": [
+    "subsidiary cells",
+    "guard cells",
+    "epidermal hairs",
+    "mesophyll cells"
+   ],
+   "answer": 1,
+   "explain": "They respond to water and light."
+  },
+  {
+   "id": "BIO-0068",
+   "topic": "Ecology",
+   "difficulty": 2,
+   "q": "The Ramsar Convention is about:",
+   "options": [
+    "wetlands",
+    "forests",
+    "oceans only",
+    "climate change"
+   ],
+   "answer": 0,
+   "explain": "Wetlands of international importance."
+  },
+  {
+   "id": "BIO-0069",
+   "topic": "Plant biology",
+   "difficulty": 2,
+   "q": "Photoperiodism is the response of plants to:",
+   "options": [
+    "temperature",
+    "soil pH",
+    "the length of day and night",
+    "wind"
+   ],
+   "answer": 2,
+   "explain": "Short-day plants flower when nights are long."
+  },
+  {
+   "id": "BIO-0070",
+   "topic": "Biological molecules",
+   "difficulty": 2,
+   "q": "The bond between two nucleotides in a DNA strand is the:",
+   "options": [
+    "peptide bond",
+    "glycosidic bond",
+    "hydrogen bond",
+    "phosphodiester bond"
+   ],
+   "answer": 3,
+   "explain": "Between the sugar of one nucleotide and the phosphate of the next."
+  },
+  {
+   "id": "BIO-0071",
+   "topic": "Cell biology",
+   "difficulty": 2,
+   "q": "Cells in a hypotonic solution generally:",
+   "options": [
+    "lose water and shrink",
+    "stay the same size",
+    "burst only if plant cells",
+    "gain water and swell"
+   ],
+   "answer": 3,
+   "explain": "Water enters by osmosis; animal cells may burst, plant cells become turgid."
+  },
+  {
+   "id": "BIO-0072",
+   "topic": "Biological molecules",
+   "difficulty": 1,
+   "q": "In DNA, guanine pairs with:",
+   "options": [
+    "adenine",
+    "cytosine",
+    "thymine",
+    "uracil"
+   ],
+   "answer": 1,
+   "explain": "G≡C with three hydrogen bonds."
+  },
+  {
+   "id": "BIO-0073",
+   "topic": "Bioenergetics",
+   "difficulty": 3,
+   "q": "C₄ plants such as maize avoid photorespiration by:",
+   "options": [
+    "fixing CO₂ first into oxaloacetate in mesophyll cells",
+    "closing stomata at night only",
+    "using no light",
+    "lacking RuBisCO"
+   ],
+   "answer": 0,
+   "explain": "Spatial separation of CO₂ fixation."
+  },
+  {
+   "id": "BIO-0074",
+   "topic": "Plant biology",
+   "difficulty": 1,
+   "q": "Ovules develop into:",
+   "options": [
+    "seeds",
+    "fruits",
+    "flowers",
+    "pollen"
+   ],
+   "answer": 0,
+   "explain": "The ovary becomes the fruit."
+  },
+  {
+   "id": "BIO-0075",
+   "topic": "Plant biology",
+   "difficulty": 2,
+   "q": "Double fertilisation is characteristic of:",
+   "options": [
+    "angiosperms",
+    "gymnosperms",
+    "ferns",
+    "mosses"
+   ],
+   "answer": 0,
+   "explain": "One sperm fertilises the egg, the other forms endosperm."
+  },
+  {
+   "id": "BIO-0076",
+   "topic": "Plant biology",
+   "difficulty": 2,
+   "q": "A plant growing in water-logged soil develops:",
+   "options": [
+    "pneumatophores",
+    "tendrils",
+    "thorns",
+    "bulbs"
+   ],
+   "answer": 0,
+   "explain": "Breathing roots."
+  },
+  {
+   "id": "BIO-0077",
+   "topic": "Human physiology",
+   "difficulty": 2,
+   "q": "The hormone that raises blood glucose is:",
+   "options": [
+    "insulin",
+    "glucagon",
+    "oxytocin",
+    "calcitonin"
+   ],
+   "answer": 1,
+   "explain": "Secreted by α-cells."
+  },
+  {
+   "id": "BIO-0078",
+   "topic": "Biological molecules",
+   "difficulty": 1,
+   "q": "Deficiency of vitamin D causes:",
+   "options": [
+    "scurvy",
+    "rickets",
+    "night blindness",
+    "beriberi"
+   ],
+   "answer": 1,
+   "explain": "Weak bones in children."
+  },
+  {
+   "id": "BIO-0079",
+   "topic": "Ecology",
+   "difficulty": 1,
+   "q": "Deforestation increases the level of:",
+   "options": [
+    "oxygen only",
+    "atmospheric carbon dioxide",
+    "nitrogen only",
+    "ozone"
+   ],
+   "answer": 1,
+   "explain": "Fewer trees take up less CO₂."
+  },
+  {
+   "id": "BIO-0080",
+   "topic": "Diversity of life",
+   "difficulty": 2,
+   "q": "Earthworms belong to phylum:",
+   "options": [
+    "Annelida",
+    "Arthropoda",
+    "Platyhelminthes",
+    "Mollusca"
+   ],
+   "answer": 0,
+   "explain": "Segmented worms."
+  },
+  {
+   "id": "BIO-0081",
+   "topic": "Molecular biology",
+   "difficulty": 2,
+   "q": "The enzyme that synthesises new DNA strands is:",
+   "options": [
+    "RNA polymerase",
+    "helicase",
+    "DNA polymerase",
+    "ligase"
+   ],
+   "answer": 2,
+   "explain": "It adds nucleotides in the 5′ to 3′ direction."
+  },
+  {
+   "id": "BIO-0082",
+   "topic": "Molecular biology",
+   "difficulty": 2,
+   "q": "The Hershey–Chase experiment showed that the genetic material is:",
+   "options": [
+    "DNA",
+    "protein",
+    "RNA",
+    "lipid"
+   ],
+   "answer": 0,
+   "explain": "Using radioactive phosphorus and sulfur in bacteriophages."
+  },
+  {
+   "id": "BIO-0083",
+   "topic": "Evolution",
+   "difficulty": 3,
+   "q": "If the frequency of the recessive allele q is 0.2, the frequency of heterozygotes (2pq) is:",
+   "options": [
+    "0.04",
+    "0.64",
+    "0.32",
+    "0.16"
+   ],
+   "answer": 2,
+   "explain": "p = 0.8, so 2 × 0.8 × 0.2 = 0.32."
+  },
+  {
+   "id": "BIO-0084",
+   "topic": "Ecology",
+   "difficulty": 1,
+   "q": "A food web is:",
+   "options": [
+    "a single food chain",
+    "a pyramid of numbers",
+    "a nutrient cycle",
+    "a network of interconnected food chains"
+   ],
+   "answer": 3,
+   "explain": "Shows complex feeding relationships."
+  },
+  {
+   "id": "BIO-0085",
+   "topic": "Molecular biology",
+   "difficulty": 1,
+   "q": "Transcription is the synthesis of:",
+   "options": [
+    "RNA from DNA",
+    "DNA from RNA",
+    "protein from RNA",
+    "DNA from DNA"
+   ],
+   "answer": 0,
+   "explain": "RNA polymerase makes mRNA."
+  },
+  {
+   "id": "BIO-0086",
+   "topic": "Bioenergetics",
+   "difficulty": 2,
+   "q": "In anaerobic respiration in yeast, pyruvate is converted to:",
+   "options": [
+    "lactic acid",
+    "ethanol and carbon dioxide",
+    "acetyl CoA",
+    "glucose"
+   ],
+   "answer": 1,
+   "explain": "Alcoholic fermentation."
+  },
+  {
+   "id": "BIO-0087",
+   "topic": "Ecology",
+   "difficulty": 2,
+   "q": "The cold northern biome dominated by coniferous forest is the:",
+   "options": [
+    "taiga",
+    "tundra",
+    "desert",
+    "savanna"
+   ],
+   "answer": 0,
+   "explain": "Northern cold forest."
+  },
+  {
+   "id": "BIO-0088",
+   "topic": "Ecology",
+   "difficulty": 1,
+   "q": "A group of organisms of the same species in an area is a:",
+   "options": [
+    "community",
+    "population",
+    "ecosystem",
+    "biome"
+   ],
+   "answer": 1,
+   "explain": "Population vs community."
+  },
+  {
+   "id": "BIO-0089",
+   "topic": "Ecology",
+   "difficulty": 2,
+   "q": "Denitrification returns nitrogen to the atmosphere as:",
+   "options": [
+    "ammonia",
+    "nitrate",
+    "nitrite",
+    "nitrogen gas"
+   ],
+   "answer": 3,
+   "explain": "By denitrifying bacteria."
+  },
+  {
+   "id": "BIO-0090",
+   "topic": "Biological molecules",
+   "difficulty": 2,
+   "q": "Maltose is made of:",
+   "options": [
+    "glucose and fructose",
+    "two glucose units",
+    "glucose and galactose",
+    "two fructose units"
+   ],
+   "answer": 1,
+   "explain": "Joined by an α-1,4 glycosidic bond."
+  },
+  {
+   "id": "BIO-0091",
+   "topic": "Enzymes",
+   "difficulty": 1,
+   "q": "Enzymes speed up reactions by:",
+   "options": [
+    "raising the temperature",
+    "lowering the activation energy",
+    "changing ΔG",
+    "adding energy"
+   ],
+   "answer": 1,
+   "explain": "They stabilise the transition state."
+  },
+  {
+   "id": "BIO-0092",
+   "topic": "Genetics",
+   "difficulty": 1,
+   "q": "The phenotypic ratio of a monohybrid cross Aa × Aa (complete dominance) is:",
+   "options": [
+    "1:1",
+    "1:2:1",
+    "3:1",
+    "9:3:3:1"
+   ],
+   "answer": 2,
+   "explain": "Three dominant to one recessive."
+  },
+  {
+   "id": "BIO-0093",
+   "topic": "Bioenergetics",
+   "difficulty": 2,
+   "q": "The first stable product of the Calvin cycle is:",
+   "options": [
+    "glucose",
+    "RuBP",
+    "3-phosphoglycerate (PGA)",
+    "pyruvate"
+   ],
+   "answer": 2,
+   "explain": "A three-carbon compound."
+  },
+  {
+   "id": "BIO-0094",
+   "topic": "Biotechnology",
+   "difficulty": 1,
+   "q": "A plasmid used to carry a gene into a bacterium is called a:",
+   "options": [
+    "host",
+    "probe",
+    "vector",
+    "primer"
+   ],
+   "answer": 2,
+   "explain": "Plasmid vectors carry recombinant DNA."
+  },
+  {
+   "id": "BIO-0095",
+   "topic": "Biotechnology",
+   "difficulty": 3,
+   "q": "DNA fingerprinting depends on:",
+   "options": [
+    "variable number tandem repeats",
+    "identical DNA in all people",
+    "only mitochondrial DNA",
+    "RNA sequences"
+   ],
+   "answer": 0,
+   "explain": "Differences in repeated sequences identify individuals."
+  },
+  {
+   "id": "BIO-0096",
+   "topic": "Plant biology",
+   "difficulty": 2,
+   "q": "The stress hormone that closes stomata is:",
+   "options": [
+    "auxin",
+    "gibberellin",
+    "abscisic acid",
+    "cytokinin"
+   ],
+   "answer": 2,
+   "explain": "Produced during drought."
+  },
+  {
+   "id": "BIO-0097",
+   "topic": "Diversity of life",
+   "difficulty": 1,
+   "q": "Bacteriophage is a virus that infects:",
+   "options": [
+    "bacteria",
+    "plants",
+    "animals",
+    "fungi"
+   ],
+   "answer": 0,
+   "explain": "Used in the Hershey–Chase experiment."
+  },
+  {
+   "id": "BIO-0098",
+   "topic": "Genetics",
+   "difficulty": 3,
+   "q": "Phenylketonuria is due to the lack of the enzyme:",
+   "options": [
+    "amylase",
+    "lipase",
+    "phenylalanine hydroxylase",
+    "catalase"
+   ],
+   "answer": 2,
+   "explain": "It is an autosomal recessive disorder."
+  },
+  {
+   "id": "BIO-0099",
+   "topic": "Diversity of life",
+   "difficulty": 1,
+   "q": "Pasteurisation is used to kill:",
+   "options": [
+    "plants",
+    "microorganisms in milk",
+    "enzymes only",
+    "all spores"
+   ],
+   "answer": 1,
+   "explain": "Heating to a controlled temperature."
+  },
+  {
+   "id": "BIO-0100",
+   "topic": "Enzymes",
+   "difficulty": 2,
+   "q": "A competitive inhibitor:",
+   "options": [
+    "binds elsewhere on the enzyme",
+    "changes the enzyme permanently",
+    "binds the active site",
+    "is always a product"
+   ],
+   "answer": 2,
+   "explain": "It competes with the substrate; raising substrate reduces its effect."
+  },
+  {
+   "id": "BIO-0101",
+   "topic": "Biological molecules",
+   "difficulty": 1,
+   "q": "In DNA, adenine pairs with:",
+   "options": [
+    "guanine",
+    "cytosine",
+    "uracil",
+    "thymine"
+   ],
+   "answer": 3,
+   "explain": "A=T with two hydrogen bonds."
+  },
+  {
+   "id": "BIO-0102",
+   "topic": "Ecology",
+   "difficulty": 2,
+   "q": "Lichens are a symbiosis between:",
+   "options": [
+    "bacteria and fungi",
+    "algae and bacteria",
+    "fungi and plants",
+    "algae and fungi"
+   ],
+   "answer": 3,
+   "explain": "The alga photosynthesises; the fungus protects."
+  },
+  {
+   "id": "BIO-0103",
+   "topic": "Biological molecules",
+   "difficulty": 2,
+   "q": "The two strands of DNA are held together by:",
+   "options": [
+    "peptide bonds",
+    "ionic bonds",
+    "covalent bonds only",
+    "hydrogen bonds"
+   ],
+   "answer": 3,
+   "explain": "Between complementary bases."
+  },
+  {
+   "id": "BIO-0104",
+   "topic": "Bioenergetics",
+   "difficulty": 1,
+   "q": "In muscle cells during hard exercise, pyruvate is converted to:",
+   "options": [
+    "ethanol",
+    "lactic acid",
+    "acetyl CoA",
+    "CO₂ only"
+   ],
+   "answer": 1,
+   "explain": "Lactic acid fermentation."
+  },
+  {
+   "id": "BIO-0105",
+   "topic": "Ecology",
+   "difficulty": 1,
+   "q": "The relationship of a tapeworm in the human gut is:",
+   "options": [
+    "parasitism",
+    "mutualism",
+    "commensalism",
+    "predation"
+   ],
+   "answer": 0,
+   "explain": "The parasite benefits; the host is harmed."
+  },
+  {
+   "id": "BIO-0106",
+   "topic": "Bioenergetics",
+   "difficulty": 2,
+   "q": "The Krebs cycle occurs in the:",
+   "options": [
+    "cytoplasm",
+    "mitochondrial matrix",
+    "inner membrane",
+    "outer membrane"
+   ],
+   "answer": 1,
+   "explain": "It produces NADH, FADH₂ and CO₂."
+  },
+  {
+   "id": "BIO-0107",
+   "topic": "Enzymes",
+   "difficulty": 2,
+   "q": "An enzyme's optimum pH for pepsin is about:",
+   "options": [
+    "7",
+    "2",
+    "9",
+    "11"
+   ],
+   "answer": 1,
+   "explain": "Pepsin works in the acidic stomach."
+  },
+  {
+   "id": "BIO-0108",
+   "topic": "Human physiology",
+   "difficulty": 2,
+   "q": "Balance is maintained by the:",
+   "options": [
+    "semicircular canals",
+    "cochlea",
+    "tympanic membrane",
+    "ossicles"
+   ],
+   "answer": 0,
+   "explain": "In the inner ear."
+  },
+  {
+   "id": "BIO-0109",
+   "topic": "Genetics",
+   "difficulty": 2,
+   "q": "Linked genes are those located:",
+   "options": [
+    "on different chromosomes",
+    "on the same chromosome",
+    "on sex chromosomes only",
+    "in mitochondria"
+   ],
+   "answer": 1,
+   "explain": "They tend to be inherited together."
+  },
+  {
+   "id": "BIO-0110",
+   "topic": "Genetics",
+   "difficulty": 1,
+   "q": "The genotypic ratio of Aa × Aa is:",
+   "options": [
+    "3:1",
+    "1:1",
+    "9:3:3:1",
+    "1:2:1"
+   ],
+   "answer": 3,
+   "explain": "AA : Aa : aa."
+  },
+  {
+   "id": "BIO-0111",
+   "topic": "Cell biology",
+   "difficulty": 2,
+   "q": "The large central vacuole in plant cells is surrounded by the:",
+   "options": [
+    "tonoplast",
+    "plasmalemma",
+    "middle lamella",
+    "cristae"
+   ],
+   "answer": 0,
+   "explain": "Tonoplast is the vacuolar membrane."
+  },
+  {
+   "id": "BIO-0112",
+   "topic": "Plant biology",
+   "difficulty": 1,
+   "q": "Geotropism of roots is:",
+   "options": [
+    "negative",
+    "positive (toward gravity)",
+    "absent",
+    "toward light"
+   ],
+   "answer": 1,
+   "explain": "Roots grow downward."
+  },
+  {
+   "id": "BIO-0113",
+   "topic": "Genetics",
+   "difficulty": 2,
+   "q": "The universal recipient group is:",
+   "options": [
+    "AB positive",
+    "O negative",
+    "A negative",
+    "B positive"
+   ],
+   "answer": 0,
+   "explain": "No antibodies to A, B or Rh."
+  },
+  {
+   "id": "BIO-0114",
+   "topic": "Human physiology",
+   "difficulty": 2,
+   "q": "The basic contractile unit of a muscle fibre is the:",
+   "options": [
+    "myofibril",
+    "neuron",
+    "sarcomere",
+    "nephron"
+   ],
+   "answer": 2,
+   "explain": "Between two Z lines."
+  },
+  {
+   "id": "BIO-0115",
+   "topic": "Molecular biology",
+   "difficulty": 1,
+   "q": "Translation takes place on the:",
+   "options": [
+    "nucleus",
+    "Golgi body",
+    "mitochondrial matrix only",
+    "ribosome"
+   ],
+   "answer": 3,
+   "explain": "mRNA is read in triplets (codons)."
+  },
+  {
+   "id": "BIO-0116",
+   "topic": "Biological molecules",
+   "difficulty": 2,
+   "q": "Lactose is made of:",
+   "options": [
+    "glucose and fructose",
+    "two glucose",
+    "two galactose",
+    "glucose and galactose"
+   ],
+   "answer": 3,
+   "explain": "Milk sugar."
+  },
+  {
+   "id": "BIO-0117",
+   "topic": "Ecology",
+   "difficulty": 2,
+   "q": "Eutrophication results from excess:",
+   "options": [
+    "oxygen",
+    "sunlight",
+    "salt",
+    "nutrients such as nitrates and phosphates"
+   ],
+   "answer": 3,
+   "explain": "Leading to algal bloom and oxygen depletion."
+  },
+  {
+   "id": "BIO-0118",
+   "topic": "Evolution",
+   "difficulty": 2,
+   "q": "Radiocarbon dating uses the isotope:",
+   "options": [
+    "carbon-12",
+    "carbon-13",
+    "carbon-14",
+    "uranium-235"
+   ],
+   "answer": 2,
+   "explain": "Half-life of about 5730 years."
+  },
+  {
+   "id": "BIO-0119",
+   "topic": "Plant biology",
+   "difficulty": 1,
+   "q": "Water moves up the xylem mainly by:",
+   "options": [
+    "transpiration pull",
+    "root pressure only",
+    "active transport",
+    "diffusion alone"
+   ],
+   "answer": 0,
+   "explain": "Cohesion and adhesion of water molecules."
+  },
+  {
+   "id": "BIO-0120",
+   "topic": "Cell biology",
+   "difficulty": 3,
+   "q": "The endosymbiotic theory explains the origin of:",
+   "options": [
+    "nucleus and ribosomes",
+    "mitochondria and chloroplasts",
+    "cell wall and vacuole",
+    "lysosomes and Golgi"
+   ],
+   "answer": 1,
+   "explain": "They arose from engulfed prokaryotes."
+  },
+  {
+   "id": "BIO-0121",
+   "topic": "Diversity of life",
+   "difficulty": 2,
+   "q": "Ferns are:",
+   "options": [
+    "pteridophytes",
+    "bryophytes",
+    "gymnosperms",
+    "algae"
+   ],
+   "answer": 0,
+   "explain": "They have vascular tissue but no seeds."
+  },
+  {
+   "id": "BIO-0122",
+   "topic": "Biotechnology",
+   "difficulty": 2,
+   "q": "Bt cotton is resistant to:",
+   "options": [
+    "drought",
+    "viruses",
+    "all herbicides",
+    "certain insect pests (bollworm)"
+   ],
+   "answer": 3,
+   "explain": "It carries a gene from Bacillus thuringiensis."
+  },
+  {
+   "id": "BIO-0123",
+   "topic": "Molecular biology",
+   "difficulty": 2,
+   "q": "DNA replication is:",
+   "options": [
+    "conservative",
+    "dispersive",
+    "random",
+    "semi-conservative"
+   ],
+   "answer": 3,
+   "explain": "Shown by Meselson and Stahl."
+  },
+  {
+   "id": "BIO-0124",
+   "topic": "Molecular biology",
+   "difficulty": 1,
+   "q": "A change in a single base pair of DNA is a:",
+   "options": [
+    "chromosomal translocation",
+    "aneuploidy",
+    "point mutation",
+    "polyploidy"
+   ],
+   "answer": 2,
+   "explain": "For example in sickle-cell anaemia."
+  },
+  {
+   "id": "BIO-0125",
+   "topic": "Human physiology",
+   "difficulty": 2,
+   "q": "HIV mainly attacks:",
+   "options": [
+    "red blood cells",
+    "neurons",
+    "platelets",
+    "helper T cells"
+   ],
+   "answer": 3,
+   "explain": "Leading to AIDS."
+  },
+  {
+   "id": "BIO-0126",
+   "topic": "Cell biology",
+   "difficulty": 2,
+   "q": "Smooth endoplasmic reticulum is mainly involved in:",
+   "options": [
+    "protein synthesis",
+    "lipid synthesis and detoxification",
+    "photosynthesis",
+    "DNA replication"
+   ],
+   "answer": 1,
+   "explain": "It lacks ribosomes and makes lipids and steroids."
+  },
+  {
+   "id": "BIO-0127",
+   "topic": "Bioenergetics",
+   "difficulty": 1,
+   "q": "Chlorophyll absorbs mainly:",
+   "options": [
+    "red and blue light",
+    "green light",
+    "yellow light",
+    "infrared only"
+   ],
+   "answer": 0,
+   "explain": "Green light is reflected, so leaves look green."
+  },
+  {
+   "id": "BIO-0128",
+   "topic": "Human physiology",
+   "difficulty": 2,
+   "q": "Blood clotting needs the ions of:",
+   "options": [
+    "sodium",
+    "calcium",
+    "potassium",
+    "magnesium"
+   ],
+   "answer": 1,
+   "explain": "Along with vitamin K and platelets."
+  },
+  {
+   "id": "BIO-0129",
+   "topic": "Plant biology",
+   "difficulty": 2,
+   "q": "Nitrogen fixation in legume roots is done by:",
+   "options": [
+    "Nitrosomonas",
+    "Azotobacter only",
+    "Pseudomonas",
+    "Rhizobium"
+   ],
+   "answer": 3,
+   "explain": "Bacteria in root nodules."
+  },
+  {
+   "id": "BIO-0130",
+   "topic": "Plant biology",
+   "difficulty": 1,
+   "q": "A flower's female part is the:",
+   "options": [
+    "carpel (pistil)",
+    "stamen",
+    "petal",
+    "sepal"
+   ],
+   "answer": 0,
+   "explain": "It consists of stigma, style and ovary."
+  },
+  {
+   "id": "BIO-0131",
+   "topic": "Human physiology",
+   "difficulty": 2,
+   "q": "Antibodies given in an antiserum give:",
+   "options": [
+    "active immunity",
+    "natural active immunity",
+    "no immunity",
+    "passive artificial immunity"
+   ],
+   "answer": 3,
+   "explain": "The immunity is short-lived."
+  },
+  {
+   "id": "BIO-0132",
+   "topic": "Human physiology",
+   "difficulty": 2,
+   "q": "The resting potential of a neuron is about:",
+   "options": [
+    "+70 mV",
+    "0 mV",
+    "-70 mV",
+    "-10 mV"
+   ],
+   "answer": 2,
+   "explain": "The inside is negative relative to the outside."
+  },
+  {
+   "id": "BIO-0133",
+   "topic": "Ecology",
+   "difficulty": 1,
+   "q": "Decomposers include:",
+   "options": [
+    "herbivores",
+    "bacteria and fungi",
+    "producers",
+    "carnivores"
+   ],
+   "answer": 1,
+   "explain": "They break down dead organic matter."
+  },
+  {
+   "id": "BIO-0134",
+   "topic": "Evolution",
+   "difficulty": 2,
+   "q": "Homologous structures show:",
+   "options": [
+    "similar function only",
+    "convergent evolution",
+    "common ancestry",
+    "no relationship"
+   ],
+   "answer": 2,
+   "explain": "Such as the forelimb of a human and a bat."
+  },
+  {
+   "id": "BIO-0135",
+   "topic": "Human physiology",
+   "difficulty": 2,
+   "q": "The valve between the left atrium and left ventricle is the:",
+   "options": [
+    "tricuspid valve",
+    "aortic valve",
+    "bicuspid (mitral) valve",
+    "pulmonary valve"
+   ],
+   "answer": 2,
+   "explain": "It prevents backflow."
+  },
+  {
+   "id": "BIO-0136",
+   "topic": "Genetics",
+   "difficulty": 2,
+   "q": "The ABO blood group is an example of:",
+   "options": [
+    "incomplete dominance only",
+    "linkage",
+    "multiple alleles and codominance",
+    "polygenic inheritance"
+   ],
+   "answer": 2,
+   "explain": "I^A and I^B are codominant; i is recessive."
+  },
+  {
+   "id": "BIO-0137",
+   "topic": "Plant biology",
+   "difficulty": 1,
+   "q": "Phototropism is the growth of a plant in response to:",
+   "options": [
+    "gravity",
+    "water",
+    "touch",
+    "light"
+   ],
+   "answer": 3,
+   "explain": "Shoots bend toward the light."
+  },
+  {
+   "id": "BIO-0138",
+   "topic": "Bioenergetics",
+   "difficulty": 2,
+   "q": "The enzyme that fixes CO₂ in the Calvin cycle is:",
+   "options": [
+    "PEP carboxylase",
+    "ATP synthase",
+    "catalase",
+    "RuBisCO"
+   ],
+   "answer": 3,
+   "explain": "Ribulose bisphosphate carboxylase/oxygenase."
+  },
+  {
+   "id": "BIO-0139",
+   "topic": "Human physiology",
+   "difficulty": 1,
+   "q": "Malaria is caused by:",
+   "options": [
+    "Plasmodium",
+    "a virus",
+    "a bacterium",
+    "a fungus"
+   ],
+   "answer": 0,
+   "explain": "Spread by the female Anopheles mosquito."
+  },
+  {
+   "id": "BIO-0140",
+   "topic": "Cell biology",
+   "difficulty": 2,
+   "q": "Which organelle modifies, sorts and packages proteins for secretion?",
+   "options": [
+    "Rough ER",
+    "Nucleolus",
+    "Golgi apparatus",
+    "Peroxisome"
+   ],
+   "answer": 2,
+   "explain": "The Golgi processes and packages materials into vesicles."
+  },
+  {
+   "id": "BIO-0141",
+   "topic": "Biological molecules",
+   "difficulty": 1,
+   "q": "Which of these is a monosaccharide?",
+   "options": [
+    "Sucrose",
+    "Starch",
+    "Glucose",
+    "Maltose"
+   ],
+   "answer": 2,
+   "explain": "Glucose is a single sugar unit."
+  },
+  {
+   "id": "BIO-0142",
+   "topic": "Diversity of life",
+   "difficulty": 1,
+   "q": "In the scientific name Homo sapiens, 'Homo' is the:",
+   "options": [
+    "species",
+    "family",
+    "genus",
+    "order"
+   ],
+   "answer": 2,
+   "explain": "The first word is the genus."
+  },
+  {
+   "id": "BIO-0143",
+   "topic": "Ecology",
+   "difficulty": 1,
+   "q": "CFCs destroy the:",
+   "options": [
+    "carbon cycle",
+    "ozone layer",
+    "nitrogen cycle",
+    "water cycle"
+   ],
+   "answer": 1,
+   "explain": "They release chlorine atoms in the stratosphere."
+  },
+  {
+   "id": "BIO-0144",
+   "topic": "Biological molecules",
+   "difficulty": 2,
+   "q": "Chitin is found in:",
+   "options": [
+    "fungal cell walls and insect exoskeletons",
+    "plant cell walls",
+    "bacterial cell walls",
+    "animal cell membranes"
+   ],
+   "answer": 0,
+   "explain": "A nitrogen-containing polysaccharide."
+  },
+  {
+   "id": "BIO-0145",
+   "topic": "Biological molecules",
+   "difficulty": 1,
+   "q": "RNA contains the base:",
+   "options": [
+    "uracil",
+    "thymine",
+    "both uracil and thymine",
+    "none of these"
+   ],
+   "answer": 0,
+   "explain": "Uracil replaces thymine."
+  },
+  {
+   "id": "BIO-0146",
+   "topic": "Genetics",
+   "difficulty": 2,
+   "q": "Sickle-cell anaemia is caused by:",
+   "options": [
+    "a missing chromosome",
+    "an extra chromosome 21",
+    "a deletion of the X chromosome",
+    "a point mutation in the β-globin gene"
+   ],
+   "answer": 3,
+   "explain": "Glutamic acid is replaced by valine."
+  },
+  {
+   "id": "BIO-0147",
+   "topic": "Plant biology",
+   "difficulty": 2,
+   "q": "Insectivorous plants such as the pitcher plant mostly lack:",
+   "options": [
+    "water",
+    "nitrogen in the soil",
+    "light",
+    "oxygen"
+   ],
+   "answer": 1,
+   "explain": "They trap insects for nitrogen."
+  },
+  {
+   "id": "BIO-0148",
+   "topic": "Biological molecules",
+   "difficulty": 2,
+   "q": "The biuret test detects:",
+   "options": [
+    "reducing sugars",
+    "starch",
+    "lipids",
+    "proteins"
+   ],
+   "answer": 3,
+   "explain": "Violet colour."
+  },
+  {
+   "id": "BIO-0149",
+   "topic": "Diversity of life",
+   "difficulty": 1,
+   "q": "Binary fission is a method of reproduction in:",
+   "options": [
+    "bacteria",
+    "viruses",
+    "mosses",
+    "flowering plants"
+   ],
+   "answer": 0,
+   "explain": "One cell divides into two."
+  },
+  {
+   "id": "BIO-0150",
+   "topic": "Diversity of life",
+   "difficulty": 1,
+   "q": "The shape of a coccus bacterium is:",
+   "options": [
+    "rod",
+    "spiral",
+    "spherical",
+    "comma"
+   ],
+   "answer": 2,
+   "explain": "Rod-shaped is bacillus."
+  },
+  {
+   "id": "BIO-0151",
+   "topic": "Enzymes",
+   "difficulty": 1,
+   "q": "High temperature stops enzyme action by:",
+   "options": [
+    "lowering substrate",
+    "denaturing the enzyme",
+    "adding a coenzyme",
+    "raising pH"
+   ],
+   "answer": 1,
+   "explain": "The 3D shape is lost."
+  },
+  {
+   "id": "BIO-0152",
+   "topic": "Enzymes",
+   "difficulty": 2,
+   "q": "Trypsin works best at about pH:",
+   "options": [
+    "2",
+    "8",
+    "5",
+    "11"
+   ],
+   "answer": 1,
+   "explain": "It works in the small intestine."
+  },
+  {
+   "id": "BIO-0153",
+   "topic": "Human physiology",
+   "difficulty": 1,
+   "q": "The total number of bones in an adult human is:",
+   "options": [
+    "300",
+    "180",
+    "206",
+    "212"
+   ],
+   "answer": 2,
+   "explain": "A baby has about 300 bones."
+  },
+  {
+   "id": "BIO-0154",
+   "topic": "Diversity of life",
+   "difficulty": 1,
+   "q": "Frogs belong to the class:",
+   "options": [
+    "Amphibia",
+    "Reptilia",
+    "Pisces",
+    "Mammalia"
+   ],
+   "answer": 0,
+   "explain": "Life cycle with a larval stage."
+  },
+  {
+   "id": "BIO-0155",
+   "topic": "Plant biology",
+   "difficulty": 3,
+   "q": "Vernalisation is the promotion of flowering by:",
+   "options": [
+    "high temperature",
+    "exposure to low temperature",
+    "long days only",
+    "water stress"
+   ],
+   "answer": 1,
+   "explain": "Needed by winter wheat."
+  },
+  {
+   "id": "BIO-0156",
+   "topic": "Plant biology",
+   "difficulty": 2,
+   "q": "Pollination by wind is called:",
+   "options": [
+    "entomophily",
+    "hydrophily",
+    "anemophily",
+    "zoophily"
+   ],
+   "answer": 2,
+   "explain": "Wind-pollinated flowers have light pollen."
+  },
+  {
+   "id": "BIO-0157",
+   "topic": "Human physiology",
+   "difficulty": 1,
+   "q": "Which heart chamber has the thickest wall?",
+   "options": [
+    "Right ventricle",
+    "Left atrium",
+    "Right atrium",
+    "Left ventricle"
+   ],
+   "answer": 3,
+   "explain": "It pumps blood around the whole body."
+  },
+  {
+   "id": "BIO-0158",
+   "topic": "Human physiology",
+   "difficulty": 1,
+   "q": "A vaccine provides:",
+   "options": [
+    "active artificial immunity",
+    "passive natural immunity",
+    "passive artificial immunity",
+    "innate immunity"
+   ],
+   "answer": 0,
+   "explain": "It stimulates the body to make antibodies."
+  },
+  {
+   "id": "BIO-0159",
+   "topic": "Evolution",
+   "difficulty": 2,
+   "q": "Lamarck's theory is known as:",
+   "options": [
+    "inheritance of acquired characters",
+    "natural selection",
+    "mutation theory",
+    "germ plasm theory"
+   ],
+   "answer": 0,
+   "explain": "It has been disproved."
+  },
+  {
+   "id": "BIO-0160",
+   "topic": "Cell biology",
+   "difficulty": 2,
+   "q": "Ribosomes in prokaryotes are of the type:",
+   "options": [
+    "80S",
+    "70S",
+    "60S",
+    "50S"
+   ],
+   "answer": 1,
+   "explain": "Eukaryotic ribosomes are 80S."
+  },
+  {
+   "id": "BIO-0161",
+   "topic": "Human physiology",
+   "difficulty": 2,
+   "q": "The neurotransmitter at neuromuscular junctions is:",
+   "options": [
+    "dopamine",
+    "serotonin",
+    "GABA",
+    "acetylcholine"
+   ],
+   "answer": 3,
+   "explain": "It triggers muscle contraction."
+  },
+  {
+   "id": "BIO-0162",
+   "topic": "Cell division",
+   "difficulty": 1,
+   "q": "During which phase of mitosis do chromosomes line up at the equator?",
+   "options": [
+    "Prophase",
+    "Anaphase",
+    "Telophase",
+    "Metaphase"
+   ],
+   "answer": 3,
+   "explain": "Spindle fibres attach to centromeres."
+  },
+  {
+   "id": "BIO-0163",
+   "topic": "Diversity of life",
+   "difficulty": 2,
+   "q": "The viral genetic material may be:",
+   "options": [
+    "DNA or RNA",
+    "DNA and RNA both",
+    "protein only",
+    "lipid only"
+   ],
+   "answer": 0,
+   "explain": "Never both in the same virus."
+  },
+  {
+   "id": "BIO-0164",
+   "topic": "Plant biology",
+   "difficulty": 1,
+   "q": "The hormone that promotes fruit ripening is:",
+   "options": [
+    "auxin",
+    "cytokinin",
+    "ethylene",
+    "gibberellin"
+   ],
+   "answer": 2,
+   "explain": "A gas."
+  },
+  {
+   "id": "BIO-0165",
+   "topic": "Cell biology",
+   "difficulty": 2,
+   "q": "Engulfing of solid particles by a cell is called:",
+   "options": [
+    "pinocytosis",
+    "exocytosis",
+    "phagocytosis",
+    "osmosis"
+   ],
+   "answer": 2,
+   "explain": "Cell eating; pinocytosis is cell drinking."
+  },
+  {
+   "id": "BIO-0166",
+   "topic": "Diversity of life",
+   "difficulty": 2,
+   "q": "Bacteria that live without oxygen are called:",
+   "options": [
+    "anaerobes",
+    "aerobes",
+    "autotrophs",
+    "parasites"
+   ],
+   "answer": 0,
+   "explain": "Obligate anaerobes die in oxygen."
+  },
+  {
+   "id": "BIO-0167",
+   "topic": "Human physiology",
+   "difficulty": 2,
+   "q": "The functional unit of the liver is the:",
+   "options": [
+    "hepatic lobule",
+    "nephron",
+    "alveolus",
+    "villus"
+   ],
+   "answer": 0,
+   "explain": "Hepatocytes arranged around a central vein."
+  },
+  {
+   "id": "BIO-0168",
+   "topic": "Genetics",
+   "difficulty": 2,
+   "q": "Incomplete dominance in the cross of red and white snapdragons gives F₁ plants that are:",
+   "options": [
+    "red",
+    "white",
+    "pink",
+    "spotted"
+   ],
+   "answer": 2,
+   "explain": "The heterozygote is intermediate."
+  },
+  {
+   "id": "BIO-0169",
+   "topic": "Ecology",
+   "difficulty": 1,
+   "q": "A relationship where both organisms benefit is:",
+   "options": [
+    "parasitism",
+    "commensalism",
+    "competition",
+    "mutualism"
+   ],
+   "answer": 3,
+   "explain": "For example lichens."
+  },
+  {
+   "id": "BIO-0170",
+   "topic": "Human physiology",
+   "difficulty": 2,
+   "q": "The muscle protein that forms thick filaments is:",
+   "options": [
+    "actin",
+    "tropomyosin",
+    "myosin",
+    "collagen"
+   ],
+   "answer": 2,
+   "explain": "Actin forms the thin filaments."
+  },
+  {
+   "id": "BIO-0171",
+   "topic": "Ecology",
+   "difficulty": 2,
+   "q": "An organism's role in its habitat is its:",
+   "options": [
+    "niche",
+    "biome",
+    "population",
+    "ecotone"
+   ],
+   "answer": 0,
+   "explain": "Including what it eats and where it lives."
+  },
+  {
+   "id": "BIO-0172",
+   "topic": "Enzymes",
+   "difficulty": 2,
+   "q": "Lipase breaks down:",
+   "options": [
+    "fats into fatty acids and glycerol",
+    "starch into maltose",
+    "proteins into peptides",
+    "DNA into nucleotides"
+   ],
+   "answer": 0,
+   "explain": "Secreted by pancreas."
+  },
+  {
+   "id": "BIO-0173",
+   "topic": "Genetics",
+   "difficulty": 2,
+   "q": "Haemophilia is:",
+   "options": [
+    "autosomal dominant",
+    "X-linked recessive",
+    "Y-linked",
+    "autosomal recessive"
+   ],
+   "answer": 1,
+   "explain": "More common in males."
+  },
+  {
+   "id": "BIO-0174",
+   "topic": "Human physiology",
+   "difficulty": 3,
+   "q": "The placenta secretes:",
+   "options": [
+    "hCG and progesterone",
+    "insulin",
+    "thyroxine",
+    "testosterone"
+   ],
+   "answer": 0,
+   "explain": "hCG maintains the corpus luteum."
+  },
+  {
+   "id": "BIO-0175",
+   "topic": "Bioenergetics",
+   "difficulty": 2,
+   "q": "The electron transport chain is located on the:",
+   "options": [
+    "inner mitochondrial membrane",
+    "matrix",
+    "outer membrane",
+    "cytoplasm"
+   ],
+   "answer": 0,
+   "explain": "Oxidative phosphorylation makes most ATP."
+  },
+  {
+   "id": "BIO-0176",
+   "topic": "Genetics",
+   "difficulty": 2,
+   "q": "A test cross is performed with:",
+   "options": [
+    "a heterozygote",
+    "a homozygous dominant",
+    "an F₂ individual only",
+    "a homozygous recessive individual"
+   ],
+   "answer": 3,
+   "explain": "It reveals the unknown genotype."
+  },
+  {
+   "id": "BIO-0177",
+   "topic": "Biological molecules",
+   "difficulty": 2,
+   "q": "Which of these is a saturated fatty acid?",
+   "options": [
+    "Oleic acid",
+    "Linoleic acid",
+    "Palmitic acid",
+    "Linolenic acid"
+   ],
+   "answer": 2,
+   "explain": "It has no C=C double bonds."
+  },
+  {
+   "id": "BIO-0178",
+   "topic": "Bioenergetics",
+   "difficulty": 1,
+   "q": "The overall equation of photosynthesis requires:",
+   "options": [
+    "carbon dioxide, water and light",
+    "oxygen and glucose",
+    "glucose and water",
+    "ATP only"
+   ],
+   "answer": 0,
+   "explain": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂."
+  },
+  {
+   "id": "BIO-0179",
+   "topic": "Bioenergetics",
+   "difficulty": 1,
+   "q": "The final electron acceptor in aerobic respiration is:",
+   "options": [
+    "NAD⁺",
+    "oxygen",
+    "FAD",
+    "carbon dioxide"
+   ],
+   "answer": 1,
+   "explain": "It combines with H⁺ to form water."
+  },
+  {
+   "id": "BIO-0180",
+   "topic": "Cell division",
+   "difficulty": 2,
+   "q": "The structure that holds sister chromatids together is the:",
+   "options": [
+    "telomere",
+    "chiasma",
+    "kinetochore only",
+    "centromere"
+   ],
+   "answer": 3,
+   "explain": "Spindle fibres attach to the kinetochore on the centromere."
+  },
+  {
+   "id": "BIO-0181",
+   "topic": "Human physiology",
+   "difficulty": 1,
+   "q": "Fertilisation in humans normally occurs in the:",
+   "options": [
+    "uterus",
+    "fallopian tube (oviduct)",
+    "ovary",
+    "vagina"
+   ],
+   "answer": 1,
+   "explain": "The sperm meets the egg there."
+  },
+  {
+   "id": "BIO-0182",
+   "topic": "Ecology",
+   "difficulty": 2,
+   "q": "The nitrogen cycle step in which ammonia is converted to nitrate is:",
+   "options": [
+    "nitrification",
+    "denitrification",
+    "ammonification",
+    "nitrogen fixation"
+   ],
+   "answer": 0,
+   "explain": "By Nitrosomonas and Nitrobacter."
+  },
+  {
+   "id": "BIO-0183",
+   "topic": "Cell division",
+   "difficulty": 3,
+   "q": "The checkpoint proteins that control the cell cycle are called:",
+   "options": [
+    "histones",
+    "cyclins and cyclin-dependent kinases",
+    "ligases",
+    "restriction enzymes"
+   ],
+   "answer": 1,
+   "explain": "They drive the cell through its stages."
+  },
+  {
+   "id": "BIO-0184",
+   "topic": "Enzymes",
+   "difficulty": 2,
+   "q": "The lock-and-key model was proposed by:",
+   "options": [
+    "Daniel Koshland",
+    "Louis Pasteur",
+    "Hans Krebs",
+    "Emil Fischer"
+   ],
+   "answer": 3,
+   "explain": "Koshland proposed the induced-fit model."
+  },
+  {
+   "id": "BIO-0185",
+   "topic": "Ecology",
+   "difficulty": 1,
+   "q": "The organisms at the first trophic level are:",
+   "options": [
+    "herbivores",
+    "carnivores",
+    "producers",
+    "decomposers"
+   ],
+   "answer": 2,
+   "explain": "They make food by photosynthesis."
+  },
+  {
+   "id": "BIO-0186",
+   "topic": "Plant biology",
+   "difficulty": 2,
+   "q": "The deficiency of nitrogen in plants causes:",
+   "options": [
+    "purple leaves",
+    "stunted roots only",
+    "no effect",
+    "yellowing of leaves (chlorosis)"
+   ],
+   "answer": 3,
+   "explain": "Nitrogen is part of chlorophyll."
+  },
+  {
+   "id": "BIO-0187",
+   "topic": "Biological molecules",
+   "difficulty": 1,
+   "q": "The bond joining amino acids is the:",
+   "options": [
+    "glycosidic bond",
+    "ester bond",
+    "peptide bond",
+    "hydrogen bond"
+   ],
+   "answer": 2,
+   "explain": "Formed by condensation between –COOH and –NH₂."
+  },
+  {
+   "id": "BIO-0188",
+   "topic": "Bioenergetics",
+   "difficulty": 2,
+   "q": "The link reaction converts pyruvate into:",
+   "options": [
+    "acetyl CoA",
+    "citrate",
+    "oxaloacetate",
+    "lactate"
+   ],
+   "answer": 0,
+   "explain": "CO₂ and NADH are also produced."
+  },
+  {
+   "id": "BIO-0189",
+   "topic": "Human physiology",
+   "difficulty": 2,
+   "q": "ADH makes the collecting ducts:",
+   "options": [
+    "less permeable to water",
+    "more permeable to urea only",
+    "secrete salt",
+    "more permeable to water"
+   ],
+   "answer": 3,
+   "explain": "Less water is lost in urine."
+  },
+  {
+   "id": "BIO-0190",
+   "topic": "Ecology",
+   "difficulty": 2,
+   "q": "Biomagnification refers to:",
+   "options": [
+    "growth of populations",
+    "the increase in concentration of toxins along a food chain",
+    "increase in biomass",
+    "photosynthesis rate"
+   ],
+   "answer": 1,
+   "explain": "For example DDT."
+  },
+  {
+   "id": "BIO-0191",
+   "topic": "Diversity of life",
+   "difficulty": 1,
+   "q": "The characteristic feature of mammals is the presence of:",
+   "options": [
+    "feathers",
+    "mammary glands",
+    "scales",
+    "gills"
+   ],
+   "answer": 1,
+   "explain": "They feed their young with milk."
+  },
+  {
+   "id": "BIO-0192",
+   "topic": "Ecology",
+   "difficulty": 2,
+   "q": "A species that is reduced to very few individuals and at high risk of extinction is called:",
+   "options": [
+    "common",
+    "endangered",
+    "extinct",
+    "least concern"
+   ],
+   "answer": 1,
+   "explain": "Listed by the IUCN."
+  },
+  {
+   "id": "BIO-0193",
+   "topic": "Genetics",
+   "difficulty": 3,
+   "q": "The 'one gene – one enzyme' hypothesis was proposed by:",
+   "options": [
+    "Beadle and Tatum",
+    "Hershey and Chase",
+    "Watson and Crick",
+    "Meselson and Stahl"
+   ],
+   "answer": 0,
+   "explain": "Working on Neurospora."
+  },
+  {
+   "id": "BIO-0194",
+   "topic": "Biotechnology",
+   "difficulty": 2,
+   "q": "Tissue culture is used for:",
+   "options": [
+    "making antibiotics",
+    "growing plants from small tissue pieces",
+    "fermentation",
+    "gel electrophoresis"
+   ],
+   "answer": 1,
+   "explain": "Totipotent cells give whole plants."
+  },
+  {
+   "id": "BIO-0195",
+   "topic": "Biological molecules",
+   "difficulty": 2,
+   "q": "Pernicious anaemia is due to a lack of:",
+   "options": [
+    "iron",
+    "vitamin C",
+    "vitamin D",
+    "vitamin B₁₂"
+   ],
+   "answer": 3,
+   "explain": "Needed for red blood cell formation."
+  },
+  {
+   "id": "BIO-0196",
+   "topic": "Plant biology",
+   "difficulty": 2,
+   "q": "Auxin is responsible for:",
+   "options": [
+    "leaf fall only",
+    "fruit ripening",
+    "seed dormancy",
+    "phototropism"
+   ],
+   "answer": 3,
+   "explain": "It causes cell elongation on the shaded side."
+  },
+  {
+   "id": "BIO-0197",
+   "topic": "Genetics",
+   "difficulty": 2,
+   "q": "The percentage of genes that two siblings share on average is about:",
+   "options": [
+    "25%",
+    "75%",
+    "50%",
+    "100%"
+   ],
+   "answer": 2,
+   "explain": "They inherit half from each parent."
+  },
+  {
+   "id": "BIO-0198",
+   "topic": "Evolution",
+   "difficulty": 1,
+   "q": "Antibiotic resistance in bacteria is an example of:",
+   "options": [
+    "acquired characters",
+    "natural selection",
+    "use and disuse",
+    "inbreeding"
+   ],
+   "answer": 1,
+   "explain": "Resistant bacteria survive and multiply."
+  },
+  {
+   "id": "BIO-0199",
+   "topic": "Bioenergetics",
+   "difficulty": 2,
+   "q": "The Calvin cycle occurs in the:",
+   "options": [
+    "thylakoid lumen",
+    "grana",
+    "cytosol",
+    "stroma"
+   ],
+   "answer": 3,
+   "explain": "CO₂ is fixed by RuBisCO."
+  },
+  {
+   "id": "BIO-0200",
+   "topic": "Enzymes",
+   "difficulty": 1,
+   "q": "Amylase breaks down:",
+   "options": [
+    "proteins",
+    "lipids",
+    "nucleic acids",
+    "starch"
+   ],
+   "answer": 3,
+   "explain": "Into maltose."
+  },
+  {
+   "id": "BIO-0201",
+   "topic": "Molecular biology",
+   "difficulty": 1,
+   "q": "A codon consists of:",
+   "options": [
+    "two nucleotides",
+    "one nucleotide",
+    "three nucleotides",
+    "four nucleotides"
+   ],
+   "answer": 2,
+   "explain": "Each codes for an amino acid."
+  },
+  {
+   "id": "BIO-0202",
+   "topic": "Diversity of life",
+   "difficulty": 2,
+   "q": "Which phylum has a notochord at some stage?",
+   "options": [
+    "Chordata",
+    "Arthropoda",
+    "Annelida",
+    "Mollusca"
+   ],
+   "answer": 0,
+   "explain": "Including vertebrates."
+  },
+  {
+   "id": "BIO-0203",
+   "topic": "Cell biology",
+   "difficulty": 1,
+   "q": "Rough endoplasmic reticulum looks rough because of attached:",
+   "options": [
+    "lysosomes",
+    "vacuoles",
+    "centrioles",
+    "ribosomes"
+   ],
+   "answer": 3,
+   "explain": "Ribosomes on its surface make proteins."
+  },
+  {
+   "id": "BIO-0204",
+   "topic": "Biological molecules",
+   "difficulty": 1,
+   "q": "Deficiency of vitamin C causes:",
+   "options": [
+    "rickets",
+    "beriberi",
+    "scurvy",
+    "pellagra"
+   ],
+   "answer": 2,
+   "explain": "Poor collagen formation."
+  },
+  {
+   "id": "BIO-0205",
+   "topic": "Biotechnology",
+   "difficulty": 2,
+   "q": "Dolly the sheep was produced by:",
+   "options": [
+    "fertilisation",
+    "grafting",
+    "somatic cell nuclear transfer",
+    "tissue culture of a leaf"
+   ],
+   "answer": 2,
+   "explain": "A nucleus from an adult cell was placed in an enucleated egg."
+  },
+  {
+   "id": "BIO-0206",
+   "topic": "Evolution",
+   "difficulty": 2,
+   "q": "Analogous structures, like the wings of a bird and an insect, show:",
+   "options": [
+    "divergent evolution",
+    "common ancestry",
+    "convergent evolution",
+    "no adaptation"
+   ],
+   "answer": 2,
+   "explain": "Same function, different origin."
+  },
+  {
+   "id": "BIO-0207",
+   "topic": "Molecular biology",
+   "difficulty": 2,
+   "q": "Which of these is a stop codon?",
+   "options": [
+    "UAA",
+    "AUG",
+    "GGC",
+    "CCA"
+   ],
+   "answer": 0,
+   "explain": "UAA, UAG and UGA stop translation."
+  },
+  {
+   "id": "BIO-0208",
+   "topic": "Biological molecules",
+   "difficulty": 1,
+   "q": "Which sugar is present in RNA?",
+   "options": [
+    "Deoxyribose",
+    "Glucose",
+    "Ribose",
+    "Fructose"
+   ],
+   "answer": 2,
+   "explain": "DNA contains deoxyribose."
+  },
+  {
+   "id": "BIO-0209",
+   "topic": "Genetics",
+   "difficulty": 2,
+   "q": "Polygenic inheritance is seen in:",
+   "options": [
+    "blood group ABO",
+    "haemophilia",
+    "human skin colour",
+    "sickle-cell anaemia"
+   ],
+   "answer": 2,
+   "explain": "Many genes contribute to the trait."
+  },
+  {
+   "id": "BIO-0210",
+   "topic": "Molecular biology",
+   "difficulty": 2,
+   "q": "The enzyme that unwinds the DNA double helix is:",
+   "options": [
+    "ligase",
+    "helicase",
+    "primase",
+    "polymerase"
+   ],
+   "answer": 1,
+   "explain": "It breaks hydrogen bonds between bases."
+  },
+  {
+   "id": "BIO-0211",
+   "topic": "Evolution",
+   "difficulty": 3,
+   "q": "Speciation that occurs without geographical separation is:",
+   "options": [
+    "sympatric speciation",
+    "allopatric speciation",
+    "parapatric speciation only",
+    "artificial speciation"
+   ],
+   "answer": 0,
+   "explain": "For example through polyploidy."
+  },
+  {
+   "id": "BIO-0212",
+   "topic": "Ecology",
+   "difficulty": 2,
+   "q": "A pyramid of energy is always:",
+   "options": [
+    "inverted",
+    "a rectangle",
+    "unpredictable",
+    "upright"
+   ],
+   "answer": 3,
+   "explain": "Energy decreases at every level."
+  },
+  {
+   "id": "BIO-0213",
+   "topic": "Cell division",
+   "difficulty": 2,
+   "q": "Klinefelter syndrome has the karyotype:",
+   "options": [
+    "45, X",
+    "47, XXY",
+    "47, XYY",
+    "46, XX"
+   ],
+   "answer": 1,
+   "explain": "An extra X in a male."
+  },
+  {
+   "id": "BIO-0214",
+   "topic": "Biological molecules",
+   "difficulty": 2,
+   "q": "The secondary structure of a protein includes:",
+   "options": [
+    "peptide bond only",
+    "quaternary folding",
+    "amino acid sequence",
+    "α-helix and β-pleated sheet"
+   ],
+   "answer": 3,
+   "explain": "Held by hydrogen bonds along the backbone."
+  },
+  {
+   "id": "BIO-0215",
+   "topic": "Biological molecules",
+   "difficulty": 2,
+   "q": "Cholesterol is a type of:",
+   "options": [
+    "phospholipid",
+    "triglyceride",
+    "wax",
+    "steroid"
+   ],
+   "answer": 3,
+   "explain": "Found in animal cell membranes."
+  },
+  {
+   "id": "BIO-0216",
+   "topic": "Molecular biology",
+   "difficulty": 2,
+   "q": "The genetic code is said to be degenerate because:",
+   "options": [
+    "codons code for no amino acids",
+    "more than one codon can code for the same amino acid",
+    "DNA has no codons",
+    "each codon codes for several amino acids"
+   ],
+   "answer": 1,
+   "explain": "There are 61 sense codons for 20 amino acids."
+  },
+  {
+   "id": "BIO-0217",
+   "topic": "Diversity of life",
+   "difficulty": 2,
+   "q": "Viruses are considered:",
+   "options": [
+    "non-living outside a host",
+    "bacteria",
+    "fungi",
+    "plants"
+   ],
+   "answer": 0,
+   "explain": "They are acellular and need a host to reproduce."
+  },
+  {
+   "id": "BIO-0218",
+   "topic": "Diversity of life",
+   "difficulty": 2,
+   "q": "Conjugation in bacteria involves transfer of DNA through:",
+   "options": [
+    "a flagellum",
+    "the cell wall",
+    "a virus",
+    "a pilus"
+   ],
+   "answer": 3,
+   "explain": "Between two bacterial cells."
+  },
+  {
+   "id": "BIO-0219",
+   "topic": "Biological molecules",
+   "difficulty": 2,
+   "q": "Water has a high specific heat because of:",
+   "options": [
+    "ionic bonding",
+    "covalent bonds only",
+    "metallic bonding",
+    "hydrogen bonding"
+   ],
+   "answer": 3,
+   "explain": "Hydrogen bonds absorb heat."
+  },
+  {
+   "id": "BIO-0220",
+   "topic": "Bioenergetics",
+   "difficulty": 1,
+   "q": "Glycolysis occurs in the:",
+   "options": [
+    "cytoplasm",
+    "mitochondrial matrix",
+    "inner mitochondrial membrane",
+    "nucleus"
+   ],
+   "answer": 0,
+   "explain": "It converts glucose to pyruvate."
+  },
+  {
+   "id": "BIO-0221",
+   "topic": "Human physiology",
+   "difficulty": 2,
+   "q": "Cholera is caused by:",
+   "options": [
+    "Salmonella typhi",
+    "Vibrio cholerae",
+    "Entamoeba",
+    "Shigella"
+   ],
+   "answer": 1,
+   "explain": "Causes severe watery diarrhoea."
+  },
+  {
+   "id": "BIO-0222",
+   "topic": "Genetics",
+   "difficulty": 3,
+   "q": "A carrier woman (XᴴXʰ) and a normal man (XᴴY) have a chance of a haemophilic son equal to:",
+   "options": [
+    "100% of sons",
+    "25% of all daughters",
+    "none",
+    "50% of sons"
+   ],
+   "answer": 3,
+   "explain": "Half of the sons receive Xʰ."
+  },
+  {
+   "id": "BIO-0223",
+   "topic": "Cell division",
+   "difficulty": 2,
+   "q": "Crossing over occurs during:",
+   "options": [
+    "prophase I of meiosis",
+    "metaphase of mitosis",
+    "anaphase II",
+    "telophase I"
+   ],
+   "answer": 0,
+   "explain": "Homologous chromosomes exchange segments at chiasmata."
+  },
+  {
+   "id": "BIO-0224",
+   "topic": "Cell division",
+   "difficulty": 2,
+   "q": "Turner syndrome has the karyotype:",
+   "options": [
+    "47, XXY",
+    "47, XXX",
+    "46, XY",
+    "45, X"
+   ],
+   "answer": 3,
+   "explain": "One X chromosome only."
+  },
+  {
+   "id": "BIO-0225",
+   "topic": "Bioenergetics",
+   "difficulty": 2,
+   "q": "The net gain of ATP in glycolysis per glucose is:",
+   "options": [
+    "2",
+    "4",
+    "36",
+    "38"
+   ],
+   "answer": 0,
+   "explain": "Two ATP used, four made."
+  },
+  {
+   "id": "BIO-0226",
+   "topic": "Cell division",
+   "difficulty": 1,
+   "q": "The number of daughter cells produced by one meiotic division of a diploid cell is:",
+   "options": [
+    "2",
+    "1",
+    "4",
+    "8"
+   ],
+   "answer": 2,
+   "explain": "Two divisions give four haploid cells."
+  },
+  {
+   "id": "BIO-0227",
+   "topic": "Cell division",
+   "difficulty": 2,
+   "q": "During anaphase of mitosis:",
+   "options": [
+    "homologous chromosomes pair",
+    "sister chromatids separate",
+    "DNA replicates",
+    "the nuclear membrane forms"
+   ],
+   "answer": 1,
+   "explain": "Chromatids are pulled to opposite poles."
+  },
+  {
+   "id": "BIO-0228",
+   "topic": "Diversity of life",
+   "difficulty": 1,
+   "q": "Which class of vertebrates is warm-blooded and has feathers?",
+   "options": [
+    "Aves",
+    "Reptilia",
+    "Amphibia",
+    "Pisces"
+   ],
+   "answer": 0,
+   "explain": "Birds."
+  },
+  {
+   "id": "BIO-0229",
+   "topic": "Ecology",
+   "difficulty": 1,
+   "q": "The greenhouse effect is mainly caused by an increase in:",
+   "options": [
+    "oxygen",
+    "nitrogen",
+    "carbon dioxide",
+    "argon"
+   ],
+   "answer": 2,
+   "explain": "Along with methane and nitrous oxide."
+  },
+  {
+   "id": "BIO-0230",
+   "topic": "Cell biology",
+   "difficulty": 1,
+   "q": "Which structure controls the entry and exit of substances in the cell?",
+   "options": [
+    "Cell wall",
+    "Plasma membrane",
+    "Nucleolus",
+    "Cytoskeleton"
+   ],
+   "answer": 1,
+   "explain": "It is selectively permeable."
+  },
+  {
+   "id": "BIO-0231",
+   "topic": "Molecular biology",
+   "difficulty": 3,
+   "q": "Griffith's experiment with Streptococcus demonstrated:",
+   "options": [
+    "transduction",
+    "conjugation",
+    "mutation",
+    "transformation"
+   ],
+   "answer": 3,
+   "explain": "A transforming principle passes between bacteria."
+  },
+  {
+   "id": "BIO-0232",
+   "topic": "Cell division",
+   "difficulty": 2,
+   "q": "DNA replication takes place in the:",
+   "options": [
+    "G1 phase",
+    "M phase",
+    "S phase",
+    "G2 phase"
+   ],
+   "answer": 2,
+   "explain": "Synthesis phase of interphase."
+  },
+  {
+   "id": "BIO-0233",
+   "topic": "Bioenergetics",
+   "difficulty": 1,
+   "q": "ATP stands for:",
+   "options": [
+    "adenine triphosphate",
+    "adenosine diphosphate",
+    "adenosine triphosphate",
+    "amino triphosphate"
+   ],
+   "answer": 2,
+   "explain": "The cell's energy currency."
+  },
+  {
+   "id": "BIO-0234",
+   "topic": "Plant biology",
+   "difficulty": 2,
+   "q": "Which tissue produces secondary growth in stems?",
+   "options": [
+    "Vascular cambium",
+    "Apical meristem",
+    "Epidermis",
+    "Pith"
+   ],
+   "answer": 0,
+   "explain": "Lateral meristem increases girth."
+  },
+  {
+   "id": "BIO-0235",
+   "topic": "Molecular biology",
+   "difficulty": 3,
+   "q": "The lac operon is an example of:",
+   "options": [
+    "eukaryotic splicing",
+    "DNA repair",
+    "inducible gene regulation in bacteria",
+    "plasmid replication"
+   ],
+   "answer": 2,
+   "explain": "Lactose turns the genes on."
+  },
+  {
+   "id": "BIO-0236",
+   "topic": "Cell biology",
+   "difficulty": 2,
+   "q": "The fluid mosaic model describes the structure of the:",
+   "options": [
+    "nucleus",
+    "cell wall",
+    "ribosome",
+    "plasma membrane"
+   ],
+   "answer": 3,
+   "explain": "Proteins float in a fluid phospholipid bilayer."
+  },
+  {
+   "id": "BIO-0237",
+   "topic": "Diversity of life",
+   "difficulty": 1,
+   "q": "Which of these is an arthropod?",
+   "options": [
+    "Earthworm",
+    "Snail",
+    "Spider",
+    "Starfish"
+   ],
+   "answer": 2,
+   "explain": "Jointed legs and a chitinous exoskeleton."
+  },
+  {
+   "id": "BIO-0238",
+   "topic": "Evolution",
+   "difficulty": 2,
+   "q": "Genetic drift has the strongest effect in:",
+   "options": [
+    "large populations",
+    "small populations",
+    "all populations equally",
+    "populations with no mutation"
+   ],
+   "answer": 1,
+   "explain": "Chance changes allele frequencies."
+  },
+  {
+   "id": "BIO-0239",
+   "topic": "Enzymes",
+   "difficulty": 2,
+   "q": "A non-protein organic helper of an enzyme is a:",
+   "options": [
+    "coenzyme",
+    "substrate",
+    "inhibitor",
+    "product"
+   ],
+   "answer": 0,
+   "explain": "Many are derived from vitamins."
+  },
+  {
+   "id": "BIO-0240",
+   "topic": "Biological molecules",
+   "difficulty": 2,
+   "q": "Haemoglobin has which level of protein structure?",
+   "options": [
+    "Primary only",
+    "Quaternary",
+    "Secondary only",
+    "None"
+   ],
+   "answer": 1,
+   "explain": "It is made of four polypeptide chains."
+  },
+  {
+   "id": "BIO-0241",
+   "topic": "Plant biology",
+   "difficulty": 1,
+   "q": "Translocation of sugars occurs through the:",
+   "options": [
+    "phloem",
+    "xylem",
+    "cambium",
+    "cortex"
+   ],
+   "answer": 0,
+   "explain": "By mass flow (pressure flow)."
+  },
+  {
+   "id": "BIO-0242",
+   "topic": "Plant biology",
+   "difficulty": 2,
+   "q": "The hormone that promotes stem elongation is:",
+   "options": [
+    "gibberellin",
+    "abscisic acid",
+    "ethylene",
+    "cytokinin"
+   ],
+   "answer": 0,
+   "explain": "It also breaks seed dormancy."
+  },
+  {
+   "id": "BIO-0243",
+   "topic": "Ecology",
+   "difficulty": 1,
+   "q": "Which of these is a renewable resource?",
+   "options": [
+    "Coal",
+    "Solar energy",
+    "Natural gas",
+    "Petroleum"
+   ],
+   "answer": 1,
+   "explain": "Fossil fuels are non-renewable."
+  },
+  {
+   "id": "BIO-0244",
+   "topic": "Ecology",
+   "difficulty": 2,
+   "q": "The carrying capacity of an environment is:",
+   "options": [
+    "the birth rate",
+    "the death rate",
+    "the number of species",
+    "the maximum population it can support"
+   ],
+   "answer": 3,
+   "explain": "Limited by resources."
+  },
+  {
+   "id": "BIO-0245",
+   "topic": "Biological molecules",
+   "difficulty": 1,
+   "q": "Night blindness is caused by deficiency of:",
+   "options": [
+    "vitamin B",
+    "vitamin C",
+    "vitamin A",
+    "vitamin D"
+   ],
+   "answer": 2,
+   "explain": "Needed for rhodopsin."
+  },
+  {
+   "id": "BIO-0246",
+   "topic": "Diversity of life",
+   "difficulty": 2,
+   "q": "Algae are mostly:",
+   "options": [
+    "parasitic",
+    "photosynthetic and aquatic",
+    "heterotrophic",
+    "terrestrial only"
+   ],
+   "answer": 1,
+   "explain": "They contain chlorophyll."
+  },
+  {
+   "id": "BIO-0247",
+   "topic": "Diversity of life",
+   "difficulty": 2,
+   "q": "Planaria and tapeworms belong to:",
+   "options": [
+    "Nematoda",
+    "Annelida",
+    "Platyhelminthes",
+    "Cnidaria"
+   ],
+   "answer": 2,
+   "explain": "Flatworms."
+  },
+  {
+   "id": "BIO-0248",
+   "topic": "Bioenergetics",
+   "difficulty": 2,
+   "q": "Oxygen released in photosynthesis comes from:",
+   "options": [
+    "carbon dioxide",
+    "glucose",
+    "water",
+    "chlorophyll"
+   ],
+   "answer": 2,
+   "explain": "Photolysis of water."
+  },
+  {
+   "id": "BIO-0249",
+   "topic": "Genetics",
+   "difficulty": 2,
+   "q": "Colour blindness is:",
+   "options": [
+    "autosomal recessive",
+    "X-linked recessive",
+    "Y-linked",
+    "X-linked dominant"
+   ],
+   "answer": 1,
+   "explain": "A father cannot pass it to his son."
+  },
+  {
+   "id": "BIO-0250",
+   "topic": "Cell division",
+   "difficulty": 2,
+   "q": "Non-disjunction of chromosome 21 causes:",
+   "options": [
+    "Turner syndrome",
+    "Klinefelter syndrome",
+    "Cri-du-chat syndrome",
+    "Down syndrome"
+   ],
+   "answer": 3,
+   "explain": "Trisomy 21: three copies of chromosome 21."
+  },
+  {
+   "id": "BIO-0251",
+   "topic": "Cell division",
+   "difficulty": 1,
+   "q": "Mitosis produces daughter cells that are:",
+   "options": [
+    "haploid",
+    "genetically different",
+    "only gametes",
+    "genetically identical to the parent"
+   ],
+   "answer": 3,
+   "explain": "It maintains the chromosome number."
+  },
+  {
+   "id": "BIO-0252",
+   "topic": "Molecular biology",
+   "difficulty": 1,
+   "q": "Who proposed the double-helix model of DNA?",
+   "options": [
+    "Hershey and Chase",
+    "Watson and Crick",
+    "Meselson and Stahl",
+    "Griffith"
+   ],
+   "answer": 1,
+   "explain": "1953, using X-ray data from Franklin and Wilkins."
+  },
+  {
+   "id": "BIO-0253",
+   "topic": "Cell biology",
+   "difficulty": 2,
+   "q": "The nucleolus is the site of synthesis of:",
+   "options": [
+    "DNA",
+    "ATP",
+    "lipids",
+    "rRNA and ribosome subunits"
+   ],
+   "answer": 3,
+   "explain": "It assembles ribosomal subunits."
+  },
+  {
+   "id": "BIO-0254",
+   "topic": "Enzymes",
+   "difficulty": 2,
+   "q": "Which enzyme joins DNA fragments?",
+   "options": [
+    "DNA ligase",
+    "DNA polymerase",
+    "Helicase",
+    "Restriction endonuclease"
+   ],
+   "answer": 0,
+   "explain": "It seals nicks in the sugar-phosphate backbone."
+  },
+  {
+   "id": "BIO-0255",
+   "topic": "Biological molecules",
+   "difficulty": 1,
+   "q": "Iodine solution turns blue-black with:",
+   "options": [
+    "glucose",
+    "protein",
+    "starch",
+    "fat"
+   ],
+   "answer": 2,
+   "explain": "Starch forms a complex with iodine."
+  },
+  {
+   "id": "BIO-0256",
+   "topic": "Human physiology",
+   "difficulty": 1,
+   "q": "Bile is produced by the:",
+   "options": [
+    "gall bladder",
+    "liver",
+    "pancreas",
+    "stomach"
+   ],
+   "answer": 1,
+   "explain": "It is stored in the gall bladder."
+  },
+  {
+   "id": "BIO-0257",
+   "topic": "Genetics",
+   "difficulty": 2,
+   "q": "The phenotypic ratio of a dihybrid cross AaBb × AaBb is:",
+   "options": [
+    "3:1",
+    "9:3:3:1",
+    "1:2:1",
+    "1:1:1:1"
+   ],
+   "answer": 1,
+   "explain": "Mendel's law of independent assortment."
+  },
+  {
+   "id": "BIO-0258",
+   "topic": "Genetics",
+   "difficulty": 2,
+   "q": "Thalassaemia is a disorder of:",
+   "options": [
+    "clotting",
+    "haemoglobin synthesis",
+    "vision",
+    "bone formation"
+   ],
+   "answer": 1,
+   "explain": "Common in Pakistan and South Asia."
+  },
+  {
+   "id": "BIO-0259",
+   "topic": "Diversity of life",
+   "difficulty": 2,
+   "q": "Mosses belong to the group:",
+   "options": [
+    "Pteridophytes",
+    "Gymnosperms",
+    "Angiosperms",
+    "Bryophytes"
+   ],
+   "answer": 3,
+   "explain": "They lack vascular tissue."
+  },
+  {
+   "id": "BIO-0260",
+   "topic": "Human physiology",
+   "difficulty": 1,
+   "q": "The energy for muscle contraction comes directly from:",
+   "options": [
+    "ATP",
+    "glucose",
+    "fats only",
+    "DNA"
+   ],
+   "answer": 0,
+   "explain": "It powers the cross-bridge cycle."
+  }
+ ]
+}
