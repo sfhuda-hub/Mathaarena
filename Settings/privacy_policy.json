@@ -1,0 +1,191 @@
+{
+  "version": 1,
+  "updated": "2026-12-03",
+  "title": "Privacy Policy",
+  "app": "MathArena",
+  "publisher": "QuadBeans",
+  "summary": "MathArena collects very little information. Children do not need an account, we show no ads, and we never sell personal information. You can delete everything at any time in Settings.",
+  "sections": [
+    {
+      "id": "intro",
+      "heading": "1. About this policy",
+      "paragraphs": [
+        "This Privacy Policy explains what information MathArena (the \"App\") collects, why we collect it, how we use and protect it, who we share it with, and the choices and rights you and your family have. MathArena is a timed maths game for children in Grades 1 to 8, and it also includes a separate \"Test Prep\" feature of practice multiple-choice questions for university-admission preparation, intended for students aged 16 and over.",
+        "By using the App you confirm that you have read this policy. If the user is a child, we ask that a parent or legal guardian reads it with them. If you do not agree with this policy, please do not use the App."
+      ]
+    },
+    {
+      "id": "who",
+      "heading": "2. Who we are",
+      "paragraphs": [
+        "The App is published by QuadBeans (\"QuadBeans\", \"we\", \"us\", \"our\"), [REGISTERED LEGAL NAME AND ADDRESS - TO BE COMPLETED BEFORE PUBLISHING]. For the purposes of data-protection law, QuadBeans is the \"controller\" (or \"data fiduciary\") of the personal information described in this policy.",
+        "You can contact us about privacy at: [PRIVACY CONTACT EMAIL - TO BE COMPLETED BEFORE PUBLISHING]."
+      ]
+    },
+    {
+      "id": "children",
+      "heading": "3. Children's privacy",
+      "paragraphs": [
+        "The App is designed for children and we have built it to collect as little personal information as possible. A child does not need an account to play. We do not ask a child for a real name, home address, phone number, email address, photographs, voice recordings or precise location.",
+        "We comply with the principles of the U.S. Children's Online Privacy Protection Act (COPPA), the EU and UK General Data Protection Regulation rules on children's data (including Article 8 and the UK Age-Appropriate Design Code), and equivalent child-data rules in other countries where the App is offered, including Pakistan.",
+        "Parents and guardians can at any time review the information held about their child, ask us to correct or delete it, and refuse further collection, by using the in-app \"Delete my account\" option or by contacting us (see section 2). We do not knowingly collect personal information from a child beyond what is described in this policy, and we do not condition a child's participation in any activity on providing more information than is reasonably necessary.",
+        "If you believe a child has given us personal information that this policy does not describe, please contact us and we will delete it promptly."
+      ],
+      "bullets": [
+        "Children choose a nickname instead of using their real name. The App checks nicknames and blocks names that contain contact details (for example phone numbers or messaging-app names), offensive words or personal information.",
+        "We do not show third-party advertising to children and we do not use children's information for advertising or profiling.",
+        "We do not allow children to chat with, message or share content with other users."
+      ]
+    },
+    {
+      "id": "testprep",
+      "heading": "4. Test Prep (ages 16 and over)",
+      "paragraphs": [
+        "The Test Prep feature contains practice questions for university-admission preparation in Maths, Computer Science, Physics, Chemistry and Biology. It is intended for students aged 16 and over, or for younger students using it together with a parent, guardian or teacher. The App asks the user to confirm this before first use.",
+        "When a student takes a practice test the App stores, on the device, the questions shown, the answers chosen, the marks, the time taken and the date, so the student can review the test later. Practice material is provided for study only; we do not guarantee that it matches any particular examination, and we are not affiliated with any examination body or university."
+      ]
+    },
+    {
+      "id": "collect",
+      "heading": "5. Information we collect",
+      "paragraphs": [
+        "We collect only the information described below."
+      ],
+      "bullets": [
+        "Profile information you choose: a nickname (display name), an avatar picture from the choices provided, the country you select, the school grade you select, and your language and display preferences.",
+        "Game and learning data created as you play: answers given, scores, stars, experience points, levels, streaks, badges, daily-quest progress, skill mastery, time played, daily play-time limit, difficulty setting, rounds history and Test Prep history (including the questions you were asked and your answers).",
+        "Settings: for example light, dark or system appearance, sound on or off, and the daily play-time limit.",
+        "Account information, only if you choose to sign in with Google: the email address and display name that your Google account provides to the App. We never receive your Google password.",
+        "Backup data, only if you sign in and use backup: a copy of the data listed above, stored in a private application-data area of your own Google Drive that only this App can access.",
+        "Purchase status: if premium features are offered, Google Play handles payment and tells the App whether premium is active. We do not receive or store your card or bank details.",
+        "Technical information handled by third parties: when the App downloads content (for example the Test Prep question files or this policy) from our hosting provider, that provider and your network can see your device's IP address and the time of the request. We do not use this to identify you."
+      ]
+    },
+    {
+      "id": "notcollect",
+      "heading": "6. Information we do not collect",
+      "bullets": [
+        "We do not collect your precise or approximate location, contacts, photos, files, microphone or camera recordings, advertising identifier, or biometric data.",
+        "We do not use advertising networks, cross-app tracking or behavioural advertising.",
+        "At the time of writing the App does not include third-party analytics or crash-reporting services. If we add them in future, we will update this policy first and, where the law requires, ask for consent."
+      ]
+    },
+    {
+      "id": "use",
+      "heading": "7. How we use information",
+      "bullets": [
+        "To run the App: generate questions, mark answers, keep scores, levels, streaks, badges and history, and show your progress.",
+        "To personalise difficulty, for example the automatic difficulty setting that adapts to how you are doing.",
+        "To let you review past Test Prep tests and see your progress over time.",
+        "To back up and restore your progress to your own Google account, if you sign in.",
+        "To enforce the daily play-time limit set by you or your parent or guardian.",
+        "To keep the App safe and fair, for example by screening nicknames.",
+        "To provide support, respond to privacy requests and comply with legal obligations.",
+        "To improve the App using only information that is on your device or aggregated and not identifying."
+      ]
+    },
+    {
+      "id": "legal",
+      "heading": "8. Legal bases for processing",
+      "paragraphs": [
+        "Where data-protection law such as the GDPR or UK GDPR applies, we rely on the following legal bases:"
+      ],
+      "bullets": [
+        "Performance of a contract: to provide the App and its features that you ask for.",
+        "Consent: for signing in with Google and for backup, and, for children below the age of digital consent in their country, the consent of a parent or guardian. You can withdraw consent at any time by signing out or deleting your account; this does not affect earlier lawful processing.",
+        "Legitimate interests: to keep the App secure, prevent misuse and improve it, where these interests are not overridden by your rights.",
+        "Legal obligation: where we must keep or disclose information by law."
+      ]
+    },
+    {
+      "id": "sharing",
+      "heading": "9. Who we share information with",
+      "paragraphs": [
+        "We do not sell your personal information and we do not share it for advertising. We share information only with the service providers needed to run the App, who act on our instructions or under their own privacy terms:"
+      ],
+      "bullets": [
+        "Google (Google Sign-In, Google Drive application-data backup, Google Play and Google Play Billing). Their handling of your information is governed by the Google Privacy Policy at https://policies.google.com/privacy.",
+        "Our content hosting provider (GitHub), which serves the Test Prep question files and this policy. It sees the technical request information described in section 5.",
+        "The text-to-speech engine installed on your Android device, which may be provided by Google or your device maker, to speak the short welcome message. This is processed by your device's own speech service.",
+        "Professional advisers, regulators, courts or law enforcement, when we are legally required to disclose information or need to protect rights, safety or property.",
+        "A successor organisation, if QuadBeans is involved in a merger, acquisition or sale of assets. We would tell you and the new owner would have to honour this policy."
+      ]
+    },
+    {
+      "id": "global",
+      "heading": "10. Global Challenge, leaderboards and other users",
+      "paragraphs": [
+        "The Global Challenge lets a player race against an opponent from another country and shows a world ranking. In the current version, opponents are simulated by the App and ranking lists are sample data, so no information about your child is shared with other real players.",
+        "If we introduce live play against real players in future, only the nickname, avatar, selected country and points would be visible to others. Email addresses, grades and answers would never be shown. We will update this policy and, where required, obtain parental consent before enabling any such feature."
+      ]
+    },
+    {
+      "id": "storage",
+      "heading": "11. Where information is stored and how we protect it",
+      "paragraphs": [
+        "Most information stays on your device. If you sign in and use backup, a copy is stored in your own Google Drive application-data area. Data sent between the App and online services uses encrypted HTTPS connections.",
+        "We apply reasonable technical and organisational measures to protect information, including keeping data on the device, limiting what we collect and limiting access to backups to the signed-in account. No method of storage or transmission is completely secure, so we cannot guarantee absolute security. You should also protect your device with a screen lock."
+      ]
+    },
+    {
+      "id": "retention",
+      "heading": "12. How long we keep information and how to delete it",
+      "paragraphs": [
+        "Information on your device is kept until you delete it or uninstall the App. Backup data is kept in your Google Drive until you delete it or ask us to.",
+        "You can delete your information at any time: in Settings choose \"Delete my account\". This removes the profile, progress and Test Prep history from the device, clears downloaded question caches, and deletes the backup copy made by the App. You can also remove the App's data from your Google account at https://myaccount.google.com/permissions. Uninstalling the App removes the data stored on the device.",
+        "We keep privacy-request correspondence only for as long as needed to handle the request and meet legal duties."
+      ]
+    },
+    {
+      "id": "rights",
+      "heading": "13. Your rights",
+      "paragraphs": [
+        "Depending on where you live, you and, for a child, the parent or guardian, may have the right to: access the information we hold; correct inaccurate information; delete information; restrict or object to processing; receive a portable copy; withdraw consent; and lodge a complaint with a data-protection authority. Residents of the European Economic Area, the United Kingdom, Switzerland, California and other regions with privacy laws have the rights those laws give them.",
+        "California residents: we do not sell or share personal information as those terms are defined under the CCPA/CPRA, and we do not use sensitive personal information to infer characteristics about you. We will not discriminate against you for exercising your rights.",
+        "To exercise any right, use the in-app options (editing the nickname, \"Delete my account\", sign out) or contact us using the details in section 2. We may need to verify that a request comes from the account holder or the child's parent or guardian. We aim to respond within 30 days, or sooner if the law requires."
+      ]
+    },
+    {
+      "id": "transfers",
+      "heading": "14. International transfers",
+      "paragraphs": [
+        "Google and our hosting provider operate globally, so information may be processed in countries other than your own, including countries that may have different data-protection laws. Where required, these providers rely on recognised safeguards such as standard contractual clauses or equivalent mechanisms."
+      ]
+    },
+    {
+      "id": "permissions",
+      "heading": "15. Device permissions and sound",
+      "paragraphs": [
+        "The App asks only for internet access, which it uses to download Test Prep questions, this policy and, if you choose, to sign in and back up. It does not ask for access to your location, contacts, camera, microphone or storage. The App plays short sound effects and speaks a welcome message; you can turn sound off in Settings."
+      ]
+    },
+    {
+      "id": "cookies",
+      "heading": "16. Cookies and tracking",
+      "paragraphs": [
+        "The App does not use browser cookies or similar tracking technologies for advertising. We do not respond to \"Do Not Track\" signals because the App does not track users across other apps or websites."
+      ]
+    },
+    {
+      "id": "links",
+      "heading": "17. Third-party links and services",
+      "paragraphs": [
+        "The App may link to third-party websites such as Google's privacy pages. We are not responsible for their content or privacy practices, and we encourage you to read their policies."
+      ]
+    },
+    {
+      "id": "changes",
+      "heading": "18. Changes to this policy",
+      "paragraphs": [
+        "We may update this policy from time to time, for example when we add features. The \"Last updated\" date at the top shows the latest version. If a change is significant, we will tell you in the App before it takes effect, and where the law requires, ask for your or a parent's consent again."
+      ]
+    },
+    {
+      "id": "contact",
+      "heading": "19. Contact us",
+      "paragraphs": [
+        "If you have questions, concerns or requests about this policy or your information, contact QuadBeans at [PRIVACY CONTACT EMAIL - TO BE COMPLETED BEFORE PUBLISHING] or write to [REGISTERED ADDRESS - TO BE COMPLETED BEFORE PUBLISHING]. If you are not satisfied with our response, you may complain to your local data-protection authority."
+      ]
+    }
+  ]
+}
