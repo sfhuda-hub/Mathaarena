@@ -1,0 +1,804 @@
+{
+ "version": 1,
+ "updated": "2026-12-03",
+ "banks": [
+  {
+   "id": "english",
+   "name": "English",
+   "file": "english.json",
+   "count": 964
+  },
+  {
+   "id": "quant",
+   "name": "Quantitative aptitude",
+   "file": "quant.json",
+   "count": 925
+  },
+  {
+   "id": "verbal",
+   "name": "Verbal reasoning",
+   "file": "verbal.json",
+   "count": 269
+  },
+  {
+   "id": "analytical",
+   "name": "Analytical and logical reasoning",
+   "file": "analytical.json",
+   "count": 554
+  },
+  {
+   "id": "gk",
+   "name": "General knowledge",
+   "file": "gk.json",
+   "count": 648
+  },
+  {
+   "id": "math",
+   "name": "Maths",
+   "file": "math.json",
+   "count": 260
+  },
+  {
+   "id": "physics",
+   "name": "Physics",
+   "file": "physics.json",
+   "count": 260
+  },
+  {
+   "id": "chemistry",
+   "name": "Chemistry",
+   "file": "chemistry.json",
+   "count": 260
+  },
+  {
+   "id": "biology",
+   "name": "Biology",
+   "file": "biology.json",
+   "count": 260
+  },
+  {
+   "id": "cs",
+   "name": "Computer Science",
+   "file": "cs.json",
+   "count": 260
+  }
+ ],
+ "exams": [
+  {
+   "id": "mdcat",
+   "name": "MDCAT (medical college entry)",
+   "region": "Pakistan",
+   "minutes": 60,
+   "questions": 60,
+   "sections": [
+    {
+     "id": "biology",
+     "name": "Biology",
+     "bank": "biology",
+     "topics": [],
+     "weight": 35,
+     "pool": 260
+    },
+    {
+     "id": "chemistry",
+     "name": "Chemistry",
+     "bank": "chemistry",
+     "topics": [],
+     "weight": 25,
+     "pool": 260
+    },
+    {
+     "id": "physics",
+     "name": "Physics",
+     "bank": "physics",
+     "topics": [],
+     "weight": 20,
+     "pool": 260
+    },
+    {
+     "id": "english-grammar",
+     "name": "English",
+     "bank": "english",
+     "topics": [
+      "Grammar:",
+      "Vocabulary:",
+      "Words in context"
+     ],
+     "weight": 10,
+     "pool": 704
+    },
+    {
+     "id": "analytical",
+     "name": "Logical reasoning",
+     "bank": "analytical",
+     "topics": [],
+     "weight": 10,
+     "pool": 554
+    }
+   ],
+   "pool": 2022,
+   "description": "Biology, chemistry, physics, English and logical reasoning practice for medical college admission.",
+   "status": "draft"
+  },
+  {
+   "id": "ecat",
+   "name": "ECAT (engineering college entry)",
+   "region": "Pakistan",
+   "minutes": 60,
+   "questions": 60,
+   "sections": [
+    {
+     "id": "math",
+     "name": "Mathematics",
+     "bank": "math",
+     "topics": [],
+     "weight": 35,
+     "pool": 260
+    },
+    {
+     "id": "physics",
+     "name": "Physics",
+     "bank": "physics",
+     "topics": [],
+     "weight": 30,
+     "pool": 260
+    },
+    {
+     "id": "chemistry",
+     "name": "Chemistry",
+     "bank": "chemistry",
+     "topics": [],
+     "weight": 20,
+     "pool": 260
+    },
+    {
+     "id": "cs",
+     "name": "Computer science",
+     "bank": "cs",
+     "topics": [],
+     "weight": 5,
+     "pool": 260
+    },
+    {
+     "id": "english-grammar",
+     "name": "English",
+     "bank": "english",
+     "topics": [
+      "Grammar:",
+      "Vocabulary:",
+      "Words in context"
+     ],
+     "weight": 10,
+     "pool": 704
+    }
+   ],
+   "pool": 1728,
+   "description": "Mathematics, physics, chemistry, computer science and English practice for engineering admission.",
+   "status": "draft"
+  },
+  {
+   "id": "nust",
+   "name": "NUST NET practice",
+   "region": "Pakistan",
+   "minutes": 60,
+   "questions": 60,
+   "sections": [
+    {
+     "id": "math",
+     "name": "Mathematics",
+     "bank": "math",
+     "topics": [],
+     "weight": 30,
+     "pool": 260
+    },
+    {
+     "id": "physics",
+     "name": "Physics",
+     "bank": "physics",
+     "topics": [],
+     "weight": 25,
+     "pool": 260
+    },
+    {
+     "id": "chemistry",
+     "name": "Chemistry",
+     "bank": "chemistry",
+     "topics": [],
+     "weight": 15,
+     "pool": 260
+    },
+    {
+     "id": "english-grammar",
+     "name": "English",
+     "bank": "english",
+     "topics": [
+      "Grammar:",
+      "Vocabulary:",
+      "Words in context"
+     ],
+     "weight": 15,
+     "pool": 704
+    },
+    {
+     "id": "analytical",
+     "name": "Intelligence / reasoning",
+     "bank": "analytical",
+     "topics": [],
+     "weight": 15,
+     "pool": 554
+    }
+   ],
+   "pool": 2022,
+   "description": "Mixed maths, physics, chemistry, English and intelligence-style questions for NET-type tests.",
+   "status": "draft"
+  },
+  {
+   "id": "board",
+   "name": "FSc / Matric board practice",
+   "region": "Pakistan",
+   "minutes": 45,
+   "questions": 40,
+   "sections": [
+    {
+     "id": "math",
+     "name": "Mathematics",
+     "bank": "math",
+     "topics": [],
+     "weight": 20,
+     "pool": 260
+    },
+    {
+     "id": "physics",
+     "name": "Physics",
+     "bank": "physics",
+     "topics": [],
+     "weight": 20,
+     "pool": 260
+    },
+    {
+     "id": "chemistry",
+     "name": "Chemistry",
+     "bank": "chemistry",
+     "topics": [],
+     "weight": 20,
+     "pool": 260
+    },
+    {
+     "id": "biology",
+     "name": "Biology",
+     "bank": "biology",
+     "topics": [],
+     "weight": 20,
+     "pool": 260
+    },
+    {
+     "id": "cs",
+     "name": "Computer science",
+     "bank": "cs",
+     "topics": [],
+     "weight": 10,
+     "pool": 260
+    },
+    {
+     "id": "english-grammar",
+     "name": "English",
+     "bank": "english",
+     "topics": [
+      "Grammar:",
+      "Vocabulary:"
+     ],
+     "weight": 10,
+     "pool": 578
+    }
+   ],
+   "pool": 1862,
+   "description": "Concept practice across maths, physics, chemistry, biology, computer science and English.",
+   "status": "draft"
+  },
+  {
+   "id": "sat",
+   "name": "SAT practice",
+   "region": "International",
+   "minutes": 60,
+   "questions": 50,
+   "sections": [
+    {
+     "id": "english-grammar",
+     "name": "Reading and writing",
+     "bank": "english",
+     "topics": [
+      "Grammar:",
+      "Reading:",
+      "Words in context",
+      "Vocabulary: meaning"
+     ],
+     "weight": 50,
+     "pool": 504
+    },
+    {
+     "id": "quant-quant:-algebra",
+     "name": "Maths",
+     "bank": "quant",
+     "topics": [
+      "Quant: algebra",
+      "Quant: percentages",
+      "Quant: ratio",
+      "Quant: geometry",
+      "Quant: statistics",
+      "Quant: data",
+      "Quant: probability",
+      "Quant: averages"
+     ],
+     "weight": 50,
+     "pool": 494
+    }
+   ],
+   "pool": 982,
+   "description": "Reading, writing and maths practice in the style of the digital SAT (original questions).",
+   "status": "draft"
+  },
+  {
+   "id": "gat",
+   "name": "HEC GAT General practice",
+   "region": "Pakistan",
+   "minutes": 60,
+   "questions": 60,
+   "sections": [
+    {
+     "id": "quant",
+     "name": "Quantitative",
+     "bank": "quant",
+     "topics": [],
+     "weight": 34,
+     "pool": 925
+    },
+    {
+     "id": "english-grammar",
+     "name": "Verbal and English",
+     "bank": "english",
+     "topics": [
+      "Grammar:",
+      "Vocabulary:",
+      "Words in context",
+      "Idioms",
+      "One-word",
+      "Error",
+      "Reading:"
+     ],
+     "weight": 33,
+     "pool": 964
+    },
+    {
+     "id": "analytical",
+     "name": "Analytical reasoning",
+     "bank": "analytical",
+     "topics": [],
+     "weight": 33,
+     "pool": 554
+    }
+   ],
+   "pool": 2427,
+   "description": "Quantitative, verbal and analytical reasoning for graduate admission tests.",
+   "status": "draft"
+  },
+  {
+   "id": "act",
+   "name": "ACT practice",
+   "region": "International",
+   "minutes": 60,
+   "questions": 60,
+   "sections": [
+    {
+     "id": "english-grammar",
+     "name": "English",
+     "bank": "english",
+     "topics": [
+      "Grammar:",
+      "Error spotting"
+     ],
+     "weight": 30,
+     "pool": 241
+    },
+    {
+     "id": "quant-quant",
+     "name": "Mathematics",
+     "bank": "quant",
+     "topics": [
+      "Quant:"
+     ],
+     "weight": 30,
+     "pool": 925
+    },
+    {
+     "id": "english-reading",
+     "name": "Reading",
+     "bank": "english",
+     "topics": [
+      "Reading:",
+      "Words in context"
+     ],
+     "weight": 20,
+     "pool": 178
+    },
+    {
+     "id": "physics",
+     "name": "Science",
+     "bank": "physics",
+     "topics": [],
+     "weight": 10,
+     "pool": 260
+    },
+    {
+     "id": "biology",
+     "name": "Science (biology)",
+     "bank": "biology",
+     "topics": [],
+     "weight": 5,
+     "pool": 260
+    },
+    {
+     "id": "chemistry",
+     "name": "Science (chemistry)",
+     "bank": "chemistry",
+     "topics": [],
+     "weight": 5,
+     "pool": 260
+    }
+   ],
+   "pool": 2108,
+   "description": "English, maths, reading and science reasoning in an ACT-like mix.",
+   "status": "draft"
+  },
+  {
+   "id": "gre",
+   "name": "GRE General practice",
+   "region": "International",
+   "minutes": 60,
+   "questions": 50,
+   "sections": [
+    {
+     "id": "quant",
+     "name": "Quantitative reasoning",
+     "bank": "quant",
+     "topics": [],
+     "weight": 50,
+     "pool": 925
+    },
+    {
+     "id": "english-vocabulary",
+     "name": "Vocabulary and reading",
+     "bank": "english",
+     "topics": [
+      "Vocabulary:",
+      "Words in context",
+      "Reading:"
+     ],
+     "weight": 35,
+     "pool": 556
+    },
+    {
+     "id": "verbal",
+     "name": "Verbal reasoning",
+     "bank": "verbal",
+     "topics": [],
+     "weight": 15,
+     "pool": 269
+    }
+   ],
+   "pool": 1750,
+   "description": "Quantitative reasoning (including quantity comparison) and verbal vocabulary, analogies and reading.",
+   "status": "draft"
+  },
+  {
+   "id": "gmat",
+   "name": "GMAT practice",
+   "region": "International",
+   "minutes": 60,
+   "questions": 45,
+   "sections": [
+    {
+     "id": "quant",
+     "name": "Quantitative",
+     "bank": "quant",
+     "topics": [],
+     "weight": 45,
+     "pool": 925
+    },
+    {
+     "id": "analytical",
+     "name": "Reasoning",
+     "bank": "analytical",
+     "topics": [],
+     "weight": 25,
+     "pool": 554
+    },
+    {
+     "id": "english-reading",
+     "name": "Verbal (reading and error spotting)",
+     "bank": "english",
+     "topics": [
+      "Reading:",
+      "Error spotting",
+      "Grammar:"
+     ],
+     "weight": 20,
+     "pool": 293
+    },
+    {
+     "id": "verbal-verbal:-true",
+     "name": "True / false / can't tell",
+     "bank": "verbal",
+     "topics": [
+      "Verbal: true"
+     ],
+     "weight": 10,
+     "pool": 39
+    }
+   ],
+   "pool": 1795,
+   "description": "Quantitative, critical-reasoning style logic and verbal practice.",
+   "status": "draft"
+  },
+  {
+   "id": "english",
+   "name": "IELTS / TOEFL English practice",
+   "region": "International",
+   "minutes": 45,
+   "questions": 40,
+   "sections": [
+    {
+     "id": "english-vocabulary",
+     "name": "Vocabulary",
+     "bank": "english",
+     "topics": [
+      "Vocabulary:",
+      "Words in context",
+      "One-word"
+     ],
+     "weight": 30,
+     "pool": 553
+    },
+    {
+     "id": "english-grammar",
+     "name": "Grammar",
+     "bank": "english",
+     "topics": [
+      "Grammar:",
+      "Error spotting"
+     ],
+     "weight": 35,
+     "pool": 241
+    },
+    {
+     "id": "english-idioms",
+     "name": "Idioms",
+     "bank": "english",
+     "topics": [
+      "Idioms"
+     ],
+     "weight": 15,
+     "pool": 118
+    },
+    {
+     "id": "english-reading",
+     "name": "Reading",
+     "bank": "english",
+     "topics": [
+      "Reading:"
+     ],
+     "weight": 20,
+     "pool": 52
+    }
+   ],
+   "pool": 948,
+   "description": "Vocabulary, grammar, idioms and reading skills for English-test preparation (not full IELTS/TOEFL format).",
+   "status": "draft"
+  },
+  {
+   "id": "iba",
+   "name": "IBA aptitude practice",
+   "region": "Pakistan",
+   "minutes": 60,
+   "questions": 60,
+   "sections": [
+    {
+     "id": "quant",
+     "name": "Mathematical aptitude",
+     "bank": "quant",
+     "topics": [],
+     "weight": 40,
+     "pool": 925
+    },
+    {
+     "id": "analytical",
+     "name": "Logical reasoning",
+     "bank": "analytical",
+     "topics": [],
+     "weight": 30,
+     "pool": 554
+    },
+    {
+     "id": "english-grammar",
+     "name": "English",
+     "bank": "english",
+     "topics": [
+      "Grammar:",
+      "Vocabulary:",
+      "Words in context",
+      "Idioms",
+      "Error"
+     ],
+     "weight": 20,
+     "pool": 863
+    },
+    {
+     "id": "verbal",
+     "name": "Verbal",
+     "bank": "verbal",
+     "topics": [],
+     "weight": 10,
+     "pool": 269
+    }
+   ],
+   "pool": 2595,
+   "description": "Mathematical aptitude, logical reasoning and English for business-school admission tests.",
+   "status": "draft"
+  },
+  {
+   "id": "css",
+   "name": "CSS / FPSC / PPSC general knowledge",
+   "region": "Pakistan",
+   "minutes": 45,
+   "questions": 50,
+   "sections": [
+    {
+     "id": "gk",
+     "name": "General knowledge",
+     "bank": "gk",
+     "topics": [],
+     "weight": 50,
+     "pool": 648
+    },
+    {
+     "id": "english-grammar",
+     "name": "English",
+     "bank": "english",
+     "topics": [
+      "Grammar:",
+      "Vocabulary:",
+      "Words in context",
+      "Idioms",
+      "One-word",
+      "Error"
+     ],
+     "weight": 25,
+     "pool": 912
+    },
+    {
+     "id": "analytical",
+     "name": "Mental ability",
+     "bank": "analytical",
+     "topics": [],
+     "weight": 15,
+     "pool": 554
+    },
+    {
+     "id": "quant-quant:-percentages",
+     "name": "Basic arithmetic",
+     "bank": "quant",
+     "topics": [
+      "Quant: percentages",
+      "Quant: averages",
+      "Quant: ratio",
+      "Quant: profit",
+      "Quant: fractions",
+      "Quant: speed"
+     ],
+     "weight": 10,
+     "pool": 422
+    }
+   ],
+   "pool": 2520,
+   "description": "General knowledge, Pakistan affairs, Islamic studies, English and basic aptitude for public-service tests. Contains no current affairs.",
+   "status": "draft"
+  },
+  {
+   "id": "jeeneet",
+   "name": "JEE / NEET practice",
+   "region": "India",
+   "minutes": 60,
+   "questions": 60,
+   "sections": [
+    {
+     "id": "physics",
+     "name": "Physics",
+     "bank": "physics",
+     "topics": [],
+     "weight": 30,
+     "pool": 260
+    },
+    {
+     "id": "chemistry",
+     "name": "Chemistry",
+     "bank": "chemistry",
+     "topics": [],
+     "weight": 30,
+     "pool": 260
+    },
+    {
+     "id": "math",
+     "name": "Mathematics",
+     "bank": "math",
+     "topics": [],
+     "weight": 20,
+     "pool": 260
+    },
+    {
+     "id": "biology",
+     "name": "Biology",
+     "bank": "biology",
+     "topics": [],
+     "weight": 20,
+     "pool": 260
+    }
+   ],
+   "pool": 1040,
+   "description": "Physics, chemistry, maths and biology concept practice in a JEE/NEET-like mix (not tied to the NTA syllabus).",
+   "status": "draft"
+  },
+  {
+   "id": "ucat",
+   "name": "UCAT practice",
+   "region": "International",
+   "minutes": 45,
+   "questions": 45,
+   "sections": [
+    {
+     "id": "verbal",
+     "name": "Verbal reasoning",
+     "bank": "verbal",
+     "topics": [],
+     "weight": 30,
+     "pool": 269
+    },
+    {
+     "id": "english-reading",
+     "name": "Reading",
+     "bank": "english",
+     "topics": [
+      "Reading:"
+     ],
+     "weight": 20,
+     "pool": 52
+    },
+    {
+     "id": "quant-quant:-data",
+     "name": "Quantitative reasoning",
+     "bank": "quant",
+     "topics": [
+      "Quant: data",
+      "Quant: percentages",
+      "Quant: ratio",
+      "Quant: averages",
+      "Quant: speed",
+      "Quant: profit",
+      "Quant: fractions"
+     ],
+     "weight": 30,
+     "pool": 464
+    },
+    {
+     "id": "analytical",
+     "name": "Decision-making and logic",
+     "bank": "analytical",
+     "topics": [],
+     "weight": 20,
+     "pool": 554
+    }
+   ],
+   "pool": 1339,
+   "description": "Verbal reasoning, quantitative reasoning and abstract-style logic practice for medical/dental applicants.",
+   "status": "draft"
+  }
+ ]
+}

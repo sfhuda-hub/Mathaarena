@@ -1,0 +1,3774 @@
+{
+ "subject": "verbal",
+ "name": "Verbal reasoning",
+ "version": 1,
+ "count": 269,
+ "questions": [
+  {
+   "id": "VRB-0001",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Impartial : unbiased :: Volatile : ?",
+   "options": [
+    "thrifty",
+    "unstable",
+    "daunting",
+    "stable"
+   ],
+   "answer": 1,
+   "explain": "The pair shows a relationship of similar meaning, so the answer is \"unstable\"."
+  },
+  {
+   "id": "VRB-0002",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Clock : time :: Ammeter : ?",
+   "options": [
+    "current",
+    "weight",
+    "pressure",
+    "speed"
+   ],
+   "answer": 0,
+   "explain": "The relationship is \"clock measures time\"; so ammeter measures current."
+  },
+  {
+   "id": "VRB-0003",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Petal : flower :: String : ?",
+   "options": [
+    "camera",
+    "guitar",
+    "car",
+    "keyboard"
+   ],
+   "answer": 1,
+   "explain": "The relationship is \"petal is part of flower\"; so string is part of guitar."
+  },
+  {
+   "id": "VRB-0004",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\ndolphin, starfish, violin, jellyfish",
+   "options": [
+    "starfish",
+    "violin",
+    "dolphin",
+    "jellyfish"
+   ],
+   "answer": 1,
+   "explain": "starfish, dolphin, jellyfish are all sea animals; violin is not."
+  },
+  {
+   "id": "VRB-0005",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\ndolphin, jellyfish, liver, shark",
+   "options": [
+    "liver",
+    "dolphin",
+    "shark",
+    "jellyfish"
+   ],
+   "answer": 0,
+   "explain": "jellyfish, dolphin, shark are all sea animals; liver is not."
+  },
+  {
+   "id": "VRB-0006",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nTurkish, Urdu, Mars, Spanish",
+   "options": [
+    "Mars",
+    "Urdu",
+    "Spanish",
+    "Turkish"
+   ],
+   "answer": 0,
+   "explain": "Urdu, Spanish, Turkish are all languages; Mars is not."
+  },
+  {
+   "id": "VRB-0007",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nphysics, chemistry, literature, German",
+   "options": [
+    "chemistry",
+    "physics",
+    "literature",
+    "German"
+   ],
+   "answer": 3,
+   "explain": "chemistry, literature, physics are all subjects; German is not."
+  },
+  {
+   "id": "VRB-0008",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nparrot, crow, Jupiter, pigeon",
+   "options": [
+    "parrot",
+    "crow",
+    "pigeon",
+    "Jupiter"
+   ],
+   "answer": 3,
+   "explain": "parrot, crow, pigeon are all birds; Jupiter is not."
+  },
+  {
+   "id": "VRB-0009",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nturnip, brain, liver, spleen",
+   "options": [
+    "brain",
+    "turnip",
+    "spleen",
+    "liver"
+   ],
+   "answer": 1,
+   "explain": "brain, liver, spleen are all body organs; turnip is not."
+  },
+  {
+   "id": "VRB-0010",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Reticent : talkative :: Affluent : ?",
+   "options": [
+    "impoverished",
+    "prejudiced",
+    "skeptical",
+    "wealthy"
+   ],
+   "answer": 0,
+   "explain": "The pair shows a relationship of opposite meaning, so the answer is \"impoverished\"."
+  },
+  {
+   "id": "VRB-0011",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Candid : evasive :: Lavish : ?",
+   "options": [
+    "sparing",
+    "avoidable",
+    "idealistic",
+    "extravagant"
+   ],
+   "answer": 0,
+   "explain": "The pair shows a relationship of opposite meaning, so the answer is \"sparing\"."
+  },
+  {
+   "id": "VRB-0012",
+   "topic": "Verbal: true, false, can't tell",
+   "difficulty": 3,
+   "q": "Read the passage. Then decide whether the statement is true, false, or cannot be told from the passage alone.\n\nVolcanic islands are born when magma from deep in the Earth rises through the ocean floor and cools. Over thousands of years, repeated eruptions build a mountain that may finally break the surface of the sea. Hawaii, for example, is a chain of islands formed as a tectonic plate moved slowly over a fixed hot spot in the mantle. The oldest islands in the chain are those farthest from the hot spot, because they have drifted away and stopped erupting; the youngest island sits directly above it and is still volcanically active.\n\nStatement: Repeated eruptions can build up a mountain under the sea.",
+   "options": [
+    "False",
+    "Can't tell",
+    "True",
+    "The statement is partly true"
+   ],
+   "answer": 2,
+   "explain": "Stated."
+  },
+  {
+   "id": "VRB-0013",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\napple, truck, grape, mango",
+   "options": [
+    "truck",
+    "apple",
+    "mango",
+    "grape"
+   ],
+   "answer": 0,
+   "explain": "apple, mango, grape are all fruits; truck is not."
+  },
+  {
+   "id": "VRB-0014",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\npeach, copper, gold, tin",
+   "options": [
+    "tin",
+    "gold",
+    "copper",
+    "peach"
+   ],
+   "answer": 3,
+   "explain": "tin, copper, gold are all metals; peach is not."
+  },
+  {
+   "id": "VRB-0015",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Concise : wordy :: Formidable : ?",
+   "options": [
+    "current",
+    "trivial",
+    "daunting",
+    "restrained"
+   ],
+   "answer": 1,
+   "explain": "The pair shows a relationship of opposite meaning, so the answer is \"trivial\"."
+  },
+  {
+   "id": "VRB-0016",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Cynical : distrustful :: Prudent : ?",
+   "options": [
+    "arrogant",
+    "wise",
+    "dreary",
+    "rash"
+   ],
+   "answer": 1,
+   "explain": "The pair shows a relationship of similar meaning, so the answer is \"wise\"."
+  },
+  {
+   "id": "VRB-0017",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\njellyfish, lung, stomach, kidney",
+   "options": [
+    "kidney",
+    "lung",
+    "jellyfish",
+    "stomach"
+   ],
+   "answer": 2,
+   "explain": "kidney, lung, stomach are all body organs; jellyfish is not."
+  },
+  {
+   "id": "VRB-0018",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nphysics, geography, literature, Mars",
+   "options": [
+    "physics",
+    "geography",
+    "Mars",
+    "literature"
+   ],
+   "answer": 2,
+   "explain": "physics, geography, literature are all subjects; Mars is not."
+  },
+  {
+   "id": "VRB-0019",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Haughty : arrogant :: Rigid : ?",
+   "options": [
+    "playful",
+    "stiff",
+    "flexible",
+    "sound"
+   ],
+   "answer": 1,
+   "explain": "The pair shows a relationship of similar meaning, so the answer is \"stiff\"."
+  },
+  {
+   "id": "VRB-0020",
+   "topic": "Verbal: true, false, can't tell",
+   "difficulty": 3,
+   "q": "Read the passage. Then decide whether the statement is true, false, or cannot be told from the passage alone.\n\nCities are often several degrees warmer than the countryside around them. Concrete, brick and asphalt absorb heat during the day and release it slowly at night. Trees help to reduce this effect in two ways. Their leaves give shade, which keeps surfaces cooler, and they release water vapour through their leaves, a process that cools the surrounding air. A study of one large city found that streets lined with mature trees were noticeably cooler on summer afternoons than similar streets without trees. Planners now encourage planting trees along roads and around buildings.\n\nStatement: Trees cost less to plant than to cut down.",
+   "options": [
+    "True",
+    "False",
+    "Can't tell",
+    "The statement is partly true"
+   ],
+   "answer": 2,
+   "explain": "Costs are not mentioned."
+  },
+  {
+   "id": "VRB-0021",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Rigid : stiff :: Copious : ?",
+   "options": [
+    "pointless",
+    "unclear",
+    "ample",
+    "meagre"
+   ],
+   "answer": 2,
+   "explain": "The pair shows a relationship of similar meaning, so the answer is \"ample\"."
+  },
+  {
+   "id": "VRB-0022",
+   "topic": "Verbal: true, false, can't tell",
+   "difficulty": 3,
+   "q": "Read the passage. Then decide whether the statement is true, false, or cannot be told from the passage alone.\n\nThe invention of paper is traditionally traced to China, where around the beginning of the second century an official named Cai Lun reported a new method of making it from bark, rags and old fishing nets. Pulped fibres were spread thinly on a screen and dried into sheets. The technique spread slowly westward along trade routes, reaching the Islamic world in the eighth century, where paper mills were soon built in cities such as Baghdad. Paper was cheaper than parchment and easier to produce than papyrus, which helped scholars to copy and share large numbers of texts.\n\nStatement: Paper-making began in Europe.",
+   "options": [
+    "True",
+    "Can't tell",
+    "The statement is partly true",
+    "False"
+   ],
+   "answer": 3,
+   "explain": "It is traced to China."
+  },
+  {
+   "id": "VRB-0023",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Inevitable : unavoidable :: Oblivious : ?",
+   "options": [
+    "merciful",
+    "unaware",
+    "sluggish",
+    "aware"
+   ],
+   "answer": 1,
+   "explain": "The pair shows a relationship of similar meaning, so the answer is \"unaware\"."
+  },
+  {
+   "id": "VRB-0024",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Amiable : disagreeable :: Sporadic : ?",
+   "options": [
+    "constant",
+    "ample",
+    "occasional",
+    "liable"
+   ],
+   "answer": 0,
+   "explain": "The pair shows a relationship of opposite meaning, so the answer is \"constant\"."
+  },
+  {
+   "id": "VRB-0025",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nspinach, hawk, eagle, owl",
+   "options": [
+    "owl",
+    "spinach",
+    "hawk",
+    "eagle"
+   ],
+   "answer": 1,
+   "explain": "owl, eagle, hawk are all birds; spinach is not."
+  },
+  {
+   "id": "VRB-0026",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nowl, hexagon, rectangle, oval",
+   "options": [
+    "owl",
+    "rectangle",
+    "hexagon",
+    "oval"
+   ],
+   "answer": 0,
+   "explain": "rectangle, hexagon, oval are all shapes; owl is not."
+  },
+  {
+   "id": "VRB-0027",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Madrid : Spain :: Paris : ?",
+   "options": [
+    "Canada",
+    "Pakistan",
+    "China",
+    "France"
+   ],
+   "answer": 3,
+   "explain": "Madrid is the capital of Spain; likewise Paris is the capital of France."
+  },
+  {
+   "id": "VRB-0028",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Cairo : Egypt :: Madrid : ?",
+   "options": [
+    "Australia",
+    "Spain",
+    "Japan",
+    "Canada"
+   ],
+   "answer": 1,
+   "explain": "Cairo is the capital of Egypt; likewise Madrid is the capital of Spain."
+  },
+  {
+   "id": "VRB-0029",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Audacious : daring :: Lethargic : ?",
+   "options": [
+    "infertile",
+    "insignificant",
+    "sluggish",
+    "energetic"
+   ],
+   "answer": 2,
+   "explain": "The pair shows a relationship of similar meaning, so the answer is \"sluggish\"."
+  },
+  {
+   "id": "VRB-0030",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Kid : goat :: Kitten : ?",
+   "options": [
+    "hen",
+    "cat",
+    "duck",
+    "lion"
+   ],
+   "answer": 1,
+   "explain": "The relationship is \"kid young one of goat\"; so kitten young one of cat."
+  },
+  {
+   "id": "VRB-0031",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\ncabbage, onion, radish, iron",
+   "options": [
+    "onion",
+    "cabbage",
+    "iron",
+    "radish"
+   ],
+   "answer": 2,
+   "explain": "cabbage, onion, radish are all vegetables; iron is not."
+  },
+  {
+   "id": "VRB-0032",
+   "topic": "Verbal: true, false, can't tell",
+   "difficulty": 3,
+   "q": "Read the passage. Then decide whether the statement is true, false, or cannot be told from the passage alone.\n\nIn many countries, the cost of electricity from solar panels has fallen sharply over the past decade. The main reason is that the manufacturing of panels has become more efficient and operates at a much larger scale. Cheaper panels have encouraged households and businesses to install them on roofs, and some governments have supported the change with subsidies. However, solar power has a limitation: panels produce no electricity at night and less on cloudy days. To solve this, engineers are developing better batteries that store extra energy during sunny hours for use later.\n\nStatement: Solar panels produce electricity at night.",
+   "options": [
+    "Can't tell",
+    "True",
+    "False",
+    "The statement is partly true"
+   ],
+   "answer": 2,
+   "explain": "The passage says they produce none at night."
+  },
+  {
+   "id": "VRB-0033",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Meteorology : weather :: Ornithology : ?",
+   "options": [
+    "insects",
+    "plants",
+    "stars",
+    "birds"
+   ],
+   "answer": 3,
+   "explain": "The relationship is \"meteorology is the study of weather\"; so ornithology is the study of birds."
+  },
+  {
+   "id": "VRB-0034",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\npancreas, brain, Mars, kidney",
+   "options": [
+    "kidney",
+    "pancreas",
+    "brain",
+    "Mars"
+   ],
+   "answer": 3,
+   "explain": "pancreas, brain, kidney are all body organs; Mars is not."
+  },
+  {
+   "id": "VRB-0035",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nGerman, Arabic, Persian, violin",
+   "options": [
+    "Persian",
+    "German",
+    "Arabic",
+    "violin"
+   ],
+   "answer": 3,
+   "explain": "German, Arabic, Persian are all languages; violin is not."
+  },
+  {
+   "id": "VRB-0036",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nonion, whale, starfish, crab",
+   "options": [
+    "starfish",
+    "onion",
+    "whale",
+    "crab"
+   ],
+   "answer": 1,
+   "explain": "starfish, whale, crab are all sea animals; onion is not."
+  },
+  {
+   "id": "VRB-0037",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Negligent : attentive :: Diligent : ?",
+   "options": [
+    "idle",
+    "foreign",
+    "industrious",
+    "unproductive"
+   ],
+   "answer": 0,
+   "explain": "The pair shows a relationship of opposite meaning, so the answer is \"idle\"."
+  },
+  {
+   "id": "VRB-0038",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\ncarrot, cauliflower, square, potato",
+   "options": [
+    "square",
+    "carrot",
+    "cauliflower",
+    "potato"
+   ],
+   "answer": 0,
+   "explain": "carrot, cauliflower, potato are all vegetables; square is not."
+  },
+  {
+   "id": "VRB-0039",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Fickle : changeable :: Concise : ?",
+   "options": [
+    "wordy",
+    "luxurious",
+    "excused",
+    "brief"
+   ],
+   "answer": 3,
+   "explain": "The pair shows a relationship of similar meaning, so the answer is \"brief\"."
+  },
+  {
+   "id": "VRB-0040",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Dubious : certain :: Ubiquitous : ?",
+   "options": [
+    "anxious",
+    "reckless",
+    "rare",
+    "omnipresent"
+   ],
+   "answer": 2,
+   "explain": "The pair shows a relationship of opposite meaning, so the answer is \"rare\"."
+  },
+  {
+   "id": "VRB-0041",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nstomach, kidney, crab, spleen",
+   "options": [
+    "kidney",
+    "spleen",
+    "crab",
+    "stomach"
+   ],
+   "answer": 2,
+   "explain": "spleen, kidney, stomach are all body organs; crab is not."
+  },
+  {
+   "id": "VRB-0042",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\ncrab, banana, shark, whale",
+   "options": [
+    "crab",
+    "banana",
+    "whale",
+    "shark"
+   ],
+   "answer": 1,
+   "explain": "crab, whale, shark are all sea animals; banana is not."
+  },
+  {
+   "id": "VRB-0043",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nbicycle, whale, starfish, dolphin",
+   "options": [
+    "dolphin",
+    "bicycle",
+    "starfish",
+    "whale"
+   ],
+   "answer": 1,
+   "explain": "dolphin, starfish, whale are all sea animals; bicycle is not."
+  },
+  {
+   "id": "VRB-0044",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Bear : cave :: Ant : ?",
+   "options": [
+    "stable",
+    "colony",
+    "burrow",
+    "water"
+   ],
+   "answer": 1,
+   "explain": "The relationship is \"bear lives in cave\"; so ant lives in colony."
+  },
+  {
+   "id": "VRB-0045",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\npeach, guava, banana, cauliflower",
+   "options": [
+    "banana",
+    "cauliflower",
+    "guava",
+    "peach"
+   ],
+   "answer": 1,
+   "explain": "banana, peach, guava are all fruits; cauliflower is not."
+  },
+  {
+   "id": "VRB-0046",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Foal : horse :: Lamb : ?",
+   "options": [
+    "sheep",
+    "dog",
+    "goat",
+    "lion"
+   ],
+   "answer": 0,
+   "explain": "The relationship is \"foal young one of horse\"; so lamb young one of sheep."
+  },
+  {
+   "id": "VRB-0047",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Doctor : stethoscope :: Tailor : ?",
+   "options": [
+    "needle",
+    "plough",
+    "anvil",
+    "camera"
+   ],
+   "answer": 0,
+   "explain": "The relationship is \"doctor is used by stethoscope\"; so tailor is used by needle."
+  },
+  {
+   "id": "VRB-0048",
+   "topic": "Verbal: true, false, can't tell",
+   "difficulty": 3,
+   "q": "Read the passage. Then decide whether the statement is true, false, or cannot be told from the passage alone.\n\nTeenagers often feel sleepy in the morning, and research suggests this is not simply laziness. During adolescence the body's internal clock shifts so that young people naturally feel awake later at night and need to sleep later in the morning. Yet many schools begin early, which can cut into the eight to ten hours of sleep that teenagers need. Some schools that moved their start time later by an hour reported improved attendance and fewer students falling asleep in class. However, the change is not easy for every school, because it can disrupt transport and after-school activities.\n\nStatement: Teenagers in rural areas sleep longer than teenagers in cities.",
+   "options": [
+    "True",
+    "Can't tell",
+    "False",
+    "The statement is partly true"
+   ],
+   "answer": 1,
+   "explain": "No comparison is given."
+  },
+  {
+   "id": "VRB-0049",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Astronomy : stars :: Entomology : ?",
+   "options": [
+    "rocks",
+    "plants",
+    "animals",
+    "insects"
+   ],
+   "answer": 3,
+   "explain": "The relationship is \"astronomy is the study of stars\"; so entomology is the study of insects."
+  },
+  {
+   "id": "VRB-0050",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nMars, grape, apple, orange",
+   "options": [
+    "Mars",
+    "orange",
+    "grape",
+    "apple"
+   ],
+   "answer": 0,
+   "explain": "orange, grape, apple are all fruits; Mars is not."
+  },
+  {
+   "id": "VRB-0051",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Thermometer : temperature :: Compass : ?",
+   "options": [
+    "weight",
+    "current",
+    "time",
+    "direction"
+   ],
+   "answer": 3,
+   "explain": "The relationship is \"thermometer measures temperature\"; so compass measures direction."
+  },
+  {
+   "id": "VRB-0052",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\ntin, trumpet, guitar, drum",
+   "options": [
+    "drum",
+    "tin",
+    "trumpet",
+    "guitar"
+   ],
+   "answer": 1,
+   "explain": "drum, trumpet, guitar are all musical instruments; tin is not."
+  },
+  {
+   "id": "VRB-0053",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Clock : time :: Thermometer : ?",
+   "options": [
+    "length",
+    "weight",
+    "temperature",
+    "speed"
+   ],
+   "answer": 2,
+   "explain": "The relationship is \"clock measures time\"; so thermometer measures temperature."
+  },
+  {
+   "id": "VRB-0054",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Lamb : sheep :: Puppy : ?",
+   "options": [
+    "frog",
+    "dog",
+    "hen",
+    "horse"
+   ],
+   "answer": 1,
+   "explain": "The relationship is \"lamb young one of sheep\"; so puppy young one of dog."
+  },
+  {
+   "id": "VRB-0055",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Lament : mourn :: Conceal : ?",
+   "options": [
+    "criticise",
+    "hide",
+    "reveal",
+    "hinder"
+   ],
+   "answer": 1,
+   "explain": "The pair shows a relationship of similar meaning, so the answer is \"hide\"."
+  },
+  {
+   "id": "VRB-0056",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Painter : brush :: Farmer : ?",
+   "options": [
+    "saw",
+    "plough",
+    "anvil",
+    "camera"
+   ],
+   "answer": 1,
+   "explain": "The relationship is \"painter is used by brush\"; so farmer is used by plough."
+  },
+  {
+   "id": "VRB-0057",
+   "topic": "Verbal: true, false, can't tell",
+   "difficulty": 3,
+   "q": "Read the passage. Then decide whether the statement is true, false, or cannot be told from the passage alone.\n\nSome people believe that libraries are no longer needed because information is available online. Yet libraries have changed rather than disappeared. Many now offer internet access to people who have none at home, run classes in reading and computer skills, and provide quiet spaces for study. They also help visitors judge which online sources are reliable, a skill that grows more important as false information spreads quickly. A library, in this view, is less a storeroom for books than a community centre for learning.\n\nStatement: The author thinks libraries are only storerooms for books.",
+   "options": [
+    "True",
+    "Can't tell",
+    "The statement is partly true",
+    "False"
+   ],
+   "answer": 3,
+   "explain": "The author says they are more like community centres."
+  },
+  {
+   "id": "VRB-0058",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Tangible : concrete :: Meagre : ?",
+   "options": [
+    "scanty",
+    "thoughtful",
+    "flagrant",
+    "ample"
+   ],
+   "answer": 0,
+   "explain": "The pair shows a relationship of similar meaning, so the answer is \"scanty\"."
+  },
+  {
+   "id": "VRB-0059",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nwhale, shark, Uranus, seal",
+   "options": [
+    "whale",
+    "seal",
+    "Uranus",
+    "shark"
+   ],
+   "answer": 2,
+   "explain": "whale, seal, shark are all sea animals; Uranus is not."
+  },
+  {
+   "id": "VRB-0060",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Futile : pointless :: Obstinate : ?",
+   "options": [
+    "flagrant",
+    "occasional",
+    "accommodating",
+    "stubborn"
+   ],
+   "answer": 3,
+   "explain": "The pair shows a relationship of similar meaning, so the answer is \"stubborn\"."
+  },
+  {
+   "id": "VRB-0061",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Serene : placid :: Vigilant : ?",
+   "options": [
+    "unchecked",
+    "watchful",
+    "occasional",
+    "inattentive"
+   ],
+   "answer": 1,
+   "explain": "The pair shows a relationship of similar meaning, so the answer is \"watchful\"."
+  },
+  {
+   "id": "VRB-0062",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Reluctant : unwilling :: Audacious : ?",
+   "options": [
+    "reserved",
+    "daring",
+    "timid",
+    "wealthy"
+   ],
+   "answer": 1,
+   "explain": "The pair shows a relationship of similar meaning, so the answer is \"daring\"."
+  },
+  {
+   "id": "VRB-0063",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\njellyfish, Venus, Jupiter, Neptune",
+   "options": [
+    "Jupiter",
+    "Venus",
+    "Neptune",
+    "jellyfish"
+   ],
+   "answer": 3,
+   "explain": "Venus, Neptune, Jupiter are all planets; jellyfish is not."
+  },
+  {
+   "id": "VRB-0064",
+   "topic": "Verbal: true, false, can't tell",
+   "difficulty": 3,
+   "q": "Read the passage. Then decide whether the statement is true, false, or cannot be told from the passage alone.\n\nVolcanic islands are born when magma from deep in the Earth rises through the ocean floor and cools. Over thousands of years, repeated eruptions build a mountain that may finally break the surface of the sea. Hawaii, for example, is a chain of islands formed as a tectonic plate moved slowly over a fixed hot spot in the mantle. The oldest islands in the chain are those farthest from the hot spot, because they have drifted away and stopped erupting; the youngest island sits directly above it and is still volcanically active.\n\nStatement: Hawaii was formed by a single large eruption.",
+   "options": [
+    "True",
+    "Can't tell",
+    "False",
+    "The statement is partly true"
+   ],
+   "answer": 2,
+   "explain": "It formed over thousands of years from repeated eruptions as a plate moved."
+  },
+  {
+   "id": "VRB-0065",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nMercury, French, Chinese, German",
+   "options": [
+    "Mercury",
+    "German",
+    "Chinese",
+    "French"
+   ],
+   "answer": 0,
+   "explain": "German, Chinese, French are all languages; Mercury is not."
+  },
+  {
+   "id": "VRB-0066",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nChinese, German, Spanish, lung",
+   "options": [
+    "Spanish",
+    "Chinese",
+    "German",
+    "lung"
+   ],
+   "answer": 3,
+   "explain": "Spanish, Chinese, German are all languages; lung is not."
+  },
+  {
+   "id": "VRB-0067",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Ant : colony :: Bird : ?",
+   "options": [
+    "hive",
+    "monastery",
+    "burrow",
+    "nest"
+   ],
+   "answer": 3,
+   "explain": "The relationship is \"ant lives in colony\"; so bird lives in nest."
+  },
+  {
+   "id": "VRB-0068",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Hamper : facilitate :: Diminish : ?",
+   "options": [
+    "provoke",
+    "strengthen",
+    "decrease",
+    "increase"
+   ],
+   "answer": 3,
+   "explain": "The pair shows a relationship of opposite meaning, so the answer is \"increase\"."
+  },
+  {
+   "id": "VRB-0069",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nNeptune, pigeon, eagle, owl",
+   "options": [
+    "pigeon",
+    "owl",
+    "Neptune",
+    "eagle"
+   ],
+   "answer": 2,
+   "explain": "owl, pigeon, eagle are all birds; Neptune is not."
+  },
+  {
+   "id": "VRB-0070",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nbus, trumpet, tractor, tram",
+   "options": [
+    "tram",
+    "bus",
+    "trumpet",
+    "tractor"
+   ],
+   "answer": 2,
+   "explain": "tram, bus, tractor are all vehicles; trumpet is not."
+  },
+  {
+   "id": "VRB-0071",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Chick : hen :: Puppy : ?",
+   "options": [
+    "sheep",
+    "dog",
+    "duck",
+    "horse"
+   ],
+   "answer": 1,
+   "explain": "The relationship is \"chick young one of hen\"; so puppy young one of dog."
+  },
+  {
+   "id": "VRB-0072",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\npigeon, carrot, owl, parrot",
+   "options": [
+    "owl",
+    "pigeon",
+    "carrot",
+    "parrot"
+   ],
+   "answer": 2,
+   "explain": "owl, pigeon, parrot are all birds; carrot is not."
+  },
+  {
+   "id": "VRB-0073",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nstarfish, crab, peacock, dolphin",
+   "options": [
+    "dolphin",
+    "crab",
+    "starfish",
+    "peacock"
+   ],
+   "answer": 3,
+   "explain": "dolphin, starfish, crab are all sea animals; peacock is not."
+  },
+  {
+   "id": "VRB-0074",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nbus, spinach, truck, taxi",
+   "options": [
+    "bus",
+    "taxi",
+    "truck",
+    "spinach"
+   ],
+   "answer": 3,
+   "explain": "taxi, truck, bus are all vehicles; spinach is not."
+  },
+  {
+   "id": "VRB-0075",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Lion : den :: Ant : ?",
+   "options": [
+    "nest",
+    "burrow",
+    "colony",
+    "web"
+   ],
+   "answer": 2,
+   "explain": "The relationship is \"lion lives in den\"; so ant lives in colony."
+  },
+  {
+   "id": "VRB-0076",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Sporadic : constant :: Resilient : ?",
+   "options": [
+    "evasive",
+    "fragile",
+    "sparing",
+    "tough"
+   ],
+   "answer": 1,
+   "explain": "The pair shows a relationship of opposite meaning, so the answer is \"fragile\"."
+  },
+  {
+   "id": "VRB-0077",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nVenus, Jupiter, algebra, Uranus",
+   "options": [
+    "Jupiter",
+    "Venus",
+    "Uranus",
+    "algebra"
+   ],
+   "answer": 3,
+   "explain": "Jupiter, Venus, Uranus are all planets; algebra is not."
+  },
+  {
+   "id": "VRB-0078",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\npentagon, Uranus, oval, octagon",
+   "options": [
+    "octagon",
+    "oval",
+    "pentagon",
+    "Uranus"
+   ],
+   "answer": 3,
+   "explain": "octagon, oval, pentagon are all shapes; Uranus is not."
+  },
+  {
+   "id": "VRB-0079",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Horse : stable :: Rabbit : ?",
+   "options": [
+    "burrow",
+    "colony",
+    "nest",
+    "monastery"
+   ],
+   "answer": 0,
+   "explain": "The relationship is \"horse lives in stable\"; so rabbit lives in burrow."
+  },
+  {
+   "id": "VRB-0080",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Eloquent : tongue-tied :: Fervent : ?",
+   "options": [
+    "hesitant",
+    "carefree",
+    "apathetic",
+    "passionate"
+   ],
+   "answer": 2,
+   "explain": "The pair shows a relationship of opposite meaning, so the answer is \"apathetic\"."
+  },
+  {
+   "id": "VRB-0081",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\npeacock, parrot, train, sparrow",
+   "options": [
+    "train",
+    "peacock",
+    "parrot",
+    "sparrow"
+   ],
+   "answer": 0,
+   "explain": "sparrow, peacock, parrot are all birds; train is not."
+  },
+  {
+   "id": "VRB-0082",
+   "topic": "Verbal: true, false, can't tell",
+   "difficulty": 3,
+   "q": "Read the passage. Then decide whether the statement is true, false, or cannot be told from the passage alone.\n\nBefore the printing press, books in Europe were copied by hand, which took months and made them very expensive. In the fifteenth century, Johannes Gutenberg developed a system of movable metal type, in which individual letters could be arranged into a page, inked and pressed onto paper. The letters could be reused again and again. As a result, books could be produced faster and more cheaply, and more people learned to read. Historians argue that the spread of printed material helped to speed up the exchange of ideas in science, religion and politics.\n\nStatement: Gutenberg printed more than one thousand books.",
+   "options": [
+    "True",
+    "Can't tell",
+    "False",
+    "The statement is partly true"
+   ],
+   "answer": 1,
+   "explain": "The number of books he printed is not given."
+  },
+  {
+   "id": "VRB-0083",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Page : book :: Room : ?",
+   "options": [
+    "car",
+    "novel",
+    "house",
+    "tree"
+   ],
+   "answer": 2,
+   "explain": "The relationship is \"page is part of book\"; so room is part of house."
+  },
+  {
+   "id": "VRB-0084",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nkidney, crab, whale, jellyfish",
+   "options": [
+    "crab",
+    "kidney",
+    "jellyfish",
+    "whale"
+   ],
+   "answer": 1,
+   "explain": "crab, jellyfish, whale are all sea animals; kidney is not."
+  },
+  {
+   "id": "VRB-0085",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Calf : cow :: Duckling : ?",
+   "options": [
+    "cat",
+    "hen",
+    "duck",
+    "lion"
+   ],
+   "answer": 2,
+   "explain": "The relationship is \"calf young one of cow\"; so duckling young one of duck."
+  },
+  {
+   "id": "VRB-0086",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Rome : Italy :: Canberra : ?",
+   "options": [
+    "Australia",
+    "Spain",
+    "Turkey",
+    "Japan"
+   ],
+   "answer": 0,
+   "explain": "Rome is the capital of Italy; likewise Canberra is the capital of Australia."
+  },
+  {
+   "id": "VRB-0087",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Abundant : scarce :: Gregarious : ?",
+   "options": [
+    "reclusive",
+    "flowing",
+    "invalid",
+    "sociable"
+   ],
+   "answer": 0,
+   "explain": "The pair shows a relationship of opposite meaning, so the answer is \"reclusive\"."
+  },
+  {
+   "id": "VRB-0088",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nUranus, Neptune, Earth, silver",
+   "options": [
+    "Uranus",
+    "silver",
+    "Neptune",
+    "Earth"
+   ],
+   "answer": 1,
+   "explain": "Uranus, Neptune, Earth are all planets; silver is not."
+  },
+  {
+   "id": "VRB-0089",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Blacksmith : anvil :: Astronomer : ?",
+   "options": [
+    "pen",
+    "telescope",
+    "saw",
+    "stethoscope"
+   ],
+   "answer": 1,
+   "explain": "The relationship is \"blacksmith is used by anvil\"; so astronomer is used by telescope."
+  },
+  {
+   "id": "VRB-0090",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\napple, orange, cherry, Persian",
+   "options": [
+    "orange",
+    "Persian",
+    "cherry",
+    "apple"
+   ],
+   "answer": 1,
+   "explain": "orange, cherry, apple are all fruits; Persian is not."
+  },
+  {
+   "id": "VRB-0091",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nradish, French, Persian, German",
+   "options": [
+    "Persian",
+    "German",
+    "radish",
+    "French"
+   ],
+   "answer": 2,
+   "explain": "Persian, German, French are all languages; radish is not."
+  },
+  {
+   "id": "VRB-0092",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nliver, lung, bus, pancreas",
+   "options": [
+    "pancreas",
+    "lung",
+    "liver",
+    "bus"
+   ],
+   "answer": 3,
+   "explain": "lung, liver, pancreas are all body organs; bus is not."
+  },
+  {
+   "id": "VRB-0093",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Resilient : fragile :: Sporadic : ?",
+   "options": [
+    "constant",
+    "certain",
+    "occasional",
+    "boastful"
+   ],
+   "answer": 0,
+   "explain": "The pair shows a relationship of opposite meaning, so the answer is \"constant\"."
+  },
+  {
+   "id": "VRB-0094",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Calf : cow :: Kitten : ?",
+   "options": [
+    "duck",
+    "frog",
+    "cat",
+    "sheep"
+   ],
+   "answer": 2,
+   "explain": "The relationship is \"calf young one of cow\"; so kitten young one of cat."
+  },
+  {
+   "id": "VRB-0095",
+   "topic": "Verbal: true, false, can't tell",
+   "difficulty": 3,
+   "q": "Read the passage. Then decide whether the statement is true, false, or cannot be told from the passage alone.\n\nIbn al-Haytham, who lived in the tenth and eleventh centuries, changed how people understood vision. Many earlier scholars believed that the eye sent out rays that touched objects. Ibn al-Haytham argued instead that light travels from objects into the eye. To support this idea he built experiments, including a dark room with a small hole through which light entered and formed an image on a wall. His methods, which depended on careful testing rather than authority alone, made his Book of Optics influential for centuries.\n\nStatement: Ibn al-Haytham taught students in more than ten cities.",
+   "options": [
+    "True",
+    "Can't tell",
+    "False",
+    "The statement is partly true"
+   ],
+   "answer": 1,
+   "explain": "The passage gives no information about his teaching places."
+  },
+  {
+   "id": "VRB-0096",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Clock : time :: Barometer : ?",
+   "options": [
+    "direction",
+    "current",
+    "pressure",
+    "temperature"
+   ],
+   "answer": 2,
+   "explain": "The relationship is \"clock measures time\"; so barometer measures pressure."
+  },
+  {
+   "id": "VRB-0097",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Keel : boat :: Page : ?",
+   "options": [
+    "book",
+    "aeroplane",
+    "keyboard",
+    "house"
+   ],
+   "answer": 0,
+   "explain": "The relationship is \"keel is part of boat\"; so page is part of book."
+  },
+  {
+   "id": "VRB-0098",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Rabbit : burrow :: Spider : ?",
+   "options": [
+    "hive",
+    "cave",
+    "web",
+    "water"
+   ],
+   "answer": 2,
+   "explain": "The relationship is \"rabbit lives in burrow\"; so spider lives in web."
+  },
+  {
+   "id": "VRB-0099",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Impartial : prejudiced :: Ambiguous : ?",
+   "options": [
+    "modern",
+    "acquired",
+    "explicit",
+    "unclear"
+   ],
+   "answer": 2,
+   "explain": "The pair shows a relationship of opposite meaning, so the answer is \"explicit\"."
+  },
+  {
+   "id": "VRB-0100",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Madrid : Spain :: Tokyo : ?",
+   "options": [
+    "Egypt",
+    "Canada",
+    "Japan",
+    "Italy"
+   ],
+   "answer": 2,
+   "explain": "Madrid is the capital of Spain; likewise Tokyo is the capital of Japan."
+  },
+  {
+   "id": "VRB-0101",
+   "topic": "Verbal: true, false, can't tell",
+   "difficulty": 3,
+   "q": "Read the passage. Then decide whether the statement is true, false, or cannot be told from the passage alone.\n\nCities are often several degrees warmer than the countryside around them. Concrete, brick and asphalt absorb heat during the day and release it slowly at night. Trees help to reduce this effect in two ways. Their leaves give shade, which keeps surfaces cooler, and they release water vapour through their leaves, a process that cools the surrounding air. A study of one large city found that streets lined with mature trees were noticeably cooler on summer afternoons than similar streets without trees. Planners now encourage planting trees along roads and around buildings.\n\nStatement: Streets with mature trees were cooler on summer afternoons in the study.",
+   "options": [
+    "True",
+    "False",
+    "Can't tell",
+    "The statement is partly true"
+   ],
+   "answer": 0,
+   "explain": "This is stated."
+  },
+  {
+   "id": "VRB-0102",
+   "topic": "Verbal: true, false, can't tell",
+   "difficulty": 3,
+   "q": "Read the passage. Then decide whether the statement is true, false, or cannot be told from the passage alone.\n\nResearchers who study habits say that repeating an action in the same situation gradually makes it automatic. A person who drinks a glass of water every morning after brushing their teeth will, after weeks of repetition, do so almost without thinking. The time needed varies widely from person to person and from habit to habit; simple actions become automatic faster than complicated ones. Missing a single day does not ruin the process, but a long break can weaken it. The best strategy, according to many psychologists, is to start with a very small action and attach it to something already in your daily routine.\n\nStatement: Most people succeed in forming a habit on the first try.",
+   "options": [
+    "True",
+    "Can't tell",
+    "The statement is partly true",
+    "False"
+   ],
+   "answer": 1,
+   "explain": "Success rates are not given."
+  },
+  {
+   "id": "VRB-0103",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nsquare, Arabic, Urdu, Spanish",
+   "options": [
+    "Urdu",
+    "Spanish",
+    "Arabic",
+    "square"
+   ],
+   "answer": 3,
+   "explain": "Spanish, Arabic, Urdu are all languages; square is not."
+  },
+  {
+   "id": "VRB-0104",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nChinese, sitar, Spanish, Urdu",
+   "options": [
+    "sitar",
+    "Spanish",
+    "Urdu",
+    "Chinese"
+   ],
+   "answer": 0,
+   "explain": "Spanish, Urdu, Chinese are all languages; sitar is not."
+  },
+  {
+   "id": "VRB-0105",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Prolific : unproductive :: Stagnant : ?",
+   "options": [
+    "flowing",
+    "friendly",
+    "ample",
+    "motionless"
+   ],
+   "answer": 0,
+   "explain": "The pair shows a relationship of opposite meaning, so the answer is \"flowing\"."
+  },
+  {
+   "id": "VRB-0106",
+   "topic": "Verbal: true, false, can't tell",
+   "difficulty": 3,
+   "q": "Read the passage. Then decide whether the statement is true, false, or cannot be told from the passage alone.\n\nRainwater harvesting means collecting rain that falls on roofs and other surfaces and storing it for later use. In a simple system, gutters carry water from a roof into a tank. The water can be used for gardens, cleaning and, if it is filtered and treated, even for drinking. Harvesting reduces the amount of water taken from rivers and wells, and it lowers the risk of street flooding because less rain runs into the drains at once. In regions where rainfall comes in a short season, it allows families to keep water for the dry months.\n\nStatement: Every household in the region already harvests rainwater.",
+   "options": [
+    "True",
+    "Can't tell",
+    "False",
+    "The statement is partly true"
+   ],
+   "answer": 1,
+   "explain": "Usage levels are not given."
+  },
+  {
+   "id": "VRB-0107",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nsparrow, eagle, parrot, onion",
+   "options": [
+    "parrot",
+    "eagle",
+    "onion",
+    "sparrow"
+   ],
+   "answer": 2,
+   "explain": "parrot, eagle, sparrow are all birds; onion is not."
+  },
+  {
+   "id": "VRB-0108",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\ntabla, copper, nickel, lead",
+   "options": [
+    "copper",
+    "tabla",
+    "nickel",
+    "lead"
+   ],
+   "answer": 1,
+   "explain": "copper, nickel, lead are all metals; tabla is not."
+  },
+  {
+   "id": "VRB-0109",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\napple, whale, starfish, shark",
+   "options": [
+    "starfish",
+    "shark",
+    "apple",
+    "whale"
+   ],
+   "answer": 2,
+   "explain": "starfish, shark, whale are all sea animals; apple is not."
+  },
+  {
+   "id": "VRB-0110",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nTurkish, French, gold, Urdu",
+   "options": [
+    "Turkish",
+    "French",
+    "Urdu",
+    "gold"
+   ],
+   "answer": 3,
+   "explain": "French, Urdu, Turkish are all languages; gold is not."
+  },
+  {
+   "id": "VRB-0111",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Feasible : workable :: Discreet : ?",
+   "options": [
+    "tactful",
+    "outdated",
+    "genuine",
+    "indiscreet"
+   ],
+   "answer": 0,
+   "explain": "The pair shows a relationship of similar meaning, so the answer is \"tactful\"."
+  },
+  {
+   "id": "VRB-0112",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Canberra : Australia :: Ottawa : ?",
+   "options": [
+    "Canada",
+    "Japan",
+    "Italy",
+    "Spain"
+   ],
+   "answer": 0,
+   "explain": "Canberra is the capital of Australia; likewise Ottawa is the capital of Canada."
+  },
+  {
+   "id": "VRB-0113",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\ntaxi, bicycle, orange, bus",
+   "options": [
+    "bus",
+    "taxi",
+    "orange",
+    "bicycle"
+   ],
+   "answer": 2,
+   "explain": "taxi, bus, bicycle are all vehicles; orange is not."
+  },
+  {
+   "id": "VRB-0114",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nheart, circle, oval, octagon",
+   "options": [
+    "oval",
+    "circle",
+    "heart",
+    "octagon"
+   ],
+   "answer": 2,
+   "explain": "oval, circle, octagon are all shapes; heart is not."
+  },
+  {
+   "id": "VRB-0115",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Plausible : believable :: Inherent : ?",
+   "options": [
+    "innate",
+    "charming",
+    "stiff",
+    "acquired"
+   ],
+   "answer": 0,
+   "explain": "The pair shows a relationship of similar meaning, so the answer is \"innate\"."
+  },
+  {
+   "id": "VRB-0116",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Jovial : gloomy :: Futile : ?",
+   "options": [
+    "timid",
+    "fruitful",
+    "carefree",
+    "pointless"
+   ],
+   "answer": 1,
+   "explain": "The pair shows a relationship of opposite meaning, so the answer is \"fruitful\"."
+  },
+  {
+   "id": "VRB-0117",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Reluctant : eager :: Innovative : ?",
+   "options": [
+    "significant",
+    "conventional",
+    "original",
+    "flowing"
+   ],
+   "answer": 1,
+   "explain": "The pair shows a relationship of opposite meaning, so the answer is \"conventional\"."
+  },
+  {
+   "id": "VRB-0118",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nMars, carrot, potato, turnip",
+   "options": [
+    "potato",
+    "Mars",
+    "carrot",
+    "turnip"
+   ],
+   "answer": 1,
+   "explain": "potato, carrot, turnip are all vegetables; Mars is not."
+  },
+  {
+   "id": "VRB-0119",
+   "topic": "Verbal: true, false, can't tell",
+   "difficulty": 3,
+   "q": "Read the passage. Then decide whether the statement is true, false, or cannot be told from the passage alone.\n\nWhen a person speaks in public, nervousness is natural. The heart beats faster, the mouth feels dry and the hands may shake. These signs come from the body preparing for a challenge, and they are not proof that the speech will go badly. Many experienced speakers say that the feeling never disappears completely; they have learned to use it as energy. Practising aloud, knowing the opening lines by heart and breathing slowly before starting are simple ways to feel more in control. Most audiences, in fact, are friendly and want the speaker to succeed.\n\nStatement: Most people enjoy giving public speeches.",
+   "options": [
+    "True",
+    "The statement is partly true",
+    "False",
+    "Can't tell"
+   ],
+   "answer": 3,
+   "explain": "Enjoyment is not discussed."
+  },
+  {
+   "id": "VRB-0120",
+   "topic": "Verbal: true, false, can't tell",
+   "difficulty": 3,
+   "q": "Read the passage. Then decide whether the statement is true, false, or cannot be told from the passage alone.\n\nCoral reefs cover less than one percent of the ocean floor, yet they support about a quarter of all marine species. Reefs are built by tiny animals called polyps, which live in partnership with algae. The algae give the polyps food and colour, while the polyps give the algae shelter. When the water becomes too warm, the polyps push the algae out and the coral turns white, an event called bleaching. Bleached coral is not dead, but it is weak, and if the warm water continues, it may die. Scientists are studying heat-resistant corals that could help reefs survive in a warming ocean.\n\nStatement: Bleached coral is always dead.",
+   "options": [
+    "The statement is partly true",
+    "True",
+    "Can't tell",
+    "False"
+   ],
+   "answer": 3,
+   "explain": "The passage says it is not dead."
+  },
+  {
+   "id": "VRB-0121",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Kid : goat :: Lamb : ?",
+   "options": [
+    "dog",
+    "duck",
+    "cow",
+    "sheep"
+   ],
+   "answer": 3,
+   "explain": "The relationship is \"kid young one of goat\"; so lamb young one of sheep."
+  },
+  {
+   "id": "VRB-0122",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Beijing : China :: Cairo : ?",
+   "options": [
+    "Pakistan",
+    "Egypt",
+    "Italy",
+    "Australia"
+   ],
+   "answer": 1,
+   "explain": "Beijing is the capital of China; likewise Cairo is the capital of Egypt."
+  },
+  {
+   "id": "VRB-0123",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Tailor : needle :: Barber : ?",
+   "options": [
+    "brush",
+    "camera",
+    "scissors",
+    "anvil"
+   ],
+   "answer": 2,
+   "explain": "The relationship is \"tailor is used by needle\"; so barber is used by scissors."
+  },
+  {
+   "id": "VRB-0124",
+   "topic": "Verbal: true, false, can't tell",
+   "difficulty": 3,
+   "q": "Read the passage. Then decide whether the statement is true, false, or cannot be told from the passage alone.\n\nResearchers who study habits say that repeating an action in the same situation gradually makes it automatic. A person who drinks a glass of water every morning after brushing their teeth will, after weeks of repetition, do so almost without thinking. The time needed varies widely from person to person and from habit to habit; simple actions become automatic faster than complicated ones. Missing a single day does not ruin the process, but a long break can weaken it. The best strategy, according to many psychologists, is to start with a very small action and attach it to something already in your daily routine.\n\nStatement: Simple actions become automatic faster than complicated ones.",
+   "options": [
+    "False",
+    "True",
+    "The statement is partly true",
+    "Can't tell"
+   ],
+   "answer": 1,
+   "explain": "Stated."
+  },
+  {
+   "id": "VRB-0125",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nSaturn, Neptune, onion, Venus",
+   "options": [
+    "Saturn",
+    "Venus",
+    "onion",
+    "Neptune"
+   ],
+   "answer": 2,
+   "explain": "Saturn, Venus, Neptune are all planets; onion is not."
+  },
+  {
+   "id": "VRB-0126",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Speedometer : speed :: Barometer : ?",
+   "options": [
+    "direction",
+    "time",
+    "pressure",
+    "current"
+   ],
+   "answer": 2,
+   "explain": "The relationship is \"speedometer measures speed\"; so barometer measures pressure."
+  },
+  {
+   "id": "VRB-0127",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Humane : compassionate :: Dormant : ?",
+   "options": [
+    "eager",
+    "innate",
+    "inactive",
+    "active"
+   ],
+   "answer": 2,
+   "explain": "The pair shows a relationship of similar meaning, so the answer is \"inactive\"."
+  },
+  {
+   "id": "VRB-0128",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Speedometer : speed :: Clock : ?",
+   "options": [
+    "direction",
+    "time",
+    "current",
+    "weight"
+   ],
+   "answer": 1,
+   "explain": "The relationship is \"speedometer measures speed\"; so clock measures time."
+  },
+  {
+   "id": "VRB-0129",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\ntruck, train, seal, tram",
+   "options": [
+    "train",
+    "seal",
+    "truck",
+    "tram"
+   ],
+   "answer": 1,
+   "explain": "train, truck, tram are all vehicles; seal is not."
+  },
+  {
+   "id": "VRB-0130",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nTurkish, whale, shark, jellyfish",
+   "options": [
+    "jellyfish",
+    "shark",
+    "Turkish",
+    "whale"
+   ],
+   "answer": 2,
+   "explain": "jellyfish, shark, whale are all sea animals; Turkish is not."
+  },
+  {
+   "id": "VRB-0131",
+   "topic": "Verbal: true, false, can't tell",
+   "difficulty": 3,
+   "q": "Read the passage. Then decide whether the statement is true, false, or cannot be told from the passage alone.\n\nBefore the printing press, books in Europe were copied by hand, which took months and made them very expensive. In the fifteenth century, Johannes Gutenberg developed a system of movable metal type, in which individual letters could be arranged into a page, inked and pressed onto paper. The letters could be reused again and again. As a result, books could be produced faster and more cheaply, and more people learned to read. Historians argue that the spread of printed material helped to speed up the exchange of ideas in science, religion and politics.\n\nStatement: Before the printing press, books in Europe were copied by hand.",
+   "options": [
+    "False",
+    "Can't tell",
+    "The statement is partly true",
+    "True"
+   ],
+   "answer": 3,
+   "explain": "Stated in the first sentence."
+  },
+  {
+   "id": "VRB-0132",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Duckling : duck :: Foal : ?",
+   "options": [
+    "dog",
+    "lion",
+    "hen",
+    "horse"
+   ],
+   "answer": 3,
+   "explain": "The relationship is \"duckling young one of duck\"; so foal young one of horse."
+  },
+  {
+   "id": "VRB-0133",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Wheel : car :: String : ?",
+   "options": [
+    "guitar",
+    "keyboard",
+    "aeroplane",
+    "novel"
+   ],
+   "answer": 0,
+   "explain": "The relationship is \"wheel is part of car\"; so string is part of guitar."
+  },
+  {
+   "id": "VRB-0134",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\ntrain, van, tabla, truck",
+   "options": [
+    "truck",
+    "van",
+    "train",
+    "tabla"
+   ],
+   "answer": 3,
+   "explain": "truck, van, train are all vehicles; tabla is not."
+  },
+  {
+   "id": "VRB-0135",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nbus, van, taxi, Mars",
+   "options": [
+    "bus",
+    "taxi",
+    "van",
+    "Mars"
+   ],
+   "answer": 3,
+   "explain": "bus, taxi, van are all vehicles; Mars is not."
+  },
+  {
+   "id": "VRB-0136",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Vague : precise :: Astute : ?",
+   "options": [
+    "foolish",
+    "harmful",
+    "disjointed",
+    "shrewd"
+   ],
+   "answer": 0,
+   "explain": "The pair shows a relationship of opposite meaning, so the answer is \"foolish\"."
+  },
+  {
+   "id": "VRB-0137",
+   "topic": "Verbal: true, false, can't tell",
+   "difficulty": 3,
+   "q": "Read the passage. Then decide whether the statement is true, false, or cannot be told from the passage alone.\n\nCities are often several degrees warmer than the countryside around them. Concrete, brick and asphalt absorb heat during the day and release it slowly at night. Trees help to reduce this effect in two ways. Their leaves give shade, which keeps surfaces cooler, and they release water vapour through their leaves, a process that cools the surrounding air. A study of one large city found that streets lined with mature trees were noticeably cooler on summer afternoons than similar streets without trees. Planners now encourage planting trees along roads and around buildings.\n\nStatement: Trees cool the air only by providing shade.",
+   "options": [
+    "True",
+    "Can't tell",
+    "The statement is partly true",
+    "False"
+   ],
+   "answer": 3,
+   "explain": "They also release water vapour."
+  },
+  {
+   "id": "VRB-0138",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Carpenter : saw :: Surgeon : ?",
+   "options": [
+    "scalpel",
+    "stethoscope",
+    "plough",
+    "brush"
+   ],
+   "answer": 0,
+   "explain": "The relationship is \"carpenter is used by saw\"; so surgeon is used by scalpel."
+  },
+  {
+   "id": "VRB-0139",
+   "topic": "Verbal: true, false, can't tell",
+   "difficulty": 3,
+   "q": "Read the passage. Then decide whether the statement is true, false, or cannot be told from the passage alone.\n\nBefore the printing press, books in Europe were copied by hand, which took months and made them very expensive. In the fifteenth century, Johannes Gutenberg developed a system of movable metal type, in which individual letters could be arranged into a page, inked and pressed onto paper. The letters could be reused again and again. As a result, books could be produced faster and more cheaply, and more people learned to read. Historians argue that the spread of printed material helped to speed up the exchange of ideas in science, religion and politics.\n\nStatement: Gutenberg's invention happened in the twelfth century.",
+   "options": [
+    "True",
+    "Can't tell",
+    "The statement is partly true",
+    "False"
+   ],
+   "answer": 3,
+   "explain": "The passage says the fifteenth century."
+  },
+  {
+   "id": "VRB-0140",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Hamper : hinder :: Pacify : ?",
+   "options": [
+    "discourage",
+    "please",
+    "provoke",
+    "placate"
+   ],
+   "answer": 3,
+   "explain": "The pair shows a relationship of similar meaning, so the answer is \"placate\"."
+  },
+  {
+   "id": "VRB-0141",
+   "topic": "Verbal: true, false, can't tell",
+   "difficulty": 3,
+   "q": "Read the passage. Then decide whether the statement is true, false, or cannot be told from the passage alone.\n\nThe invention of paper is traditionally traced to China, where around the beginning of the second century an official named Cai Lun reported a new method of making it from bark, rags and old fishing nets. Pulped fibres were spread thinly on a screen and dried into sheets. The technique spread slowly westward along trade routes, reaching the Islamic world in the eighth century, where paper mills were soon built in cities such as Baghdad. Paper was cheaper than parchment and easier to produce than papyrus, which helped scholars to copy and share large numbers of texts.\n\nStatement: Cai Lun was the only person who made paper in ancient China.",
+   "options": [
+    "Can't tell",
+    "True",
+    "False",
+    "The statement is partly true"
+   ],
+   "answer": 0,
+   "explain": "The passage does not say."
+  },
+  {
+   "id": "VRB-0142",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nsitar, flute, algebra, guitar",
+   "options": [
+    "guitar",
+    "flute",
+    "sitar",
+    "algebra"
+   ],
+   "answer": 3,
+   "explain": "guitar, flute, sitar are all musical instruments; algebra is not."
+  },
+  {
+   "id": "VRB-0143",
+   "topic": "Verbal: true, false, can't tell",
+   "difficulty": 3,
+   "q": "Read the passage. Then decide whether the statement is true, false, or cannot be told from the passage alone.\n\nHoneybees communicate the location of food through a movement known as the waggle dance. When a worker returns to the hive after finding flowers, she moves in a figure-eight pattern, shaking her body during the straight middle part. The angle of this straight run, measured against the vertical direction of the honeycomb, shows the direction of the food relative to the sun. The longer she waggles, the farther the flowers are. Other bees follow the dance in the dark of the hive and then fly directly to the source.\n\nStatement: Bees perform the dance outside the hive in bright light.",
+   "options": [
+    "True",
+    "False",
+    "The statement is partly true",
+    "Can't tell"
+   ],
+   "answer": 1,
+   "explain": "Other bees follow the dance in the dark of the hive."
+  },
+  {
+   "id": "VRB-0144",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nChinese, Arabic, Turkish, sparrow",
+   "options": [
+    "Turkish",
+    "Arabic",
+    "Chinese",
+    "sparrow"
+   ],
+   "answer": 3,
+   "explain": "Turkish, Arabic, Chinese are all languages; sparrow is not."
+  },
+  {
+   "id": "VRB-0145",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nzinc, copper, jellyfish, iron",
+   "options": [
+    "zinc",
+    "iron",
+    "copper",
+    "jellyfish"
+   ],
+   "answer": 3,
+   "explain": "zinc, iron, copper are all metals; jellyfish is not."
+  },
+  {
+   "id": "VRB-0146",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nTurkish, Spanish, Persian, taxi",
+   "options": [
+    "taxi",
+    "Persian",
+    "Spanish",
+    "Turkish"
+   ],
+   "answer": 0,
+   "explain": "Persian, Spanish, Turkish are all languages; taxi is not."
+  },
+  {
+   "id": "VRB-0147",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Islamabad : Pakistan :: Canberra : ?",
+   "options": [
+    "Italy",
+    "Australia",
+    "Spain",
+    "Japan"
+   ],
+   "answer": 1,
+   "explain": "Islamabad is the capital of Pakistan; likewise Canberra is the capital of Australia."
+  },
+  {
+   "id": "VRB-0148",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Thermometer : temperature :: Ruler : ?",
+   "options": [
+    "direction",
+    "time",
+    "current",
+    "length"
+   ],
+   "answer": 3,
+   "explain": "The relationship is \"thermometer measures temperature\"; so ruler measures length."
+  },
+  {
+   "id": "VRB-0149",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Kid : goat :: Puppy : ?",
+   "options": [
+    "cat",
+    "frog",
+    "dog",
+    "hen"
+   ],
+   "answer": 2,
+   "explain": "The relationship is \"kid young one of goat\"; so puppy young one of dog."
+  },
+  {
+   "id": "VRB-0150",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Madrid : Spain :: Ottawa : ?",
+   "options": [
+    "Japan",
+    "Canada",
+    "Italy",
+    "Egypt"
+   ],
+   "answer": 1,
+   "explain": "Madrid is the capital of Spain; likewise Ottawa is the capital of Canada."
+  },
+  {
+   "id": "VRB-0151",
+   "topic": "Verbal: true, false, can't tell",
+   "difficulty": 3,
+   "q": "Read the passage. Then decide whether the statement is true, false, or cannot be told from the passage alone.\n\nIbn al-Haytham, who lived in the tenth and eleventh centuries, changed how people understood vision. Many earlier scholars believed that the eye sent out rays that touched objects. Ibn al-Haytham argued instead that light travels from objects into the eye. To support this idea he built experiments, including a dark room with a small hole through which light entered and formed an image on a wall. His methods, which depended on careful testing rather than authority alone, made his Book of Optics influential for centuries.\n\nStatement: Ibn al-Haytham's dark-room experiment used a large window.",
+   "options": [
+    "True",
+    "Can't tell",
+    "The statement is partly true",
+    "False"
+   ],
+   "answer": 3,
+   "explain": "The passage says a small hole was used."
+  },
+  {
+   "id": "VRB-0152",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Formidable : daunting :: Gregarious : ?",
+   "options": [
+    "tough",
+    "industrious",
+    "reclusive",
+    "sociable"
+   ],
+   "answer": 3,
+   "explain": "The pair shows a relationship of similar meaning, so the answer is \"sociable\"."
+  },
+  {
+   "id": "VRB-0153",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Paris : France :: Ottawa : ?",
+   "options": [
+    "Canada",
+    "Turkey",
+    "Australia",
+    "Japan"
+   ],
+   "answer": 0,
+   "explain": "Paris is the capital of France; likewise Ottawa is the capital of Canada."
+  },
+  {
+   "id": "VRB-0154",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Inept : clumsy :: Vague : ?",
+   "options": [
+    "indistinct",
+    "playful",
+    "precise",
+    "thrifty"
+   ],
+   "answer": 0,
+   "explain": "The pair shows a relationship of similar meaning, so the answer is \"indistinct\"."
+  },
+  {
+   "id": "VRB-0155",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Futile : fruitful :: Lavish : ?",
+   "options": [
+    "active",
+    "inhumane",
+    "sparing",
+    "extravagant"
+   ],
+   "answer": 2,
+   "explain": "The pair shows a relationship of opposite meaning, so the answer is \"sparing\"."
+  },
+  {
+   "id": "VRB-0156",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\napple, triangle, hexagon, circle",
+   "options": [
+    "triangle",
+    "circle",
+    "apple",
+    "hexagon"
+   ],
+   "answer": 2,
+   "explain": "triangle, circle, hexagon are all shapes; apple is not."
+  },
+  {
+   "id": "VRB-0157",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Cartography : maps :: Entomology : ?",
+   "options": [
+    "animals",
+    "insects",
+    "birds",
+    "plants"
+   ],
+   "answer": 1,
+   "explain": "The relationship is \"cartography is the study of maps\"; so entomology is the study of insects."
+  },
+  {
+   "id": "VRB-0158",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Audacious : daring :: Quaint : ?",
+   "options": [
+    "daunting",
+    "charming",
+    "modern",
+    "fervent"
+   ],
+   "answer": 1,
+   "explain": "The pair shows a relationship of similar meaning, so the answer is \"charming\"."
+  },
+  {
+   "id": "VRB-0159",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Petal : flower :: Chapter : ?",
+   "options": [
+    "camera",
+    "aeroplane",
+    "book",
+    "novel"
+   ],
+   "answer": 3,
+   "explain": "The relationship is \"petal is part of flower\"; so chapter is part of novel."
+  },
+  {
+   "id": "VRB-0160",
+   "topic": "Verbal: true, false, can't tell",
+   "difficulty": 3,
+   "q": "Read the passage. Then decide whether the statement is true, false, or cannot be told from the passage alone.\n\nTeenagers often feel sleepy in the morning, and research suggests this is not simply laziness. During adolescence the body's internal clock shifts so that young people naturally feel awake later at night and need to sleep later in the morning. Yet many schools begin early, which can cut into the eight to ten hours of sleep that teenagers need. Some schools that moved their start time later by an hour reported improved attendance and fewer students falling asleep in class. However, the change is not easy for every school, because it can disrupt transport and after-school activities.\n\nStatement: Teenagers' internal clocks shift during adolescence.",
+   "options": [
+    "True",
+    "Can't tell",
+    "False",
+    "The statement is partly true"
+   ],
+   "answer": 0,
+   "explain": "Stated."
+  },
+  {
+   "id": "VRB-0161",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nbicycle, tram, hawk, truck",
+   "options": [
+    "tram",
+    "truck",
+    "hawk",
+    "bicycle"
+   ],
+   "answer": 2,
+   "explain": "tram, truck, bicycle are all vehicles; hawk is not."
+  },
+  {
+   "id": "VRB-0162",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Oblivious : aware :: Nimble : ?",
+   "options": [
+    "skeptical",
+    "agile",
+    "invalid",
+    "clumsy"
+   ],
+   "answer": 3,
+   "explain": "The pair shows a relationship of opposite meaning, so the answer is \"clumsy\"."
+  },
+  {
+   "id": "VRB-0163",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Unanimous : undivided :: Pragmatic : ?",
+   "options": [
+    "native",
+    "original",
+    "practical",
+    "idealistic"
+   ],
+   "answer": 2,
+   "explain": "The pair shows a relationship of similar meaning, so the answer is \"practical\"."
+  },
+  {
+   "id": "VRB-0164",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Ammeter : current :: Speedometer : ?",
+   "options": [
+    "speed",
+    "pressure",
+    "temperature",
+    "direction"
+   ],
+   "answer": 0,
+   "explain": "The relationship is \"ammeter measures current\"; so speedometer measures speed."
+  },
+  {
+   "id": "VRB-0165",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Bird : nest :: Bee : ?",
+   "options": [
+    "hive",
+    "web",
+    "burrow",
+    "colony"
+   ],
+   "answer": 0,
+   "explain": "The relationship is \"bird lives in nest\"; so bee lives in hive."
+  },
+  {
+   "id": "VRB-0166",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Wane : wax :: Hamper : ?",
+   "options": [
+    "facilitate",
+    "allow",
+    "reveal",
+    "hinder"
+   ],
+   "answer": 0,
+   "explain": "The pair shows a relationship of opposite meaning, so the answer is \"facilitate\"."
+  },
+  {
+   "id": "VRB-0167",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Room : house :: Petal : ?",
+   "options": [
+    "camera",
+    "aeroplane",
+    "guitar",
+    "flower"
+   ],
+   "answer": 3,
+   "explain": "The relationship is \"room is part of house\"; so petal is part of flower."
+  },
+  {
+   "id": "VRB-0168",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Arduous : effortless :: Rigid : ?",
+   "options": [
+    "indiscreet",
+    "flexible",
+    "current",
+    "stiff"
+   ],
+   "answer": 1,
+   "explain": "The pair shows a relationship of opposite meaning, so the answer is \"flexible\"."
+  },
+  {
+   "id": "VRB-0169",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Prolific : productive :: Resilient : ?",
+   "options": [
+    "undivided",
+    "flagrant",
+    "tough",
+    "fragile"
+   ],
+   "answer": 2,
+   "explain": "The pair shows a relationship of similar meaning, so the answer is \"tough\"."
+  },
+  {
+   "id": "VRB-0170",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Tadpole : frog :: Duckling : ?",
+   "options": [
+    "goat",
+    "duck",
+    "cow",
+    "cat"
+   ],
+   "answer": 1,
+   "explain": "The relationship is \"tadpole young one of frog\"; so duckling young one of duck."
+  },
+  {
+   "id": "VRB-0171",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\ntram, eagle, parrot, peacock",
+   "options": [
+    "eagle",
+    "parrot",
+    "peacock",
+    "tram"
+   ],
+   "answer": 3,
+   "explain": "parrot, peacock, eagle are all birds; tram is not."
+  },
+  {
+   "id": "VRB-0172",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Vigilant : inattentive :: Opulent : ?",
+   "options": [
+    "attentive",
+    "genuine",
+    "luxurious",
+    "austere"
+   ],
+   "answer": 3,
+   "explain": "The pair shows a relationship of opposite meaning, so the answer is \"austere\"."
+  },
+  {
+   "id": "VRB-0173",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Futile : fruitful :: Benevolent : ?",
+   "options": [
+    "distant",
+    "implausible",
+    "malicious",
+    "kind-hearted"
+   ],
+   "answer": 2,
+   "explain": "The pair shows a relationship of opposite meaning, so the answer is \"malicious\"."
+  },
+  {
+   "id": "VRB-0174",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Oblivious : aware :: Pensive : ?",
+   "options": [
+    "dull",
+    "energetic",
+    "thoughtful",
+    "carefree"
+   ],
+   "answer": 3,
+   "explain": "The pair shows a relationship of opposite meaning, so the answer is \"carefree\"."
+  },
+  {
+   "id": "VRB-0175",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nliver, drum, piano, guitar",
+   "options": [
+    "guitar",
+    "liver",
+    "piano",
+    "drum"
+   ],
+   "answer": 1,
+   "explain": "guitar, piano, drum are all musical instruments; liver is not."
+  },
+  {
+   "id": "VRB-0176",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Farmer : plough :: Blacksmith : ?",
+   "options": [
+    "anvil",
+    "camera",
+    "saw",
+    "pen"
+   ],
+   "answer": 0,
+   "explain": "The relationship is \"farmer is used by plough\"; so blacksmith is used by anvil."
+  },
+  {
+   "id": "VRB-0177",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Unanimous : divided :: Formidable : ?",
+   "options": [
+    "reckless",
+    "avoidable",
+    "trivial",
+    "daunting"
+   ],
+   "answer": 2,
+   "explain": "The pair shows a relationship of opposite meaning, so the answer is \"trivial\"."
+  },
+  {
+   "id": "VRB-0178",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Rome : Italy :: Tokyo : ?",
+   "options": [
+    "Canada",
+    "Japan",
+    "Australia",
+    "Egypt"
+   ],
+   "answer": 1,
+   "explain": "Rome is the capital of Italy; likewise Tokyo is the capital of Japan."
+  },
+  {
+   "id": "VRB-0179",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nFrench, Urdu, cherry, Persian",
+   "options": [
+    "cherry",
+    "Urdu",
+    "French",
+    "Persian"
+   ],
+   "answer": 0,
+   "explain": "French, Urdu, Persian are all languages; cherry is not."
+  },
+  {
+   "id": "VRB-0180",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Spurious : bogus :: Tedious : ?",
+   "options": [
+    "extravagant",
+    "exciting",
+    "evasive",
+    "boring"
+   ],
+   "answer": 3,
+   "explain": "The pair shows a relationship of similar meaning, so the answer is \"boring\"."
+  },
+  {
+   "id": "VRB-0181",
+   "topic": "Verbal: true, false, can't tell",
+   "difficulty": 3,
+   "q": "Read the passage. Then decide whether the statement is true, false, or cannot be told from the passage alone.\n\nSome people believe that libraries are no longer needed because information is available online. Yet libraries have changed rather than disappeared. Many now offer internet access to people who have none at home, run classes in reading and computer skills, and provide quiet spaces for study. They also help visitors judge which online sources are reliable, a skill that grows more important as false information spreads quickly. A library, in this view, is less a storeroom for books than a community centre for learning.\n\nStatement: Libraries provide internet access to some people.",
+   "options": [
+    "False",
+    "Can't tell",
+    "True",
+    "The statement is partly true"
+   ],
+   "answer": 2,
+   "explain": "Stated."
+  },
+  {
+   "id": "VRB-0182",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\njellyfish, crab, octopus, truck",
+   "options": [
+    "truck",
+    "jellyfish",
+    "crab",
+    "octopus"
+   ],
+   "answer": 0,
+   "explain": "crab, jellyfish, octopus are all sea animals; truck is not."
+  },
+  {
+   "id": "VRB-0183",
+   "topic": "Verbal: true, false, can't tell",
+   "difficulty": 3,
+   "q": "Read the passage. Then decide whether the statement is true, false, or cannot be told from the passage alone.\n\nIn many countries, the cost of electricity from solar panels has fallen sharply over the past decade. The main reason is that the manufacturing of panels has become more efficient and operates at a much larger scale. Cheaper panels have encouraged households and businesses to install them on roofs, and some governments have supported the change with subsidies. However, solar power has a limitation: panels produce no electricity at night and less on cloudy days. To solve this, engineers are developing better batteries that store extra energy during sunny hours for use later.\n\nStatement: Panels produce less electricity on cloudy days.",
+   "options": [
+    "False",
+    "The statement is partly true",
+    "Can't tell",
+    "True"
+   ],
+   "answer": 3,
+   "explain": "Stated."
+  },
+  {
+   "id": "VRB-0184",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nbrain, kidney, heart, Spanish",
+   "options": [
+    "Spanish",
+    "brain",
+    "kidney",
+    "heart"
+   ],
+   "answer": 0,
+   "explain": "brain, kidney, heart are all body organs; Spanish is not."
+  },
+  {
+   "id": "VRB-0185",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Tedious : exciting :: Nonchalant : ?",
+   "options": [
+    "anxious",
+    "explicit",
+    "unconcerned",
+    "current"
+   ],
+   "answer": 0,
+   "explain": "The pair shows a relationship of opposite meaning, so the answer is \"anxious\"."
+  },
+  {
+   "id": "VRB-0186",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\ntabla, oval, trumpet, violin",
+   "options": [
+    "oval",
+    "trumpet",
+    "violin",
+    "tabla"
+   ],
+   "answer": 0,
+   "explain": "trumpet, violin, tabla are all musical instruments; oval is not."
+  },
+  {
+   "id": "VRB-0187",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Oblivious : aware :: Feasible : ?",
+   "options": [
+    "inhumane",
+    "skilful",
+    "workable",
+    "impractical"
+   ],
+   "answer": 3,
+   "explain": "The pair shows a relationship of opposite meaning, so the answer is \"impractical\"."
+  },
+  {
+   "id": "VRB-0188",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nUrdu, cauliflower, carrot, cabbage",
+   "options": [
+    "cabbage",
+    "carrot",
+    "Urdu",
+    "cauliflower"
+   ],
+   "answer": 2,
+   "explain": "cabbage, carrot, cauliflower are all vegetables; Urdu is not."
+  },
+  {
+   "id": "VRB-0189",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\ntruck, tram, Earth, taxi",
+   "options": [
+    "tram",
+    "taxi",
+    "truck",
+    "Earth"
+   ],
+   "answer": 3,
+   "explain": "tram, taxi, truck are all vehicles; Earth is not."
+  },
+  {
+   "id": "VRB-0190",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Room : house :: Wing : ?",
+   "options": [
+    "guitar",
+    "aeroplane",
+    "boat",
+    "book"
+   ],
+   "answer": 1,
+   "explain": "The relationship is \"room is part of house\"; so wing is part of aeroplane."
+  },
+  {
+   "id": "VRB-0191",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Beijing : China :: Rome : ?",
+   "options": [
+    "Egypt",
+    "Turkey",
+    "Italy",
+    "Canada"
+   ],
+   "answer": 2,
+   "explain": "Beijing is the capital of China; likewise Rome is the capital of Italy."
+  },
+  {
+   "id": "VRB-0192",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Imminent : impending :: Elusive : ?",
+   "options": [
+    "ideal",
+    "practical",
+    "obvious",
+    "evasive"
+   ],
+   "answer": 3,
+   "explain": "The pair shows a relationship of similar meaning, so the answer is \"evasive\"."
+  },
+  {
+   "id": "VRB-0193",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Flourish : thrive :: Mitigate : ?",
+   "options": [
+    "scatter",
+    "alleviate",
+    "decrease",
+    "aggravate"
+   ],
+   "answer": 1,
+   "explain": "The pair shows a relationship of similar meaning, so the answer is \"alleviate\"."
+  },
+  {
+   "id": "VRB-0194",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\noval, rectangle, octagon, Turkish",
+   "options": [
+    "oval",
+    "octagon",
+    "Turkish",
+    "rectangle"
+   ],
+   "answer": 2,
+   "explain": "oval, octagon, rectangle are all shapes; Turkish is not."
+  },
+  {
+   "id": "VRB-0195",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Inevitable : avoidable :: Reticent : ?",
+   "options": [
+    "inattentive",
+    "current",
+    "talkative",
+    "reserved"
+   ],
+   "answer": 2,
+   "explain": "The pair shows a relationship of opposite meaning, so the answer is \"talkative\"."
+  },
+  {
+   "id": "VRB-0196",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Exemplary : ideal :: Concise : ?",
+   "options": [
+    "brief",
+    "flagrant",
+    "trivial",
+    "wordy"
+   ],
+   "answer": 0,
+   "explain": "The pair shows a relationship of similar meaning, so the answer is \"brief\"."
+  },
+  {
+   "id": "VRB-0197",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nTurkish, Persian, Neptune, German",
+   "options": [
+    "Neptune",
+    "German",
+    "Persian",
+    "Turkish"
+   ],
+   "answer": 0,
+   "explain": "German, Persian, Turkish are all languages; Neptune is not."
+  },
+  {
+   "id": "VRB-0198",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nJupiter, Neptune, tram, Saturn",
+   "options": [
+    "Neptune",
+    "tram",
+    "Saturn",
+    "Jupiter"
+   ],
+   "answer": 1,
+   "explain": "Neptune, Saturn, Jupiter are all planets; tram is not."
+  },
+  {
+   "id": "VRB-0199",
+   "topic": "Verbal: true, false, can't tell",
+   "difficulty": 3,
+   "q": "Read the passage. Then decide whether the statement is true, false, or cannot be told from the passage alone.\n\nSome people believe that libraries are no longer needed because information is available online. Yet libraries have changed rather than disappeared. Many now offer internet access to people who have none at home, run classes in reading and computer skills, and provide quiet spaces for study. They also help visitors judge which online sources are reliable, a skill that grows more important as false information spreads quickly. A library, in this view, is less a storeroom for books than a community centre for learning.\n\nStatement: Most visitors to libraries are over sixty.",
+   "options": [
+    "True",
+    "Can't tell",
+    "False",
+    "The statement is partly true"
+   ],
+   "answer": 1,
+   "explain": "No age data is given."
+  },
+  {
+   "id": "VRB-0200",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\njellyfish, violin, octopus, starfish",
+   "options": [
+    "violin",
+    "starfish",
+    "octopus",
+    "jellyfish"
+   ],
+   "answer": 0,
+   "explain": "starfish, octopus, jellyfish are all sea animals; violin is not."
+  },
+  {
+   "id": "VRB-0201",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Cartography : maps :: Ornithology : ?",
+   "options": [
+    "stars",
+    "insects",
+    "plants",
+    "birds"
+   ],
+   "answer": 3,
+   "explain": "The relationship is \"cartography is the study of maps\"; so ornithology is the study of birds."
+  },
+  {
+   "id": "VRB-0202",
+   "topic": "Verbal: true, false, can't tell",
+   "difficulty": 3,
+   "q": "Read the passage. Then decide whether the statement is true, false, or cannot be told from the passage alone.\n\nResearchers who study habits say that repeating an action in the same situation gradually makes it automatic. A person who drinks a glass of water every morning after brushing their teeth will, after weeks of repetition, do so almost without thinking. The time needed varies widely from person to person and from habit to habit; simple actions become automatic faster than complicated ones. Missing a single day does not ruin the process, but a long break can weaken it. The best strategy, according to many psychologists, is to start with a very small action and attach it to something already in your daily routine.\n\nStatement: All habits take exactly the same time to form.",
+   "options": [
+    "False",
+    "True",
+    "Can't tell",
+    "The statement is partly true"
+   ],
+   "answer": 0,
+   "explain": "The time varies widely."
+  },
+  {
+   "id": "VRB-0203",
+   "topic": "Verbal: true, false, can't tell",
+   "difficulty": 3,
+   "q": "Read the passage. Then decide whether the statement is true, false, or cannot be told from the passage alone.\n\nTeenagers often feel sleepy in the morning, and research suggests this is not simply laziness. During adolescence the body's internal clock shifts so that young people naturally feel awake later at night and need to sleep later in the morning. Yet many schools begin early, which can cut into the eight to ten hours of sleep that teenagers need. Some schools that moved their start time later by an hour reported improved attendance and fewer students falling asleep in class. However, the change is not easy for every school, because it can disrupt transport and after-school activities.\n\nStatement: Starting school later always solves the problem of sleepy students.",
+   "options": [
+    "True",
+    "Can't tell",
+    "False",
+    "The statement is partly true"
+   ],
+   "answer": 2,
+   "explain": "The passage says it is not easy and is not guaranteed."
+  },
+  {
+   "id": "VRB-0204",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Obstinate : accommodating :: Reticent : ?",
+   "options": [
+    "unprincipled",
+    "talkative",
+    "careless",
+    "reserved"
+   ],
+   "answer": 1,
+   "explain": "The pair shows a relationship of opposite meaning, so the answer is \"talkative\"."
+  },
+  {
+   "id": "VRB-0205",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Beijing : China :: Madrid : ?",
+   "options": [
+    "Australia",
+    "Pakistan",
+    "Egypt",
+    "Spain"
+   ],
+   "answer": 3,
+   "explain": "Beijing is the capital of China; likewise Madrid is the capital of Spain."
+  },
+  {
+   "id": "VRB-0206",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Nimble : clumsy :: Sporadic : ?",
+   "options": [
+    "occasional",
+    "dejected",
+    "harmful",
+    "constant"
+   ],
+   "answer": 3,
+   "explain": "The pair shows a relationship of opposite meaning, so the answer is \"constant\"."
+  },
+  {
+   "id": "VRB-0207",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nbicycle, truck, Arabic, train",
+   "options": [
+    "train",
+    "bicycle",
+    "truck",
+    "Arabic"
+   ],
+   "answer": 3,
+   "explain": "train, bicycle, truck are all vehicles; Arabic is not."
+  },
+  {
+   "id": "VRB-0208",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\ncherry, apple, guava, sparrow",
+   "options": [
+    "guava",
+    "apple",
+    "cherry",
+    "sparrow"
+   ],
+   "answer": 3,
+   "explain": "guava, cherry, apple are all fruits; sparrow is not."
+  },
+  {
+   "id": "VRB-0209",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Barber : scissors :: Writer : ?",
+   "options": [
+    "awl",
+    "saw",
+    "pen",
+    "camera"
+   ],
+   "answer": 2,
+   "explain": "The relationship is \"barber is used by scissors\"; so writer is used by pen."
+  },
+  {
+   "id": "VRB-0210",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\norange, hawk, apple, banana",
+   "options": [
+    "hawk",
+    "apple",
+    "banana",
+    "orange"
+   ],
+   "answer": 0,
+   "explain": "apple, banana, orange are all fruits; hawk is not."
+  },
+  {
+   "id": "VRB-0211",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nphysics, guava, mango, cherry",
+   "options": [
+    "physics",
+    "guava",
+    "cherry",
+    "mango"
+   ],
+   "answer": 0,
+   "explain": "mango, guava, cherry are all fruits; physics is not."
+  },
+  {
+   "id": "VRB-0212",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Room : house :: Page : ?",
+   "options": [
+    "book",
+    "guitar",
+    "flower",
+    "car"
+   ],
+   "answer": 0,
+   "explain": "The relationship is \"room is part of house\"; so page is part of book."
+  },
+  {
+   "id": "VRB-0213",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Dubious : doubtful :: Vivid : ?",
+   "options": [
+    "striking",
+    "merciful",
+    "fervent",
+    "dull"
+   ],
+   "answer": 0,
+   "explain": "The pair shows a relationship of similar meaning, so the answer is \"striking\"."
+  },
+  {
+   "id": "VRB-0214",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\ncircle, oval, octagon, algebra",
+   "options": [
+    "circle",
+    "octagon",
+    "algebra",
+    "oval"
+   ],
+   "answer": 2,
+   "explain": "circle, octagon, oval are all shapes; algebra is not."
+  },
+  {
+   "id": "VRB-0215",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Affluent : impoverished :: Hasty : ?",
+   "options": [
+    "talkative",
+    "carefree",
+    "hurried",
+    "deliberate"
+   ],
+   "answer": 3,
+   "explain": "The pair shows a relationship of opposite meaning, so the answer is \"deliberate\"."
+  },
+  {
+   "id": "VRB-0216",
+   "topic": "Verbal: true, false, can't tell",
+   "difficulty": 3,
+   "q": "Read the passage. Then decide whether the statement is true, false, or cannot be told from the passage alone.\n\nCoral reefs cover less than one percent of the ocean floor, yet they support about a quarter of all marine species. Reefs are built by tiny animals called polyps, which live in partnership with algae. The algae give the polyps food and colour, while the polyps give the algae shelter. When the water becomes too warm, the polyps push the algae out and the coral turns white, an event called bleaching. Bleached coral is not dead, but it is weak, and if the warm water continues, it may die. Scientists are studying heat-resistant corals that could help reefs survive in a warming ocean.\n\nStatement: Coral reefs support about a quarter of marine species.",
+   "options": [
+    "False",
+    "True",
+    "Can't tell",
+    "The statement is partly true"
+   ],
+   "answer": 1,
+   "explain": "Stated."
+  },
+  {
+   "id": "VRB-0217",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nSaturn, peacock, owl, pigeon",
+   "options": [
+    "owl",
+    "peacock",
+    "pigeon",
+    "Saturn"
+   ],
+   "answer": 3,
+   "explain": "owl, peacock, pigeon are all birds; Saturn is not."
+  },
+  {
+   "id": "VRB-0218",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Cobbler : awl :: Astronomer : ?",
+   "options": [
+    "telescope",
+    "plough",
+    "pen",
+    "scissors"
+   ],
+   "answer": 0,
+   "explain": "The relationship is \"cobbler is used by awl\"; so astronomer is used by telescope."
+  },
+  {
+   "id": "VRB-0219",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Spurious : bogus :: Pragmatic : ?",
+   "options": [
+    "occasional",
+    "changeable",
+    "practical",
+    "idealistic"
+   ],
+   "answer": 2,
+   "explain": "The pair shows a relationship of similar meaning, so the answer is \"practical\"."
+  },
+  {
+   "id": "VRB-0220",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Writer : pen :: Photographer : ?",
+   "options": [
+    "camera",
+    "scalpel",
+    "scissors",
+    "needle"
+   ],
+   "answer": 0,
+   "explain": "The relationship is \"writer is used by pen\"; so photographer is used by camera."
+  },
+  {
+   "id": "VRB-0221",
+   "topic": "Verbal: true, false, can't tell",
+   "difficulty": 3,
+   "q": "Read the passage. Then decide whether the statement is true, false, or cannot be told from the passage alone.\n\nRainwater harvesting means collecting rain that falls on roofs and other surfaces and storing it for later use. In a simple system, gutters carry water from a roof into a tank. The water can be used for gardens, cleaning and, if it is filtered and treated, even for drinking. Harvesting reduces the amount of water taken from rivers and wells, and it lowers the risk of street flooding because less rain runs into the drains at once. In regions where rainfall comes in a short season, it allows families to keep water for the dry months.\n\nStatement: Rainwater harvesting increases the amount of water taken from wells.",
+   "options": [
+    "True",
+    "False",
+    "The statement is partly true",
+    "Can't tell"
+   ],
+   "answer": 1,
+   "explain": "It reduces it."
+  },
+  {
+   "id": "VRB-0222",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Astronomer : telescope :: Farmer : ?",
+   "options": [
+    "plough",
+    "saw",
+    "camera",
+    "awl"
+   ],
+   "answer": 0,
+   "explain": "The relationship is \"astronomer is used by telescope\"; so farmer is used by plough."
+  },
+  {
+   "id": "VRB-0223",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Inherent : innate :: Zealous : ?",
+   "options": [
+    "fervent",
+    "flagrant",
+    "impending",
+    "indifferent"
+   ],
+   "answer": 0,
+   "explain": "The pair shows a relationship of similar meaning, so the answer is \"fervent\"."
+  },
+  {
+   "id": "VRB-0224",
+   "topic": "Verbal: true, false, can't tell",
+   "difficulty": 3,
+   "q": "Read the passage. Then decide whether the statement is true, false, or cannot be told from the passage alone.\n\nCoral reefs cover less than one percent of the ocean floor, yet they support about a quarter of all marine species. Reefs are built by tiny animals called polyps, which live in partnership with algae. The algae give the polyps food and colour, while the polyps give the algae shelter. When the water becomes too warm, the polyps push the algae out and the coral turns white, an event called bleaching. Bleached coral is not dead, but it is weak, and if the warm water continues, it may die. Scientists are studying heat-resistant corals that could help reefs survive in a warming ocean.\n\nStatement: Reefs are healthiest in the Pacific Ocean.",
+   "options": [
+    "True",
+    "False",
+    "Can't tell",
+    "The statement is partly true"
+   ],
+   "answer": 2,
+   "explain": "The passage does not discuss oceans."
+  },
+  {
+   "id": "VRB-0225",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nsitar, rectangle, triangle, pentagon",
+   "options": [
+    "sitar",
+    "pentagon",
+    "triangle",
+    "rectangle"
+   ],
+   "answer": 0,
+   "explain": "pentagon, triangle, rectangle are all shapes; sitar is not."
+  },
+  {
+   "id": "VRB-0226",
+   "topic": "Verbal: true, false, can't tell",
+   "difficulty": 3,
+   "q": "Read the passage. Then decide whether the statement is true, false, or cannot be told from the passage alone.\n\nWhen a person speaks in public, nervousness is natural. The heart beats faster, the mouth feels dry and the hands may shake. These signs come from the body preparing for a challenge, and they are not proof that the speech will go badly. Many experienced speakers say that the feeling never disappears completely; they have learned to use it as energy. Practising aloud, knowing the opening lines by heart and breathing slowly before starting are simple ways to feel more in control. Most audiences, in fact, are friendly and want the speaker to succeed.\n\nStatement: Shaking hands prove that a speech will go badly.",
+   "options": [
+    "True",
+    "False",
+    "Can't tell",
+    "The statement is partly true"
+   ],
+   "answer": 1,
+   "explain": "The passage says the signs are not proof."
+  },
+  {
+   "id": "VRB-0227",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Tokyo : Japan :: Madrid : ?",
+   "options": [
+    "Spain",
+    "Turkey",
+    "Italy",
+    "Canada"
+   ],
+   "answer": 0,
+   "explain": "Tokyo is the capital of Japan; likewise Madrid is the capital of Spain."
+  },
+  {
+   "id": "VRB-0228",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nnickel, iron, hawk, gold",
+   "options": [
+    "hawk",
+    "gold",
+    "nickel",
+    "iron"
+   ],
+   "answer": 0,
+   "explain": "nickel, gold, iron are all metals; hawk is not."
+  },
+  {
+   "id": "VRB-0229",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Astronomy : stars :: Cartography : ?",
+   "options": [
+    "weather",
+    "animals",
+    "maps",
+    "rocks"
+   ],
+   "answer": 2,
+   "explain": "The relationship is \"astronomy is the study of stars\"; so cartography is the study of maps."
+  },
+  {
+   "id": "VRB-0230",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Rabbit : burrow :: Bird : ?",
+   "options": [
+    "colony",
+    "monastery",
+    "nest",
+    "water"
+   ],
+   "answer": 2,
+   "explain": "The relationship is \"rabbit lives in burrow\"; so bird lives in nest."
+  },
+  {
+   "id": "VRB-0231",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\napple, silver, cherry, banana",
+   "options": [
+    "banana",
+    "silver",
+    "apple",
+    "cherry"
+   ],
+   "answer": 1,
+   "explain": "banana, apple, cherry are all fruits; silver is not."
+  },
+  {
+   "id": "VRB-0232",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Horse : stable :: Bear : ?",
+   "options": [
+    "colony",
+    "monastery",
+    "cave",
+    "web"
+   ],
+   "answer": 2,
+   "explain": "The relationship is \"horse lives in stable\"; so bear lives in cave."
+  },
+  {
+   "id": "VRB-0233",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nbiology, algebra, owl, economics",
+   "options": [
+    "owl",
+    "economics",
+    "biology",
+    "algebra"
+   ],
+   "answer": 0,
+   "explain": "biology, economics, algebra are all subjects; owl is not."
+  },
+  {
+   "id": "VRB-0234",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Hasty : deliberate :: Cynical : ?",
+   "options": [
+    "disagreeable",
+    "trusting",
+    "reclusive",
+    "distrustful"
+   ],
+   "answer": 1,
+   "explain": "The pair shows a relationship of opposite meaning, so the answer is \"trusting\"."
+  },
+  {
+   "id": "VRB-0235",
+   "topic": "Verbal: true, false, can't tell",
+   "difficulty": 3,
+   "q": "Read the passage. Then decide whether the statement is true, false, or cannot be told from the passage alone.\n\nHoneybees communicate the location of food through a movement known as the waggle dance. When a worker returns to the hive after finding flowers, she moves in a figure-eight pattern, shaking her body during the straight middle part. The angle of this straight run, measured against the vertical direction of the honeycomb, shows the direction of the food relative to the sun. The longer she waggles, the farther the flowers are. Other bees follow the dance in the dark of the hive and then fly directly to the source.\n\nStatement: The waggle dance tells other bees the direction of food.",
+   "options": [
+    "False",
+    "Can't tell",
+    "True",
+    "The statement is partly true"
+   ],
+   "answer": 2,
+   "explain": "The angle of the straight run shows direction."
+  },
+  {
+   "id": "VRB-0236",
+   "topic": "Verbal: true, false, can't tell",
+   "difficulty": 3,
+   "q": "Read the passage. Then decide whether the statement is true, false, or cannot be told from the passage alone.\n\nIbn al-Haytham, who lived in the tenth and eleventh centuries, changed how people understood vision. Many earlier scholars believed that the eye sent out rays that touched objects. Ibn al-Haytham argued instead that light travels from objects into the eye. To support this idea he built experiments, including a dark room with a small hole through which light entered and formed an image on a wall. His methods, which depended on careful testing rather than authority alone, made his Book of Optics influential for centuries.\n\nStatement: Ibn al-Haytham believed that light travels from objects into the eye.",
+   "options": [
+    "The statement is partly true",
+    "False",
+    "Can't tell",
+    "True"
+   ],
+   "answer": 3,
+   "explain": "This is stated directly."
+  },
+  {
+   "id": "VRB-0237",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Exempt : liable :: Lavish : ?",
+   "options": [
+    "extravagant",
+    "restrained",
+    "invalid",
+    "sparing"
+   ],
+   "answer": 3,
+   "explain": "The pair shows a relationship of opposite meaning, so the answer is \"sparing\"."
+  },
+  {
+   "id": "VRB-0238",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Rampant : unchecked :: Prudent : ?",
+   "options": [
+    "peaceful",
+    "wise",
+    "workable",
+    "rash"
+   ],
+   "answer": 1,
+   "explain": "The pair shows a relationship of similar meaning, so the answer is \"wise\"."
+  },
+  {
+   "id": "VRB-0239",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Unanimous : divided :: Lenient : ?",
+   "options": [
+    "scarce",
+    "genuine",
+    "strict",
+    "merciful"
+   ],
+   "answer": 2,
+   "explain": "The pair shows a relationship of opposite meaning, so the answer is \"strict\"."
+  },
+  {
+   "id": "VRB-0240",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Ant : colony :: Lion : ?",
+   "options": [
+    "nest",
+    "den",
+    "monastery",
+    "stable"
+   ],
+   "answer": 1,
+   "explain": "The relationship is \"ant lives in colony\"; so lion lives in den."
+  },
+  {
+   "id": "VRB-0241",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nspinach, flute, tabla, sitar",
+   "options": [
+    "spinach",
+    "tabla",
+    "flute",
+    "sitar"
+   ],
+   "answer": 0,
+   "explain": "sitar, tabla, flute are all musical instruments; spinach is not."
+  },
+  {
+   "id": "VRB-0242",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Canberra : Australia :: Beijing : ?",
+   "options": [
+    "Japan",
+    "Canada",
+    "China",
+    "Italy"
+   ],
+   "answer": 2,
+   "explain": "Canberra is the capital of Australia; likewise Beijing is the capital of China."
+  },
+  {
+   "id": "VRB-0243",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nlung, brain, tin, liver",
+   "options": [
+    "lung",
+    "tin",
+    "brain",
+    "liver"
+   ],
+   "answer": 1,
+   "explain": "lung, brain, liver are all body organs; tin is not."
+  },
+  {
+   "id": "VRB-0244",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Botany : plants :: Cartography : ?",
+   "options": [
+    "maps",
+    "animals",
+    "weather",
+    "insects"
+   ],
+   "answer": 0,
+   "explain": "The relationship is \"botany is the study of plants\"; so cartography is the study of maps."
+  },
+  {
+   "id": "VRB-0245",
+   "topic": "Verbal: true, false, can't tell",
+   "difficulty": 3,
+   "q": "Read the passage. Then decide whether the statement is true, false, or cannot be told from the passage alone.\n\nRainwater harvesting means collecting rain that falls on roofs and other surfaces and storing it for later use. In a simple system, gutters carry water from a roof into a tank. The water can be used for gardens, cleaning and, if it is filtered and treated, even for drinking. Harvesting reduces the amount of water taken from rivers and wells, and it lowers the risk of street flooding because less rain runs into the drains at once. In regions where rainfall comes in a short season, it allows families to keep water for the dry months.\n\nStatement: Gutters can carry rainwater from a roof to a tank.",
+   "options": [
+    "False",
+    "Can't tell",
+    "True",
+    "The statement is partly true"
+   ],
+   "answer": 2,
+   "explain": "Stated."
+  },
+  {
+   "id": "VRB-0246",
+   "topic": "Verbal: true, false, can't tell",
+   "difficulty": 3,
+   "q": "Read the passage. Then decide whether the statement is true, false, or cannot be told from the passage alone.\n\nWhen a person speaks in public, nervousness is natural. The heart beats faster, the mouth feels dry and the hands may shake. These signs come from the body preparing for a challenge, and they are not proof that the speech will go badly. Many experienced speakers say that the feeling never disappears completely; they have learned to use it as energy. Practising aloud, knowing the opening lines by heart and breathing slowly before starting are simple ways to feel more in control. Most audiences, in fact, are friendly and want the speaker to succeed.\n\nStatement: A faster heartbeat can occur before a speech.",
+   "options": [
+    "False",
+    "Can't tell",
+    "True",
+    "The statement is partly true"
+   ],
+   "answer": 2,
+   "explain": "Stated."
+  },
+  {
+   "id": "VRB-0247",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Wane : decline :: Compel : ?",
+   "options": [
+    "revere",
+    "allow",
+    "criticise",
+    "force"
+   ],
+   "answer": 3,
+   "explain": "The pair shows a relationship of similar meaning, so the answer is \"force\"."
+  },
+  {
+   "id": "VRB-0248",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\neconomics, radish, spinach, carrot",
+   "options": [
+    "carrot",
+    "economics",
+    "radish",
+    "spinach"
+   ],
+   "answer": 1,
+   "explain": "carrot, radish, spinach are all vegetables; economics is not."
+  },
+  {
+   "id": "VRB-0249",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\ntabla, hexagon, sitar, drum",
+   "options": [
+    "drum",
+    "tabla",
+    "hexagon",
+    "sitar"
+   ],
+   "answer": 2,
+   "explain": "drum, tabla, sitar are all musical instruments; hexagon is not."
+  },
+  {
+   "id": "VRB-0250",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Blacksmith : anvil :: Writer : ?",
+   "options": [
+    "pen",
+    "scissors",
+    "brush",
+    "camera"
+   ],
+   "answer": 0,
+   "explain": "The relationship is \"blacksmith is used by anvil\"; so writer is used by pen."
+  },
+  {
+   "id": "VRB-0251",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nstomach, liver, silver, spleen",
+   "options": [
+    "spleen",
+    "liver",
+    "stomach",
+    "silver"
+   ],
+   "answer": 3,
+   "explain": "spleen, liver, stomach are all body organs; silver is not."
+  },
+  {
+   "id": "VRB-0252",
+   "topic": "Verbal: true, false, can't tell",
+   "difficulty": 3,
+   "q": "Read the passage. Then decide whether the statement is true, false, or cannot be told from the passage alone.\n\nThe invention of paper is traditionally traced to China, where around the beginning of the second century an official named Cai Lun reported a new method of making it from bark, rags and old fishing nets. Pulped fibres were spread thinly on a screen and dried into sheets. The technique spread slowly westward along trade routes, reaching the Islamic world in the eighth century, where paper mills were soon built in cities such as Baghdad. Paper was cheaper than parchment and easier to produce than papyrus, which helped scholars to copy and share large numbers of texts.\n\nStatement: Paper reached the Islamic world in the eighth century.",
+   "options": [
+    "The statement is partly true",
+    "False",
+    "Can't tell",
+    "True"
+   ],
+   "answer": 3,
+   "explain": "Stated."
+  },
+  {
+   "id": "VRB-0253",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Unanimous : undivided :: Vague : ?",
+   "options": [
+    "workable",
+    "precise",
+    "placid",
+    "indistinct"
+   ],
+   "answer": 3,
+   "explain": "The pair shows a relationship of similar meaning, so the answer is \"indistinct\"."
+  },
+  {
+   "id": "VRB-0254",
+   "topic": "Verbal: true, false, can't tell",
+   "difficulty": 3,
+   "q": "Read the passage. Then decide whether the statement is true, false, or cannot be told from the passage alone.\n\nIn many countries, the cost of electricity from solar panels has fallen sharply over the past decade. The main reason is that the manufacturing of panels has become more efficient and operates at a much larger scale. Cheaper panels have encouraged households and businesses to install them on roofs, and some governments have supported the change with subsidies. However, solar power has a limitation: panels produce no electricity at night and less on cloudy days. To solve this, engineers are developing better batteries that store extra energy during sunny hours for use later.\n\nStatement: Solar power is cheaper than all other power sources.",
+   "options": [
+    "True",
+    "False",
+    "Can't tell",
+    "The statement is partly true"
+   ],
+   "answer": 2,
+   "explain": "No comparison with other sources is made."
+  },
+  {
+   "id": "VRB-0255",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Barren : infertile :: Haughty : ?",
+   "options": [
+    "arrogant",
+    "clumsy",
+    "inventive",
+    "humble"
+   ],
+   "answer": 0,
+   "explain": "The pair shows a relationship of similar meaning, so the answer is \"arrogant\"."
+  },
+  {
+   "id": "VRB-0256",
+   "topic": "Verbal: true, false, can't tell",
+   "difficulty": 3,
+   "q": "Read the passage. Then decide whether the statement is true, false, or cannot be told from the passage alone.\n\nHoneybees communicate the location of food through a movement known as the waggle dance. When a worker returns to the hive after finding flowers, she moves in a figure-eight pattern, shaking her body during the straight middle part. The angle of this straight run, measured against the vertical direction of the honeycomb, shows the direction of the food relative to the sun. The longer she waggles, the farther the flowers are. Other bees follow the dance in the dark of the hive and then fly directly to the source.\n\nStatement: A larger group of bees finds food more quickly than a smaller group.",
+   "options": [
+    "Can't tell",
+    "False",
+    "The statement is partly true",
+    "True"
+   ],
+   "answer": 0,
+   "explain": "The passage does not compare group sizes."
+  },
+  {
+   "id": "VRB-0257",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Meteorology : weather :: Zoology : ?",
+   "options": [
+    "stars",
+    "insects",
+    "plants",
+    "animals"
+   ],
+   "answer": 3,
+   "explain": "The relationship is \"meteorology is the study of weather\"; so zoology is the study of animals."
+  },
+  {
+   "id": "VRB-0258",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nowl, hawk, sparrow, Arabic",
+   "options": [
+    "sparrow",
+    "Arabic",
+    "hawk",
+    "owl"
+   ],
+   "answer": 1,
+   "explain": "sparrow, hawk, owl are all birds; Arabic is not."
+  },
+  {
+   "id": "VRB-0259",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Rampant : restrained :: Lucid : ?",
+   "options": [
+    "scarce",
+    "rash",
+    "obscure",
+    "clear"
+   ],
+   "answer": 2,
+   "explain": "The pair shows a relationship of opposite meaning, so the answer is \"obscure\"."
+  },
+  {
+   "id": "VRB-0260",
+   "topic": "Verbal: true, false, can't tell",
+   "difficulty": 3,
+   "q": "Read the passage. Then decide whether the statement is true, false, or cannot be told from the passage alone.\n\nVolcanic islands are born when magma from deep in the Earth rises through the ocean floor and cools. Over thousands of years, repeated eruptions build a mountain that may finally break the surface of the sea. Hawaii, for example, is a chain of islands formed as a tectonic plate moved slowly over a fixed hot spot in the mantle. The oldest islands in the chain are those farthest from the hot spot, because they have drifted away and stopped erupting; the youngest island sits directly above it and is still volcanically active.\n\nStatement: The Hawaiian hot spot will disappear within a century.",
+   "options": [
+    "Can't tell",
+    "False",
+    "The statement is partly true",
+    "True"
+   ],
+   "answer": 0,
+   "explain": "Its future is not discussed."
+  },
+  {
+   "id": "VRB-0261",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Lethargic : sluggish :: Gregarious : ?",
+   "options": [
+    "outdated",
+    "antagonistic",
+    "sociable",
+    "reclusive"
+   ],
+   "answer": 2,
+   "explain": "The pair shows a relationship of similar meaning, so the answer is \"sociable\"."
+  },
+  {
+   "id": "VRB-0262",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Rampant : restrained :: Volatile : ?",
+   "options": [
+    "stable",
+    "trusting",
+    "unstable",
+    "disagreeable"
+   ],
+   "answer": 0,
+   "explain": "The pair shows a relationship of opposite meaning, so the answer is \"stable\"."
+  },
+  {
+   "id": "VRB-0263",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Ankara : Turkey :: Beijing : ?",
+   "options": [
+    "Egypt",
+    "Spain",
+    "China",
+    "Italy"
+   ],
+   "answer": 2,
+   "explain": "Ankara is the capital of Turkey; likewise Beijing is the capital of China."
+  },
+  {
+   "id": "VRB-0264",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Compass : direction :: Barometer : ?",
+   "options": [
+    "temperature",
+    "current",
+    "time",
+    "pressure"
+   ],
+   "answer": 3,
+   "explain": "The relationship is \"compass measures direction\"; so barometer measures pressure."
+  },
+  {
+   "id": "VRB-0265",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Prudent : rash :: Futile : ?",
+   "options": [
+    "significant",
+    "evasive",
+    "pointless",
+    "fruitful"
+   ],
+   "answer": 3,
+   "explain": "The pair shows a relationship of opposite meaning, so the answer is \"fruitful\"."
+  },
+  {
+   "id": "VRB-0266",
+   "topic": "Verbal: analogies",
+   "difficulty": 2,
+   "q": "Thermometer : temperature :: Barometer : ?",
+   "options": [
+    "time",
+    "pressure",
+    "current",
+    "length"
+   ],
+   "answer": 1,
+   "explain": "The relationship is \"thermometer measures temperature\"; so barometer measures pressure."
+  },
+  {
+   "id": "VRB-0267",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\nTurkish, taxi, Persian, Urdu",
+   "options": [
+    "Urdu",
+    "taxi",
+    "Persian",
+    "Turkish"
+   ],
+   "answer": 1,
+   "explain": "Urdu, Persian, Turkish are all languages; taxi is not."
+  },
+  {
+   "id": "VRB-0268",
+   "topic": "Verbal: odd one out",
+   "difficulty": 1,
+   "q": "Which word does not belong with the others?\npeacock, tabla, trumpet, piano",
+   "options": [
+    "peacock",
+    "tabla",
+    "piano",
+    "trumpet"
+   ],
+   "answer": 0,
+   "explain": "trumpet, tabla, piano are all musical instruments; peacock is not."
+  },
+  {
+   "id": "VRB-0269",
+   "topic": "Verbal: analogies",
+   "difficulty": 3,
+   "q": "Tenacious : yielding :: Blatant : ?",
+   "options": [
+    "tongue-tied",
+    "harmful",
+    "subtle",
+    "flagrant"
+   ],
+   "answer": 2,
+   "explain": "The pair shows a relationship of opposite meaning, so the answer is \"subtle\"."
+  }
+ ]
+}

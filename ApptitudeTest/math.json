@@ -1,0 +1,3648 @@
+{
+ "subject": "math",
+ "name": "Maths",
+ "version": 1,
+ "count": 260,
+ "questions": [
+  {
+   "id": "MATH-0001",
+   "topic": "Algebra",
+   "difficulty": 1,
+   "q": "Solve for x: 8x - 8 = 32",
+   "options": [
+    "7",
+    "10",
+    "2.5",
+    "5"
+   ],
+   "answer": 3,
+   "explain": "8x = 32 + 8 = 40, so x = 5."
+  },
+  {
+   "id": "MATH-0002",
+   "topic": "Number series",
+   "difficulty": 1,
+   "q": "Find the next number: 100, 90, 80, 70, ?",
+   "options": [
+    "62",
+    "57",
+    "120",
+    "60"
+   ],
+   "answer": 3,
+   "explain": "Pattern: subtract 10."
+  },
+  {
+   "id": "MATH-0003",
+   "topic": "Geometry",
+   "difficulty": 1,
+   "q": "A right triangle has legs 5 cm and 12 cm. Find the hypotenuse.",
+   "options": [
+    "17 cm",
+    "14 cm",
+    "13 cm",
+    "12 cm"
+   ],
+   "answer": 2,
+   "explain": "√(5² + 12²) = 13."
+  },
+  {
+   "id": "MATH-0004",
+   "topic": "Number theory",
+   "difficulty": 1,
+   "q": "Find the LCM of 36 and 48.",
+   "options": [
+    "12",
+    "144",
+    "1728",
+    "288"
+   ],
+   "answer": 1,
+   "explain": "LCM = (a × b)/HCF."
+  },
+  {
+   "id": "MATH-0005",
+   "topic": "Logarithms and exponents",
+   "difficulty": 2,
+   "q": "log 6 + log 2 equals:",
+   "options": [
+    "log 8",
+    "log 12",
+    "(log 6)(log 2)",
+    "log 4"
+   ],
+   "answer": 1,
+   "explain": "log m + log n = log(mn)."
+  },
+  {
+   "id": "MATH-0006",
+   "topic": "Number series",
+   "difficulty": 1,
+   "q": "Find the next number: 1, 8, 27, 64, ?",
+   "options": [
+    "127",
+    "122",
+    "250",
+    "125"
+   ],
+   "answer": 3,
+   "explain": "Pattern: perfect cubes."
+  },
+  {
+   "id": "MATH-0007",
+   "topic": "Sequences and series",
+   "difficulty": 2,
+   "q": "A GP has first term 1 and common ratio 3. Find its 7th term.",
+   "options": [
+    "2187",
+    "729",
+    "243",
+    "1458"
+   ],
+   "answer": 1,
+   "explain": "aₙ = a·r^(n-1) = 1×3^6 = 729."
+  },
+  {
+   "id": "MATH-0008",
+   "topic": "Complex numbers",
+   "difficulty": 2,
+   "q": "What is the value of i^5?",
+   "options": [
+    "1",
+    "-1",
+    "i",
+    "-i"
+   ],
+   "answer": 2,
+   "explain": "Powers of i repeat every 4."
+  },
+  {
+   "id": "MATH-0009",
+   "topic": "Speed, time and work",
+   "difficulty": 2,
+   "q": "A train moving at 54 km/h crosses a pole in 10 seconds. What is its length?",
+   "options": [
+    "540 m",
+    "300 m",
+    "150 m",
+    "75 m"
+   ],
+   "answer": 2,
+   "explain": "54 km/h = 15 m/s, length = speed × time = 150 m."
+  },
+  {
+   "id": "MATH-0010",
+   "topic": "Mensuration",
+   "difficulty": 2,
+   "q": "Find the volume of a cylinder of radius 5 cm and height 6 cm (π = 22/7).",
+   "options": [
+    "188.57 cm³",
+    "157.14 cm³",
+    "471.43 cm³",
+    "942.86 cm³"
+   ],
+   "answer": 2,
+   "explain": "V = πr²h."
+  },
+  {
+   "id": "MATH-0011",
+   "topic": "Statistics",
+   "difficulty": 2,
+   "q": "What is the mode of 2, 3, 3, 5, 5, 5, 7, 9?",
+   "options": [
+    "3",
+    "2",
+    "5",
+    "7"
+   ],
+   "answer": 2,
+   "explain": "5 occurs most often (three times)."
+  },
+  {
+   "id": "MATH-0012",
+   "topic": "Number series",
+   "difficulty": 1,
+   "q": "Find the next number: 2, 3, 5, 7, ?",
+   "options": [
+    "13",
+    "8",
+    "22",
+    "11"
+   ],
+   "answer": 3,
+   "explain": "Pattern: prime numbers."
+  },
+  {
+   "id": "MATH-0013",
+   "topic": "Calculus",
+   "difficulty": 3,
+   "q": "Evaluate the definite integral of 12x^3 from x = 0 to x = 1.",
+   "options": [
+    "3",
+    "6",
+    "4",
+    "2"
+   ],
+   "answer": 0,
+   "explain": "The antiderivative is 12x^4/4; subtract the limits."
+  },
+  {
+   "id": "MATH-0014",
+   "topic": "Interest",
+   "difficulty": 1,
+   "q": "Find the simple interest on Rs 8000 at 6% per year for 5 years.",
+   "options": [
+    "Rs 4800",
+    "Rs 2400",
+    "Rs 10400",
+    "Rs 1200"
+   ],
+   "answer": 1,
+   "explain": "SI = PRT/100 = 8000×6×5/100 = 2400."
+  },
+  {
+   "id": "MATH-0015",
+   "topic": "Statistics",
+   "difficulty": 1,
+   "q": "Find the median of 2, 4, 4, 6, 9.",
+   "options": [
+    "5",
+    "8",
+    "2",
+    "4"
+   ],
+   "answer": 3,
+   "explain": "Arrange in order and take the middle value (or the average of the two middle values)."
+  },
+  {
+   "id": "MATH-0016",
+   "topic": "Interest",
+   "difficulty": 1,
+   "q": "Find the simple interest on Rs 15000 at 4% per year for 3 years.",
+   "options": [
+    "Rs 1800",
+    "Rs 3600",
+    "Rs 16800",
+    "Rs 900"
+   ],
+   "answer": 0,
+   "explain": "SI = PRT/100 = 15000×4×3/100 = 1800."
+  },
+  {
+   "id": "MATH-0017",
+   "topic": "Permutations and combinations",
+   "difficulty": 2,
+   "q": "Find 10C2.",
+   "options": [
+    "90",
+    "45",
+    "55",
+    "22.5"
+   ],
+   "answer": 1,
+   "explain": "10C2 = 10!/(2!×8!) = 45."
+  },
+  {
+   "id": "MATH-0018",
+   "topic": "Calculus",
+   "difficulty": 2,
+   "q": "If f(x) = 5x^3, find f'(2).",
+   "options": [
+    "40",
+    "65",
+    "60",
+    "120"
+   ],
+   "answer": 2,
+   "explain": "f'(x) = 15x^2; at x = 2 this is 60."
+  },
+  {
+   "id": "MATH-0019",
+   "topic": "Sets",
+   "difficulty": 2,
+   "q": "n(A) = 50, n(B) = 30 and n(A ∩ B) = 15. Find n(A ∪ B).",
+   "options": [
+    "80",
+    "95",
+    "65",
+    "130"
+   ],
+   "answer": 2,
+   "explain": "n(A∪B) = n(A) + n(B) - n(A∩B)."
+  },
+  {
+   "id": "MATH-0020",
+   "topic": "Interest",
+   "difficulty": 1,
+   "q": "Find the simple interest on Rs 20000 at 8% per year for 2 years.",
+   "options": [
+    "Rs 6400",
+    "Rs 23200",
+    "Rs 1600",
+    "Rs 3200"
+   ],
+   "answer": 3,
+   "explain": "SI = PRT/100 = 20000×8×2/100 = 3200."
+  },
+  {
+   "id": "MATH-0021",
+   "topic": "Complex numbers",
+   "difficulty": 3,
+   "q": "Simplify (2 + 3i)(2 - 3i).",
+   "options": [
+    "4 - 9i",
+    "14 + 0i",
+    "13 + 0i",
+    "13 - 0i"
+   ],
+   "answer": 2,
+   "explain": "Expand and use i² = -1."
+  },
+  {
+   "id": "MATH-0022",
+   "topic": "Speed, time and work",
+   "difficulty": 2,
+   "q": "A car travels 100 km at 50 km/h and then 100 km at 25 km/h. What is its average speed for the whole trip?",
+   "options": [
+    "37.5 km/h",
+    "38.33 km/h",
+    "28.33 km/h",
+    "33.33 km/h"
+   ],
+   "answer": 3,
+   "explain": "Average speed = total distance ÷ total time."
+  },
+  {
+   "id": "MATH-0023",
+   "topic": "Probability",
+   "difficulty": 2,
+   "q": "A fair coin is tossed 3 times. What is the probability of exactly 2 heads?",
+   "options": [
+    "1/8",
+    "3/8",
+    "1/4",
+    "1/2"
+   ],
+   "answer": 1,
+   "explain": "3C2/2³ = 3/8."
+  },
+  {
+   "id": "MATH-0024",
+   "topic": "Matrices",
+   "difficulty": 2,
+   "q": "Find the determinant of the matrix [[1, 2], [3, 4]].",
+   "options": [
+    "10",
+    "0",
+    "-4",
+    "-2"
+   ],
+   "answer": 3,
+   "explain": "For [[a, b], [c, d]] the determinant is ad - bc."
+  },
+  {
+   "id": "MATH-0025",
+   "topic": "Statistics",
+   "difficulty": 1,
+   "q": "Find the median of 3, 5, 7, 9, 11.",
+   "options": [
+    "7",
+    "8",
+    "14",
+    "3.5"
+   ],
+   "answer": 0,
+   "explain": "Arrange in order and take the middle value (or the average of the two middle values)."
+  },
+  {
+   "id": "MATH-0026",
+   "topic": "Binomial theorem",
+   "difficulty": 2,
+   "q": "What is the sum of all binomial coefficients in the expansion of (1 + x)^6?",
+   "options": [
+    "36",
+    "64",
+    "32",
+    "128"
+   ],
+   "answer": 1,
+   "explain": "Put x = 1."
+  },
+  {
+   "id": "MATH-0027",
+   "topic": "Number theory",
+   "difficulty": 1,
+   "q": "Find the LCM of 24 and 36.",
+   "options": [
+    "12",
+    "72",
+    "864",
+    "144"
+   ],
+   "answer": 1,
+   "explain": "LCM = (a × b)/HCF."
+  },
+  {
+   "id": "MATH-0028",
+   "topic": "Number series",
+   "difficulty": 1,
+   "q": "Find the next number: 5, 10, 20, 40, ?",
+   "options": [
+    "82",
+    "77",
+    "160",
+    "80"
+   ],
+   "answer": 3,
+   "explain": "Pattern: each term doubles."
+  },
+  {
+   "id": "MATH-0029",
+   "topic": "Permutations and combinations",
+   "difficulty": 2,
+   "q": "Find 6C2.",
+   "options": [
+    "30",
+    "21",
+    "7.5",
+    "15"
+   ],
+   "answer": 3,
+   "explain": "6C2 = 6!/(2!×4!) = 15."
+  },
+  {
+   "id": "MATH-0030",
+   "topic": "Coordinate geometry",
+   "difficulty": 1,
+   "q": "Find the slope of the line through (0, 0) and (2, 6).",
+   "options": [
+    "-3",
+    "3",
+    "1/3",
+    "4"
+   ],
+   "answer": 1,
+   "explain": "Slope = (y₂ - y₁)/(x₂ - x₁)."
+  },
+  {
+   "id": "MATH-0031",
+   "topic": "Binomial theorem",
+   "difficulty": 2,
+   "q": "What is the coefficient of x^2 in the expansion of (1 + x)^10?",
+   "options": [
+    "120",
+    "90",
+    "22.5",
+    "45"
+   ],
+   "answer": 3,
+   "explain": "The coefficient is 10C2."
+  },
+  {
+   "id": "MATH-0032",
+   "topic": "Number series",
+   "difficulty": 1,
+   "q": "Find the next number: 1, 3, 6, 10, ?",
+   "options": [
+    "17",
+    "12",
+    "15",
+    "30"
+   ],
+   "answer": 2,
+   "explain": "Pattern: triangular numbers."
+  },
+  {
+   "id": "MATH-0033",
+   "topic": "Speed, time and work",
+   "difficulty": 2,
+   "q": "A can finish a job in 24 days and B in 8 days. Working together, how many days do they need?",
+   "options": [
+    "16 days",
+    "6 days",
+    "7 days",
+    "32 days"
+   ],
+   "answer": 1,
+   "explain": "Combined rate = 1/24 + 1/8, so time = 24×8/(24+8) = 6 days."
+  },
+  {
+   "id": "MATH-0034",
+   "topic": "Geometry",
+   "difficulty": 1,
+   "q": "A right triangle has legs 3 cm and 4 cm. Find the hypotenuse.",
+   "options": [
+    "7 cm",
+    "6 cm",
+    "5 cm",
+    "4 cm"
+   ],
+   "answer": 2,
+   "explain": "√(3² + 4²) = 5."
+  },
+  {
+   "id": "MATH-0035",
+   "topic": "Geometry",
+   "difficulty": 1,
+   "q": "Find the circumference of a circle of radius 5 cm, in terms of π.",
+   "options": [
+    "5π cm",
+    "25π cm",
+    "10π cm",
+    "20π cm"
+   ],
+   "answer": 2,
+   "explain": "C = 2πr."
+  },
+  {
+   "id": "MATH-0036",
+   "topic": "Complex numbers",
+   "difficulty": 2,
+   "q": "What is the value of i^6?",
+   "options": [
+    "1",
+    "i",
+    "-i",
+    "-1"
+   ],
+   "answer": 3,
+   "explain": "Powers of i repeat every 4."
+  },
+  {
+   "id": "MATH-0037",
+   "topic": "Complex numbers",
+   "difficulty": 2,
+   "q": "What is the value of i^13?",
+   "options": [
+    "i",
+    "1",
+    "-1",
+    "-i"
+   ],
+   "answer": 0,
+   "explain": "Powers of i repeat every 4."
+  },
+  {
+   "id": "MATH-0038",
+   "topic": "Quadratics",
+   "difficulty": 2,
+   "q": "Find the roots of x² - 7x + 6 = 0.",
+   "options": [
+    "-1 and -6",
+    "1 and -6",
+    "1 and 6",
+    "2 and 7"
+   ],
+   "answer": 2,
+   "explain": "x² - 7x + 6 = (x - 1)(x - 6)."
+  },
+  {
+   "id": "MATH-0039",
+   "topic": "Coordinate geometry",
+   "difficulty": 1,
+   "q": "Find the slope of the line through (0, 1) and (4, 9).",
+   "options": [
+    "-2",
+    "2",
+    "1/2",
+    "3"
+   ],
+   "answer": 1,
+   "explain": "Slope = (y₂ - y₁)/(x₂ - x₁)."
+  },
+  {
+   "id": "MATH-0040",
+   "topic": "Interest",
+   "difficulty": 2,
+   "q": "Rs 4000 is invested at 25% compound interest per year for 2 years. Find the final amount.",
+   "options": [
+    "Rs 6250",
+    "Rs 6000",
+    "Rs 6650",
+    "Rs 6600"
+   ],
+   "answer": 0,
+   "explain": "A = P(1 + r/100)^n = 6250."
+  },
+  {
+   "id": "MATH-0041",
+   "topic": "Number series",
+   "difficulty": 1,
+   "q": "Find the next number: 4, 9, 16, 25, ?",
+   "options": [
+    "38",
+    "33",
+    "36",
+    "72"
+   ],
+   "answer": 2,
+   "explain": "Pattern: squares from 2²."
+  },
+  {
+   "id": "MATH-0042",
+   "topic": "Calculus",
+   "difficulty": 3,
+   "q": "Evaluate the definite integral of 9x^2 from x = 0 to x = 1.",
+   "options": [
+    "3",
+    "6",
+    "4",
+    "2"
+   ],
+   "answer": 0,
+   "explain": "The antiderivative is 9x^3/3; subtract the limits."
+  },
+  {
+   "id": "MATH-0043",
+   "topic": "Calculus",
+   "difficulty": 3,
+   "q": "Evaluate the definite integral of 2x^2 from x = 1 to x = 3.",
+   "options": [
+    "104/3",
+    "52/3",
+    "55/3",
+    "101/6"
+   ],
+   "answer": 1,
+   "explain": "The antiderivative is 2x^3/3; subtract the limits."
+  },
+  {
+   "id": "MATH-0044",
+   "topic": "Matrices",
+   "difficulty": 3,
+   "q": "If A is a 2×3 matrix and B is a 3×4 matrix, the product AB has order:",
+   "options": [
+    "2×4",
+    "3×3",
+    "2×3",
+    "3×4"
+   ],
+   "answer": 0,
+   "explain": "(m×n)(n×p) gives m×p."
+  },
+  {
+   "id": "MATH-0045",
+   "topic": "Complex numbers",
+   "difficulty": 2,
+   "q": "Find |5 + 12i|.",
+   "options": [
+    "17",
+    "14",
+    "60",
+    "13"
+   ],
+   "answer": 3,
+   "explain": "|a + bi| = √(a² + b²)."
+  },
+  {
+   "id": "MATH-0046",
+   "topic": "Permutations and combinations",
+   "difficulty": 3,
+   "q": "How many different arrangements can be made using all the letters of the word MISSISSIPPI?",
+   "options": [
+    "39916800",
+    "34650",
+    "69300",
+    "17325"
+   ],
+   "answer": 1,
+   "explain": "11! divided by the factorials of repeated letters = 34650."
+  },
+  {
+   "id": "MATH-0047",
+   "topic": "Calculus",
+   "difficulty": 2,
+   "q": "At what value of x does y = x² - 6x + 5 have its minimum?",
+   "options": [
+    "4",
+    "6",
+    "1.5",
+    "3"
+   ],
+   "answer": 3,
+   "explain": "Set dy/dx = 2ax + b = 0."
+  },
+  {
+   "id": "MATH-0048",
+   "topic": "Probability",
+   "difficulty": 2,
+   "q": "Two fair dice are rolled. What is the probability that the sum is 6?",
+   "options": [
+    "1/6",
+    "5/36",
+    "1/12",
+    "7/36"
+   ],
+   "answer": 1,
+   "explain": "There are 5 favourable outcomes out of 36."
+  },
+  {
+   "id": "MATH-0049",
+   "topic": "Trigonometry",
+   "difficulty": 2,
+   "q": "1 + tan²θ equals:",
+   "options": [
+    "cosec²θ",
+    "sec²θ",
+    "cot²θ",
+    "sin²θ"
+   ],
+   "answer": 1,
+   "explain": "Divide sin²θ + cos²θ = 1 by cos²θ."
+  },
+  {
+   "id": "MATH-0050",
+   "topic": "Probability",
+   "difficulty": 2,
+   "q": "A bag has 3 red, 2 green and 5 blue balls. One ball is drawn at random. Find the probability that it is not red.",
+   "options": [
+    "3/10",
+    "1/5",
+    "1/2",
+    "7/10"
+   ],
+   "answer": 3,
+   "explain": "P(not red) = 7/10."
+  },
+  {
+   "id": "MATH-0051",
+   "topic": "Calculus",
+   "difficulty": 2,
+   "q": "If f(x) = 7x^2, find f'(1).",
+   "options": [
+    "7",
+    "14",
+    "21",
+    "28"
+   ],
+   "answer": 1,
+   "explain": "f'(x) = 14x^1; at x = 1 this is 14."
+  },
+  {
+   "id": "MATH-0052",
+   "topic": "Geometry",
+   "difficulty": 1,
+   "q": "Find the circumference of a circle of radius 7 cm (use π = 22/7).",
+   "options": [
+    "22 cm",
+    "154 cm",
+    "88 cm",
+    "44 cm"
+   ],
+   "answer": 3,
+   "explain": "C = 2πr."
+  },
+  {
+   "id": "MATH-0053",
+   "topic": "Probability",
+   "difficulty": 2,
+   "q": "Two fair dice are rolled. What is the probability that the sum is 7?",
+   "options": [
+    "1/12",
+    "1/6",
+    "5/36",
+    "7/36"
+   ],
+   "answer": 1,
+   "explain": "There are 6 favourable outcomes out of 36."
+  },
+  {
+   "id": "MATH-0054",
+   "topic": "Coordinate geometry",
+   "difficulty": 2,
+   "q": "Find the distance between (1, 2) and (4, 6).",
+   "options": [
+    "6",
+    "5",
+    "7",
+    "10"
+   ],
+   "answer": 1,
+   "explain": "Use √[(x₂-x₁)² + (y₂-y₁)²]."
+  },
+  {
+   "id": "MATH-0055",
+   "topic": "Word problems",
+   "difficulty": 1,
+   "q": "An item bought for Rs 500 is sold at a profit of 30%. What is the selling price?",
+   "options": [
+    "Rs 530",
+    "Rs 650",
+    "Rs 350",
+    "Rs 700"
+   ],
+   "answer": 1,
+   "explain": "SP = CP × (1 + profit%)."
+  },
+  {
+   "id": "MATH-0056",
+   "topic": "Number theory",
+   "difficulty": 3,
+   "q": "What is the remainder when 15625 is divided by 4?",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "0"
+   ],
+   "answer": 1,
+   "explain": "Compute directly or use modular arithmetic."
+  },
+  {
+   "id": "MATH-0057",
+   "topic": "Logarithms and exponents",
+   "difficulty": 1,
+   "q": "Simplify 7^3 × 7^3.",
+   "options": [
+    "7^9",
+    "7^6",
+    "49^6",
+    "7^0"
+   ],
+   "answer": 1,
+   "explain": "When multiplying powers of the same base, add the exponents."
+  },
+  {
+   "id": "MATH-0058",
+   "topic": "Trigonometry",
+   "difficulty": 1,
+   "q": "What is the value of sin 30°?",
+   "options": [
+    "√3/2",
+    "1",
+    "√2/2",
+    "1/2"
+   ],
+   "answer": 3,
+   "explain": "Standard trigonometric value."
+  },
+  {
+   "id": "MATH-0059",
+   "topic": "Interest",
+   "difficulty": 2,
+   "q": "Rs 8000 is invested at 10% compound interest per year for 3 years. Find the final amount.",
+   "options": [
+    "Rs 10648",
+    "Rs 10400",
+    "Rs 11448",
+    "Rs 11440"
+   ],
+   "answer": 0,
+   "explain": "A = P(1 + r/100)^n = 10648."
+  },
+  {
+   "id": "MATH-0060",
+   "topic": "Coordinate geometry",
+   "difficulty": 2,
+   "q": "Find the distance between (3, 1) and (6, 5).",
+   "options": [
+    "6",
+    "7",
+    "5",
+    "10"
+   ],
+   "answer": 2,
+   "explain": "Use √[(x₂-x₁)² + (y₂-y₁)²]."
+  },
+  {
+   "id": "MATH-0061",
+   "topic": "Percentages",
+   "difficulty": 1,
+   "q": "What is 12.5% of 400?",
+   "options": [
+    "52.5",
+    "50",
+    "500",
+    "100"
+   ],
+   "answer": 1,
+   "explain": "12.5/100 × 400 = 50."
+  },
+  {
+   "id": "MATH-0062",
+   "topic": "Matrices",
+   "difficulty": 2,
+   "q": "A square matrix is singular when its determinant is:",
+   "options": [
+    "1",
+    "-1",
+    "Positive",
+    "0"
+   ],
+   "answer": 3,
+   "explain": "A singular matrix has no inverse."
+  },
+  {
+   "id": "MATH-0063",
+   "topic": "Algebra",
+   "difficulty": 1,
+   "q": "Solve for x: 5x - 3 = 22",
+   "options": [
+    "5",
+    "7",
+    "10",
+    "2.5"
+   ],
+   "answer": 0,
+   "explain": "5x = 22 + 3 = 25, so x = 5."
+  },
+  {
+   "id": "MATH-0064",
+   "topic": "Word problems",
+   "difficulty": 2,
+   "q": "If 2 pencils cost Rs 15, what do 10 pencils cost?",
+   "options": [
+    "Rs 75",
+    "Rs 80",
+    "Rs 20",
+    "Rs 30"
+   ],
+   "answer": 0,
+   "explain": "Direct proportion: five times the pencils, five times the cost."
+  },
+  {
+   "id": "MATH-0065",
+   "topic": "Sequences and series",
+   "difficulty": 3,
+   "q": "Find the sum to infinity of the GP with first term 2 and common ratio 1/4.",
+   "options": [
+    "4",
+    "2.67",
+    "3.67",
+    "5.33"
+   ],
+   "answer": 1,
+   "explain": "S∞ = a/(1 - r) = 2/3/4 = 2.67."
+  },
+  {
+   "id": "MATH-0066",
+   "topic": "Coordinate geometry",
+   "difficulty": 1,
+   "q": "Find the midpoint of (1, 3) and (5, 7).",
+   "options": [
+    "(6, 10)",
+    "(2, 2)",
+    "(4, 5)",
+    "(3, 5)"
+   ],
+   "answer": 3,
+   "explain": "Average the coordinates."
+  },
+  {
+   "id": "MATH-0067",
+   "topic": "Matrices",
+   "difficulty": 2,
+   "q": "Find the determinant of the matrix [[5, 2], [3, 1]].",
+   "options": [
+    "11",
+    "1",
+    "-1",
+    "-2"
+   ],
+   "answer": 2,
+   "explain": "For [[a, b], [c, d]] the determinant is ad - bc."
+  },
+  {
+   "id": "MATH-0068",
+   "topic": "Speed, time and work",
+   "difficulty": 2,
+   "q": "A can finish a job in 9 days and B in 18 days. Working together, how many days do they need?",
+   "options": [
+    "13.5 days",
+    "6 days",
+    "7 days",
+    "27 days"
+   ],
+   "answer": 1,
+   "explain": "Combined rate = 1/9 + 1/18, so time = 9×18/(9+18) = 6 days."
+  },
+  {
+   "id": "MATH-0069",
+   "topic": "Logarithms and exponents",
+   "difficulty": 2,
+   "q": "log 10 + log 2 equals:",
+   "options": [
+    "log 12",
+    "(log 10)(log 2)",
+    "log 8",
+    "log 20"
+   ],
+   "answer": 3,
+   "explain": "log m + log n = log(mn)."
+  },
+  {
+   "id": "MATH-0070",
+   "topic": "Speed, time and work",
+   "difficulty": 2,
+   "q": "A train moving at 108 km/h crosses a pole in 3 seconds. What is its length?",
+   "options": [
+    "324 m",
+    "180 m",
+    "90 m",
+    "45 m"
+   ],
+   "answer": 2,
+   "explain": "108 km/h = 30 m/s, length = speed × time = 90 m."
+  },
+  {
+   "id": "MATH-0071",
+   "topic": "Complex numbers",
+   "difficulty": 3,
+   "q": "Simplify (1 + 1i)(1 - 1i).",
+   "options": [
+    "2 + 0i",
+    "1 - 1i",
+    "3 + 0i",
+    "2 - 0i"
+   ],
+   "answer": 0,
+   "explain": "Expand and use i² = -1."
+  },
+  {
+   "id": "MATH-0072",
+   "topic": "Trigonometry",
+   "difficulty": 1,
+   "q": "What is the value of cos 60°?",
+   "options": [
+    "√3/2",
+    "0",
+    "1",
+    "1/2"
+   ],
+   "answer": 3,
+   "explain": "Standard trigonometric value."
+  },
+  {
+   "id": "MATH-0073",
+   "topic": "Speed, time and work",
+   "difficulty": 2,
+   "q": "A can finish a job in 8 days and B in 24 days. Working together, how many days do they need?",
+   "options": [
+    "16 days",
+    "7 days",
+    "6 days",
+    "32 days"
+   ],
+   "answer": 2,
+   "explain": "Combined rate = 1/8 + 1/24, so time = 8×24/(8+24) = 6 days."
+  },
+  {
+   "id": "MATH-0074",
+   "topic": "Word problems",
+   "difficulty": 2,
+   "q": "If 4 pencils cost Rs 25, what do 20 pencils cost?",
+   "options": [
+    "Rs 130",
+    "Rs 125",
+    "Rs 30",
+    "Rs 100"
+   ],
+   "answer": 1,
+   "explain": "Direct proportion: five times the pencils, five times the cost."
+  },
+  {
+   "id": "MATH-0075",
+   "topic": "Logarithms and exponents",
+   "difficulty": 1,
+   "q": "Simplify 5^4 × 5^2.",
+   "options": [
+    "5^8",
+    "5^6",
+    "25^6",
+    "5^2"
+   ],
+   "answer": 1,
+   "explain": "When multiplying powers of the same base, add the exponents."
+  },
+  {
+   "id": "MATH-0076",
+   "topic": "Word problems",
+   "difficulty": 2,
+   "q": "A father is 2 times as old as his son. After 5 years the sum of their ages will be 34. How old is the son now?",
+   "options": [
+    "7",
+    "9",
+    "10",
+    "8"
+   ],
+   "answer": 3,
+   "explain": "Now the sum is 24; it grows by 10 in 5 years, giving 34."
+  },
+  {
+   "id": "MATH-0077",
+   "topic": "Speed, time and work",
+   "difficulty": 2,
+   "q": "A train moving at 18 km/h crosses a pole in 30 seconds. What is its length?",
+   "options": [
+    "540 m",
+    "300 m",
+    "75 m",
+    "150 m"
+   ],
+   "answer": 3,
+   "explain": "18 km/h = 5 m/s, length = speed × time = 150 m."
+  },
+  {
+   "id": "MATH-0078",
+   "topic": "Binomial theorem",
+   "difficulty": 2,
+   "q": "What is the sum of all binomial coefficients in the expansion of (1 + x)^4?",
+   "options": [
+    "8",
+    "16",
+    "32",
+    "160"
+   ],
+   "answer": 1,
+   "explain": "Put x = 1."
+  },
+  {
+   "id": "MATH-0079",
+   "topic": "Sets",
+   "difficulty": 2,
+   "q": "n(A) = 18, n(B) = 12 and n(A ∩ B) = 6. Find n(A ∪ B).",
+   "options": [
+    "30",
+    "24",
+    "36",
+    "48"
+   ],
+   "answer": 1,
+   "explain": "n(A∪B) = n(A) + n(B) - n(A∩B)."
+  },
+  {
+   "id": "MATH-0080",
+   "topic": "Number series",
+   "difficulty": 1,
+   "q": "Find the next number: 3, 6, 9, 12, ?",
+   "options": [
+    "17",
+    "12",
+    "30",
+    "15"
+   ],
+   "answer": 3,
+   "explain": "Pattern: add 3."
+  },
+  {
+   "id": "MATH-0081",
+   "topic": "Trigonometry",
+   "difficulty": 1,
+   "q": "What is the value of sin 60°?",
+   "options": [
+    "1/2",
+    "√2/2",
+    "√3/2",
+    "1"
+   ],
+   "answer": 2,
+   "explain": "Standard trigonometric value."
+  },
+  {
+   "id": "MATH-0082",
+   "topic": "Word problems",
+   "difficulty": 2,
+   "q": "A father is 3 times as old as his son. After 4 years the sum of their ages will be 40. How old is the son now?",
+   "options": [
+    "7",
+    "9",
+    "10",
+    "8"
+   ],
+   "answer": 3,
+   "explain": "Now the sum is 32; it grows by 8 in 4 years, giving 40."
+  },
+  {
+   "id": "MATH-0083",
+   "topic": "Logarithms and exponents",
+   "difficulty": 1,
+   "q": "Evaluate log base 9 of 81.",
+   "options": [
+    "4",
+    "9",
+    "2",
+    "1"
+   ],
+   "answer": 2,
+   "explain": "9^2 = 81, so log_9(81) = 2."
+  },
+  {
+   "id": "MATH-0084",
+   "topic": "Sequences and series",
+   "difficulty": 2,
+   "q": "Find the sum of the first 10 terms of an AP with first term 6 and common difference 5.",
+   "options": [
+    "295",
+    "285",
+    "275",
+    "570"
+   ],
+   "answer": 1,
+   "explain": "Sₙ = n/2 [2a + (n - 1)d] = 285."
+  },
+  {
+   "id": "MATH-0085",
+   "topic": "Sequences and series",
+   "difficulty": 2,
+   "q": "In an arithmetic progression, a = 10 and d = -2. Find the 9th term.",
+   "options": [
+    "-8",
+    "-6",
+    "-4",
+    "-12"
+   ],
+   "answer": 1,
+   "explain": "aₙ = a + (n - 1)d = 10 + 8×-2 = -6."
+  },
+  {
+   "id": "MATH-0086",
+   "topic": "Percentages",
+   "difficulty": 1,
+   "q": "What is 22% of 150?",
+   "options": [
+    "33",
+    "37",
+    "330",
+    "66"
+   ],
+   "answer": 0,
+   "explain": "22/100 × 150 = 33."
+  },
+  {
+   "id": "MATH-0087",
+   "topic": "Calculus",
+   "difficulty": 2,
+   "q": "At what value of x does y = 3x² - 12x + 5 have its minimum?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "1"
+   ],
+   "answer": 0,
+   "explain": "Set dy/dx = 2ax + b = 0."
+  },
+  {
+   "id": "MATH-0088",
+   "topic": "Complex numbers",
+   "difficulty": 2,
+   "q": "Find |3 + 4i|.",
+   "options": [
+    "7",
+    "5",
+    "6",
+    "12"
+   ],
+   "answer": 1,
+   "explain": "|a + bi| = √(a² + b²)."
+  },
+  {
+   "id": "MATH-0089",
+   "topic": "Geometry",
+   "difficulty": 1,
+   "q": "Find the circumference of a circle of radius 10 cm, in terms of π.",
+   "options": [
+    "10π cm",
+    "20π cm",
+    "100π cm",
+    "40π cm"
+   ],
+   "answer": 1,
+   "explain": "C = 2πr."
+  },
+  {
+   "id": "MATH-0090",
+   "topic": "Number series",
+   "difficulty": 1,
+   "q": "Find the next number: 81, 27, 9, 3, ?",
+   "options": [
+    "1",
+    "3",
+    "2",
+    "0.5"
+   ],
+   "answer": 0,
+   "explain": "Pattern: divide by 3."
+  },
+  {
+   "id": "MATH-0091",
+   "topic": "Permutations and combinations",
+   "difficulty": 2,
+   "q": "Find 10P2.",
+   "options": [
+    "45",
+    "100",
+    "180",
+    "90"
+   ],
+   "answer": 3,
+   "explain": "10P2 = 10!/8! = 90."
+  },
+  {
+   "id": "MATH-0092",
+   "topic": "Number series",
+   "difficulty": 1,
+   "q": "Find the next number: 1, 4, 9, 16, ?",
+   "options": [
+    "27",
+    "22",
+    "50",
+    "25"
+   ],
+   "answer": 3,
+   "explain": "Pattern: perfect squares."
+  },
+  {
+   "id": "MATH-0093",
+   "topic": "Probability",
+   "difficulty": 2,
+   "q": "Two coins are tossed. What is the probability of getting at least one head?",
+   "options": [
+    "1/4",
+    "1/2",
+    "2/3",
+    "3/4"
+   ],
+   "answer": 3,
+   "explain": "Only TT has no head, so 1 - 1/4 = 3/4."
+  },
+  {
+   "id": "MATH-0094",
+   "topic": "Sequences and series",
+   "difficulty": 2,
+   "q": "In an arithmetic progression, a = 3 and d = 6. Find the 15th term.",
+   "options": [
+    "93",
+    "81",
+    "87",
+    "174"
+   ],
+   "answer": 2,
+   "explain": "aₙ = a + (n - 1)d = 3 + 14×6 = 87."
+  },
+  {
+   "id": "MATH-0095",
+   "topic": "Complex numbers",
+   "difficulty": 3,
+   "q": "Simplify (1 + 2i)(3 + 4i).",
+   "options": [
+    "3 + 8i",
+    "-5 + 10i",
+    "-4 + 10i",
+    "-5 - 10i"
+   ],
+   "answer": 1,
+   "explain": "Expand and use i² = -1."
+  },
+  {
+   "id": "MATH-0096",
+   "topic": "Probability",
+   "difficulty": 2,
+   "q": "Two fair dice are rolled. What is the probability that the sum is 9?",
+   "options": [
+    "1/6",
+    "1/12",
+    "1/9",
+    "5/36"
+   ],
+   "answer": 2,
+   "explain": "There are 4 favourable outcomes out of 36."
+  },
+  {
+   "id": "MATH-0097",
+   "topic": "Algebra",
+   "difficulty": 2,
+   "q": "Which of these is the equation of a line parallel to y = 3x + 1?",
+   "options": [
+    "y = -3x + 1",
+    "y = x/3 + 1",
+    "y = -x/3 + 2",
+    "y = 3x - 5"
+   ],
+   "answer": 3,
+   "explain": "Parallel lines have equal slopes."
+  },
+  {
+   "id": "MATH-0098",
+   "topic": "Number theory",
+   "difficulty": 3,
+   "q": "What is the remainder when 1024 is divided by 7?",
+   "options": [
+    "3",
+    "2",
+    "4",
+    "5"
+   ],
+   "answer": 1,
+   "explain": "Compute directly or use modular arithmetic."
+  },
+  {
+   "id": "MATH-0099",
+   "topic": "Speed, time and work",
+   "difficulty": 2,
+   "q": "A train moving at 90 km/h crosses a pole in 4 seconds. What is its length?",
+   "options": [
+    "360 m",
+    "100 m",
+    "200 m",
+    "50 m"
+   ],
+   "answer": 1,
+   "explain": "90 km/h = 25 m/s, length = speed × time = 100 m."
+  },
+  {
+   "id": "MATH-0100",
+   "topic": "Calculus",
+   "difficulty": 3,
+   "q": "The value of the limit of sin x / x as x approaches 0 is:",
+   "options": [
+    "0",
+    "∞",
+    "1",
+    "-1"
+   ],
+   "answer": 2,
+   "explain": "This is a standard limit equal to 1."
+  },
+  {
+   "id": "MATH-0101",
+   "topic": "Interest",
+   "difficulty": 1,
+   "q": "Find the simple interest on Rs 10000 at 5% per year for 3 years.",
+   "options": [
+    "Rs 3000",
+    "Rs 11500",
+    "Rs 1500",
+    "Rs 750"
+   ],
+   "answer": 2,
+   "explain": "SI = PRT/100 = 10000×5×3/100 = 1500."
+  },
+  {
+   "id": "MATH-0102",
+   "topic": "Sets",
+   "difficulty": 2,
+   "q": "A set with 5 elements has how many proper subsets?",
+   "options": [
+    "32",
+    "31",
+    "30",
+    "25"
+   ],
+   "answer": 1,
+   "explain": "2⁵ - 1 = 31 (excluding the set itself)."
+  },
+  {
+   "id": "MATH-0103",
+   "topic": "Logarithms and exponents",
+   "difficulty": 1,
+   "q": "Evaluate log base 2 of 32.",
+   "options": [
+    "7",
+    "5",
+    "16",
+    "10"
+   ],
+   "answer": 1,
+   "explain": "2^5 = 32, so log_2(32) = 5."
+  },
+  {
+   "id": "MATH-0104",
+   "topic": "Number theory",
+   "difficulty": 1,
+   "q": "Which of these is a prime number?",
+   "options": [
+    "27",
+    "33",
+    "29",
+    "39"
+   ],
+   "answer": 2,
+   "explain": "29 has no divisors other than 1 and itself."
+  },
+  {
+   "id": "MATH-0105",
+   "topic": "Complex numbers",
+   "difficulty": 2,
+   "q": "Find |1 + 1i|.",
+   "options": [
+    "√2",
+    "2",
+    "√3",
+    "1"
+   ],
+   "answer": 0,
+   "explain": "|a + bi| = √(a² + b²)."
+  },
+  {
+   "id": "MATH-0106",
+   "topic": "Percentages",
+   "difficulty": 2,
+   "q": "A price of Rs 1000 is discounted by 20% and then by 10%. What is the final price?",
+   "options": [
+    "Rs 700",
+    "Rs 800",
+    "Rs 770",
+    "Rs 720"
+   ],
+   "answer": 3,
+   "explain": "1000×0.8×0.9 = 720."
+  },
+  {
+   "id": "MATH-0107",
+   "topic": "Mensuration",
+   "difficulty": 2,
+   "q": "What is the volume of a sphere of radius 12 cm in terms of π?",
+   "options": [
+    "2304π cm³",
+    "576π cm³",
+    "1728π cm³",
+    "1152π cm³"
+   ],
+   "answer": 0,
+   "explain": "V = (4/3)πr³."
+  },
+  {
+   "id": "MATH-0108",
+   "topic": "Algebra",
+   "difficulty": 2,
+   "q": "If x + 1/x = 3, then x² + 1/x² equals:",
+   "options": [
+    "7",
+    "9",
+    "5",
+    "6"
+   ],
+   "answer": 0,
+   "explain": "Square both sides: x² + 2 + 1/x² = 9."
+  },
+  {
+   "id": "MATH-0109",
+   "topic": "Number series",
+   "difficulty": 1,
+   "q": "Find the next number: 2, 4, 8, 16, ?",
+   "options": [
+    "34",
+    "29",
+    "64",
+    "32"
+   ],
+   "answer": 3,
+   "explain": "Pattern: each term doubles."
+  },
+  {
+   "id": "MATH-0110",
+   "topic": "Probability",
+   "difficulty": 2,
+   "q": "A bag has 7 red, 3 green and 10 blue balls. One ball is drawn at random. Find the probability that it is not red.",
+   "options": [
+    "7/20",
+    "3/20",
+    "13/20",
+    "1/2"
+   ],
+   "answer": 2,
+   "explain": "P(not red) = 13/20."
+  },
+  {
+   "id": "MATH-0111",
+   "topic": "Speed, time and work",
+   "difficulty": 2,
+   "q": "A can finish a job in 10 days and B in 15 days. Working together, how many days do they need?",
+   "options": [
+    "12.5 days",
+    "6 days",
+    "7 days",
+    "25 days"
+   ],
+   "answer": 1,
+   "explain": "Combined rate = 1/10 + 1/15, so time = 10×15/(10+15) = 6 days."
+  },
+  {
+   "id": "MATH-0112",
+   "topic": "Quadratics",
+   "difficulty": 2,
+   "q": "Find the roots of x² - 5x + 6 = 0.",
+   "options": [
+    "2 and 3",
+    "-2 and -3",
+    "2 and -3",
+    "3 and 4"
+   ],
+   "answer": 0,
+   "explain": "x² - 5x + 6 = (x - 2)(x - 3)."
+  },
+  {
+   "id": "MATH-0113",
+   "topic": "Number series",
+   "difficulty": 1,
+   "q": "Find the next number: 1, 1, 2, 3, 5, ?",
+   "options": [
+    "10",
+    "5",
+    "8",
+    "16"
+   ],
+   "answer": 2,
+   "explain": "Pattern: Fibonacci."
+  },
+  {
+   "id": "MATH-0114",
+   "topic": "Probability",
+   "difficulty": 3,
+   "q": "If P(A) = 0.5, P(B) = 0.4 and A, B are independent, what is P(A and B)?",
+   "options": [
+    "0.9",
+    "0.1",
+    "0.2",
+    "0.45"
+   ],
+   "answer": 2,
+   "explain": "For independent events P(A∩B) = P(A)P(B) = 0.2."
+  },
+  {
+   "id": "MATH-0115",
+   "topic": "Matrices",
+   "difficulty": 2,
+   "q": "Find the determinant of the matrix [[7, 1], [2, 2]].",
+   "options": [
+    "12",
+    "16",
+    "14",
+    "24"
+   ],
+   "answer": 0,
+   "explain": "For [[a, b], [c, d]] the determinant is ad - bc."
+  },
+  {
+   "id": "MATH-0116",
+   "topic": "Quadratics",
+   "difficulty": 2,
+   "q": "The equation x² - 6x + 9 = 0 has:",
+   "options": [
+    "two distinct real roots",
+    "no real roots",
+    "two equal real roots",
+    "one real and one imaginary root"
+   ],
+   "answer": 2,
+   "explain": "Discriminant b² - 4ac = 0."
+  },
+  {
+   "id": "MATH-0117",
+   "topic": "Sequences and series",
+   "difficulty": 2,
+   "q": "A GP has first term 3 and common ratio 2. Find its 6th term.",
+   "options": [
+    "192",
+    "96",
+    "48",
+    "960"
+   ],
+   "answer": 1,
+   "explain": "aₙ = a·r^(n-1) = 3×2^5 = 96."
+  },
+  {
+   "id": "MATH-0118",
+   "topic": "Algebra",
+   "difficulty": 1,
+   "q": "Solve for x: 6x + 4 = 40",
+   "options": [
+    "6",
+    "8",
+    "12",
+    "3"
+   ],
+   "answer": 0,
+   "explain": "6x = 40 - 4 = 36, so x = 6."
+  },
+  {
+   "id": "MATH-0119",
+   "topic": "Ratio and proportion",
+   "difficulty": 2,
+   "q": "Rs 750 is divided in the ratio 2:3. What is the smaller share?",
+   "options": [
+    "Rs 450",
+    "Rs 375",
+    "Rs 350",
+    "Rs 300"
+   ],
+   "answer": 3,
+   "explain": "Share = 750×2/5 = 300."
+  },
+  {
+   "id": "MATH-0120",
+   "topic": "Binomial theorem",
+   "difficulty": 2,
+   "q": "What is the sum of all binomial coefficients in the expansion of (1 + x)^8?",
+   "options": [
+    "64",
+    "256",
+    "128",
+    "512"
+   ],
+   "answer": 1,
+   "explain": "Put x = 1."
+  },
+  {
+   "id": "MATH-0121",
+   "topic": "Number theory",
+   "difficulty": 1,
+   "q": "Find the HCF of 42 and 56.",
+   "options": [
+    "168",
+    "14",
+    "28",
+    "7"
+   ],
+   "answer": 1,
+   "explain": "Largest number dividing both."
+  },
+  {
+   "id": "MATH-0122",
+   "topic": "Complex numbers",
+   "difficulty": 2,
+   "q": "Find |6 + 8i|.",
+   "options": [
+    "14",
+    "10",
+    "11",
+    "48"
+   ],
+   "answer": 1,
+   "explain": "|a + bi| = √(a² + b²)."
+  },
+  {
+   "id": "MATH-0123",
+   "topic": "Quadratics",
+   "difficulty": 2,
+   "q": "The equation x² - 4 = 0 has:",
+   "options": [
+    "two equal real roots",
+    "no real roots",
+    "one real and one imaginary root",
+    "two distinct real roots"
+   ],
+   "answer": 3,
+   "explain": "Discriminant b² - 4ac = 16."
+  },
+  {
+   "id": "MATH-0124",
+   "topic": "Binomial theorem",
+   "difficulty": 2,
+   "q": "What is the coefficient of x^3 in the expansion of (1 + x)^9?",
+   "options": [
+    "84",
+    "126",
+    "168",
+    "42"
+   ],
+   "answer": 0,
+   "explain": "The coefficient is 9C3."
+  },
+  {
+   "id": "MATH-0125",
+   "topic": "Complex numbers",
+   "difficulty": 2,
+   "q": "What is the value of i^22?",
+   "options": [
+    "1",
+    "-1",
+    "i",
+    "-i"
+   ],
+   "answer": 1,
+   "explain": "Powers of i repeat every 4."
+  },
+  {
+   "id": "MATH-0126",
+   "topic": "Trigonometry",
+   "difficulty": 1,
+   "q": "What is the value of sin 90°?",
+   "options": [
+    "1",
+    "0",
+    "1/2",
+    "-1"
+   ],
+   "answer": 0,
+   "explain": "Standard trigonometric value."
+  },
+  {
+   "id": "MATH-0127",
+   "topic": "Ratio and proportion",
+   "difficulty": 2,
+   "q": "Rs 560 is divided in the ratio 3:4. What is the smaller share?",
+   "options": [
+    "Rs 320",
+    "Rs 240",
+    "Rs 280",
+    "Rs 290"
+   ],
+   "answer": 1,
+   "explain": "Share = 560×3/7 = 240."
+  },
+  {
+   "id": "MATH-0128",
+   "topic": "Algebra",
+   "difficulty": 1,
+   "q": "Solve for x: 3x + 5 = 20",
+   "options": [
+    "7",
+    "10",
+    "2.5",
+    "5"
+   ],
+   "answer": 3,
+   "explain": "3x = 20 - 5 = 15, so x = 5."
+  },
+  {
+   "id": "MATH-0129",
+   "topic": "Speed, time and work",
+   "difficulty": 2,
+   "q": "A can finish a job in 15 days and B in 10 days. Working together, how many days do they need?",
+   "options": [
+    "12.5 days",
+    "6 days",
+    "7 days",
+    "25 days"
+   ],
+   "answer": 1,
+   "explain": "Combined rate = 1/15 + 1/10, so time = 15×10/(15+10) = 6 days."
+  },
+  {
+   "id": "MATH-0130",
+   "topic": "Quadratics",
+   "difficulty": 2,
+   "q": "What is the product of the roots of x² - 7x + 12 = 0?",
+   "options": [
+    "7",
+    "-12",
+    "12",
+    "13"
+   ],
+   "answer": 2,
+   "explain": "The product of the roots equals the constant term, 12."
+  },
+  {
+   "id": "MATH-0131",
+   "topic": "Ratio and proportion",
+   "difficulty": 2,
+   "q": "Rs 1200 is divided in the ratio 5:7. What is the smaller share?",
+   "options": [
+    "Rs 500",
+    "Rs 700",
+    "Rs 600",
+    "Rs 550"
+   ],
+   "answer": 0,
+   "explain": "Share = 1200×5/12 = 500."
+  },
+  {
+   "id": "MATH-0132",
+   "topic": "Speed, time and work",
+   "difficulty": 2,
+   "q": "A train moving at 72 km/h crosses a pole in 5 seconds. What is its length?",
+   "options": [
+    "360 m",
+    "100 m",
+    "200 m",
+    "50 m"
+   ],
+   "answer": 1,
+   "explain": "72 km/h = 20 m/s, length = speed × time = 100 m."
+  },
+  {
+   "id": "MATH-0133",
+   "topic": "Binomial theorem",
+   "difficulty": 2,
+   "q": "What is the sum of all binomial coefficients in the expansion of (1 + x)^5?",
+   "options": [
+    "25",
+    "16",
+    "32",
+    "64"
+   ],
+   "answer": 2,
+   "explain": "Put x = 1."
+  },
+  {
+   "id": "MATH-0134",
+   "topic": "Sequences and series",
+   "difficulty": 2,
+   "q": "A GP has first term 3 and common ratio -2. Find its 5th term.",
+   "options": [
+    "96",
+    "48",
+    "24",
+    "480"
+   ],
+   "answer": 1,
+   "explain": "aₙ = a·r^(n-1) = 3×-2^4 = 48."
+  },
+  {
+   "id": "MATH-0135",
+   "topic": "Algebra",
+   "difficulty": 2,
+   "q": "If 2^(x+1) = 32, then x equals:",
+   "options": [
+    "4",
+    "3",
+    "5",
+    "16"
+   ],
+   "answer": 0,
+   "explain": "32 = 2⁵, so x + 1 = 5."
+  },
+  {
+   "id": "MATH-0136",
+   "topic": "Word problems",
+   "difficulty": 1,
+   "q": "An item bought for Rs 400 is sold at a profit of 20%. What is the selling price?",
+   "options": [
+    "Rs 420",
+    "Rs 320",
+    "Rs 480",
+    "Rs 520"
+   ],
+   "answer": 2,
+   "explain": "SP = CP × (1 + profit%)."
+  },
+  {
+   "id": "MATH-0137",
+   "topic": "Logarithms and exponents",
+   "difficulty": 1,
+   "q": "Evaluate log base 6 of 216.",
+   "options": [
+    "5",
+    "36",
+    "6",
+    "3"
+   ],
+   "answer": 3,
+   "explain": "6^3 = 216, so log_6(216) = 3."
+  },
+  {
+   "id": "MATH-0138",
+   "topic": "Geometry",
+   "difficulty": 2,
+   "q": "What is the sum of the interior angles of a polygon with 6 sides?",
+   "options": [
+    "900°",
+    "1080°",
+    "360°",
+    "720°"
+   ],
+   "answer": 3,
+   "explain": "Sum = (n - 2) × 180°."
+  },
+  {
+   "id": "MATH-0139",
+   "topic": "Trigonometry",
+   "difficulty": 1,
+   "q": "What is the value of cos 90°?",
+   "options": [
+    "1",
+    "0",
+    "-1",
+    "1/2"
+   ],
+   "answer": 1,
+   "explain": "Standard trigonometric value."
+  },
+  {
+   "id": "MATH-0140",
+   "topic": "Calculus",
+   "difficulty": 2,
+   "q": "What is the derivative of ln x?",
+   "options": [
+    "x",
+    "1/x",
+    "ln x / x",
+    "eˣ"
+   ],
+   "answer": 1,
+   "explain": "d/dx(ln x) = 1/x."
+  },
+  {
+   "id": "MATH-0141",
+   "topic": "Logarithms and exponents",
+   "difficulty": 2,
+   "q": "log 3 + log 4 equals:",
+   "options": [
+    "log 7",
+    "(log 3)(log 4)",
+    "log 1",
+    "log 12"
+   ],
+   "answer": 3,
+   "explain": "log m + log n = log(mn)."
+  },
+  {
+   "id": "MATH-0142",
+   "topic": "Statistics",
+   "difficulty": 2,
+   "q": "Which measure of central tendency is least affected by extreme values?",
+   "options": [
+    "Mean",
+    "Range",
+    "Median",
+    "Standard deviation"
+   ],
+   "answer": 2,
+   "explain": "The median depends only on the middle position, not on extreme values."
+  },
+  {
+   "id": "MATH-0143",
+   "topic": "Algebra",
+   "difficulty": 3,
+   "q": "The remainder when x³ - 2x + 5 is divided by (x - 2) is:",
+   "options": [
+    "9",
+    "5",
+    "7",
+    "13"
+   ],
+   "answer": 0,
+   "explain": "Remainder theorem: put x = 2, giving 8 - 4 + 5 = 9."
+  },
+  {
+   "id": "MATH-0144",
+   "topic": "Ratio and proportion",
+   "difficulty": 2,
+   "q": "Rs 840 is divided in the ratio 1:5. What is the smaller share?",
+   "options": [
+    "Rs 140",
+    "Rs 700",
+    "Rs 420",
+    "Rs 190"
+   ],
+   "answer": 0,
+   "explain": "Share = 840×1/6 = 140."
+  },
+  {
+   "id": "MATH-0145",
+   "topic": "Statistics",
+   "difficulty": 1,
+   "q": "Find the mean of 1, 3, 3, 5, 8.",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "8"
+   ],
+   "answer": 1,
+   "explain": "Sum ÷ count = 20/5 = 4."
+  },
+  {
+   "id": "MATH-0146",
+   "topic": "Statistics",
+   "difficulty": 1,
+   "q": "Find the mean of 2, 4, 4, 6, 9.",
+   "options": [
+    "4",
+    "6",
+    "10",
+    "5"
+   ],
+   "answer": 3,
+   "explain": "Sum ÷ count = 25/5 = 5."
+  },
+  {
+   "id": "MATH-0147",
+   "topic": "Binomial theorem",
+   "difficulty": 2,
+   "q": "What is the sum of all binomial coefficients in the expansion of (1 + x)^7?",
+   "options": [
+    "128",
+    "49",
+    "64",
+    "256"
+   ],
+   "answer": 0,
+   "explain": "Put x = 1."
+  },
+  {
+   "id": "MATH-0148",
+   "topic": "Statistics",
+   "difficulty": 1,
+   "q": "Find the median of 6, 8, 8, 10, 13.",
+   "options": [
+    "8",
+    "9",
+    "16",
+    "4"
+   ],
+   "answer": 0,
+   "explain": "Arrange in order and take the middle value (or the average of the two middle values)."
+  },
+  {
+   "id": "MATH-0149",
+   "topic": "Sets",
+   "difficulty": 2,
+   "q": "n(A) = 30, n(B) = 25 and n(A ∩ B) = 10. Find n(A ∪ B).",
+   "options": [
+    "55",
+    "45",
+    "65",
+    "90"
+   ],
+   "answer": 1,
+   "explain": "n(A∪B) = n(A) + n(B) - n(A∩B)."
+  },
+  {
+   "id": "MATH-0150",
+   "topic": "Mensuration",
+   "difficulty": 2,
+   "q": "What is the volume of a sphere of radius 9 cm in terms of π?",
+   "options": [
+    "972π cm³",
+    "324π cm³",
+    "729π cm³",
+    "486π cm³"
+   ],
+   "answer": 0,
+   "explain": "V = (4/3)πr³."
+  },
+  {
+   "id": "MATH-0151",
+   "topic": "Geometry",
+   "difficulty": 2,
+   "q": "What is the sum of the interior angles of a polygon with 5 sides?",
+   "options": [
+    "720°",
+    "900°",
+    "270°",
+    "540°"
+   ],
+   "answer": 3,
+   "explain": "Sum = (n - 2) × 180°."
+  },
+  {
+   "id": "MATH-0152",
+   "topic": "Percentages",
+   "difficulty": 1,
+   "q": "What is 60% of 75?",
+   "options": [
+    "45",
+    "67.5",
+    "450",
+    "90"
+   ],
+   "answer": 0,
+   "explain": "60/100 × 75 = 45."
+  },
+  {
+   "id": "MATH-0153",
+   "topic": "Statistics",
+   "difficulty": 1,
+   "q": "Find the median of 1, 3, 3, 5, 8.",
+   "options": [
+    "4",
+    "6",
+    "1.5",
+    "3"
+   ],
+   "answer": 3,
+   "explain": "Arrange in order and take the middle value (or the average of the two middle values)."
+  },
+  {
+   "id": "MATH-0154",
+   "topic": "Calculus",
+   "difficulty": 3,
+   "q": "Evaluate the definite integral of 2x from x = 1 to x = 4.",
+   "options": [
+    "30",
+    "16",
+    "15",
+    "14"
+   ],
+   "answer": 2,
+   "explain": "The antiderivative is 2x^2/2; subtract the limits."
+  },
+  {
+   "id": "MATH-0155",
+   "topic": "Sequences and series",
+   "difficulty": 2,
+   "q": "Find the sum of the first 12 terms of an AP with first term 7 and common difference 2.",
+   "options": [
+    "228",
+    "204",
+    "432",
+    "216"
+   ],
+   "answer": 3,
+   "explain": "Sₙ = n/2 [2a + (n - 1)d] = 216."
+  },
+  {
+   "id": "MATH-0156",
+   "topic": "Speed, time and work",
+   "difficulty": 2,
+   "q": "A can finish a job in 12 days and B in 6 days. Working together, how many days do they need?",
+   "options": [
+    "9 days",
+    "5 days",
+    "18 days",
+    "4 days"
+   ],
+   "answer": 3,
+   "explain": "Combined rate = 1/12 + 1/6, so time = 12×6/(12+6) = 4 days."
+  },
+  {
+   "id": "MATH-0157",
+   "topic": "Geometry",
+   "difficulty": 1,
+   "q": "A right triangle has legs 6 cm and 8 cm. Find the hypotenuse.",
+   "options": [
+    "14 cm",
+    "11 cm",
+    "10 cm",
+    "9 cm"
+   ],
+   "answer": 2,
+   "explain": "√(6² + 8²) = 10."
+  },
+  {
+   "id": "MATH-0158",
+   "topic": "Sequences and series",
+   "difficulty": 2,
+   "q": "In an arithmetic progression, a = -3 and d = 4. Find the 13th term.",
+   "options": [
+    "49",
+    "45",
+    "41",
+    "90"
+   ],
+   "answer": 1,
+   "explain": "aₙ = a + (n - 1)d = -3 + 12×4 = 45."
+  },
+  {
+   "id": "MATH-0159",
+   "topic": "Quadratics",
+   "difficulty": 1,
+   "q": "What is the sum of the roots of x² - 11x + 10 = 0?",
+   "options": [
+    "10",
+    "-11",
+    "12",
+    "11"
+   ],
+   "answer": 3,
+   "explain": "For x² - Sx + P = 0 the sum of roots is S = 11."
+  },
+  {
+   "id": "MATH-0160",
+   "topic": "Percentages",
+   "difficulty": 2,
+   "q": "A price of Rs 1500 is discounted by 30% and then by 10%. What is the final price?",
+   "options": [
+    "Rs 900",
+    "Rs 1050",
+    "Rs 945",
+    "Rs 1020"
+   ],
+   "answer": 2,
+   "explain": "1500×0.7×0.9 = 945."
+  },
+  {
+   "id": "MATH-0161",
+   "topic": "Matrices",
+   "difficulty": 2,
+   "q": "Find the determinant of the matrix [[2, 0], [1, 3]].",
+   "options": [
+    "8",
+    "12",
+    "6",
+    "3"
+   ],
+   "answer": 2,
+   "explain": "For [[a, b], [c, d]] the determinant is ad - bc."
+  },
+  {
+   "id": "MATH-0162",
+   "topic": "Number theory",
+   "difficulty": 1,
+   "q": "The number of prime numbers between 1 and 20 is:",
+   "options": [
+    "7",
+    "8",
+    "9",
+    "10"
+   ],
+   "answer": 1,
+   "explain": "2, 3, 5, 7, 11, 13, 17, 19."
+  },
+  {
+   "id": "MATH-0163",
+   "topic": "Statistics",
+   "difficulty": 1,
+   "q": "Find the median of 4, 7, 9, 12, 18, 20.",
+   "options": [
+    "11.67",
+    "11.5",
+    "10.5",
+    "21"
+   ],
+   "answer": 2,
+   "explain": "Arrange in order and take the middle value (or the average of the two middle values)."
+  },
+  {
+   "id": "MATH-0164",
+   "topic": "Sets",
+   "difficulty": 2,
+   "q": "n(A) = 25, n(B) = 20 and n(A ∩ B) = 8. Find n(A ∪ B).",
+   "options": [
+    "45",
+    "53",
+    "37",
+    "74"
+   ],
+   "answer": 2,
+   "explain": "n(A∪B) = n(A) + n(B) - n(A∩B)."
+  },
+  {
+   "id": "MATH-0165",
+   "topic": "Quadratics",
+   "difficulty": 2,
+   "q": "The equation 2x² - 4x + 2 = 0 has:",
+   "options": [
+    "two distinct real roots",
+    "two equal real roots",
+    "no real roots",
+    "one real and one imaginary root"
+   ],
+   "answer": 1,
+   "explain": "Discriminant b² - 4ac = 0."
+  },
+  {
+   "id": "MATH-0166",
+   "topic": "Logarithms and exponents",
+   "difficulty": 1,
+   "q": "Evaluate log base 3 of 81.",
+   "options": [
+    "6",
+    "27",
+    "4",
+    "8"
+   ],
+   "answer": 2,
+   "explain": "3^4 = 81, so log_3(81) = 4."
+  },
+  {
+   "id": "MATH-0167",
+   "topic": "Word problems",
+   "difficulty": 2,
+   "q": "A father is 4 times as old as his son. After 6 years the sum of their ages will be 52. How old is the son now?",
+   "options": [
+    "7",
+    "9",
+    "10",
+    "8"
+   ],
+   "answer": 3,
+   "explain": "Now the sum is 40; it grows by 12 in 6 years, giving 52."
+  },
+  {
+   "id": "MATH-0168",
+   "topic": "Coordinate geometry",
+   "difficulty": 2,
+   "q": "Find the distance between (-1, 1) and (2, 5).",
+   "options": [
+    "6",
+    "7",
+    "5",
+    "10"
+   ],
+   "answer": 2,
+   "explain": "Use √[(x₂-x₁)² + (y₂-y₁)²]."
+  },
+  {
+   "id": "MATH-0169",
+   "topic": "Coordinate geometry",
+   "difficulty": 2,
+   "q": "Find the distance between (0, 0) and (3, 4).",
+   "options": [
+    "6",
+    "5",
+    "7",
+    "10"
+   ],
+   "answer": 1,
+   "explain": "Use √[(x₂-x₁)² + (y₂-y₁)²]."
+  },
+  {
+   "id": "MATH-0170",
+   "topic": "Interest",
+   "difficulty": 2,
+   "q": "Rs 16000 is invested at 5% compound interest per year for 3 years. Find the final amount.",
+   "options": [
+    "Rs 18400",
+    "Rs 20122",
+    "Rs 18522",
+    "Rs 20240"
+   ],
+   "answer": 2,
+   "explain": "A = P(1 + r/100)^n = 18522."
+  },
+  {
+   "id": "MATH-0171",
+   "topic": "Coordinate geometry",
+   "difficulty": 1,
+   "q": "Find the midpoint of (3, 5) and (9, 11).",
+   "options": [
+    "(12, 16)",
+    "(3, 3)",
+    "(6, 8)",
+    "(7, 8)"
+   ],
+   "answer": 2,
+   "explain": "Average the coordinates."
+  },
+  {
+   "id": "MATH-0172",
+   "topic": "Binomial theorem",
+   "difficulty": 2,
+   "q": "What is the coefficient of x^3 in the expansion of (1 + x)^6?",
+   "options": [
+    "15",
+    "40",
+    "20",
+    "10"
+   ],
+   "answer": 2,
+   "explain": "The coefficient is 6C3."
+  },
+  {
+   "id": "MATH-0173",
+   "topic": "Trigonometry",
+   "difficulty": 1,
+   "q": "What is the value of cos 30°?",
+   "options": [
+    "1/2",
+    "√2/2",
+    "1",
+    "√3/2"
+   ],
+   "answer": 3,
+   "explain": "Standard trigonometric value."
+  },
+  {
+   "id": "MATH-0174",
+   "topic": "Permutations and combinations",
+   "difficulty": 2,
+   "q": "Find 10C3.",
+   "options": [
+    "720",
+    "130",
+    "120",
+    "240"
+   ],
+   "answer": 2,
+   "explain": "10C3 = 10!/(3!×7!) = 120."
+  },
+  {
+   "id": "MATH-0175",
+   "topic": "Percentages",
+   "difficulty": 2,
+   "q": "A price of Rs 800 is discounted by 25% and then by 20%. What is the final price?",
+   "options": [
+    "Rs 480",
+    "Rs 440",
+    "Rs 600",
+    "Rs 520"
+   ],
+   "answer": 0,
+   "explain": "800×0.75×0.8 = 480."
+  },
+  {
+   "id": "MATH-0176",
+   "topic": "Permutations and combinations",
+   "difficulty": 2,
+   "q": "Find 9C4.",
+   "options": [
+    "126",
+    "3024",
+    "135",
+    "252"
+   ],
+   "answer": 0,
+   "explain": "9C4 = 9!/(4!×5!) = 126."
+  },
+  {
+   "id": "MATH-0177",
+   "topic": "Quadratics",
+   "difficulty": 1,
+   "q": "What is the sum of the roots of x² - 5x + 6 = 0?",
+   "options": [
+    "6",
+    "-5",
+    "4",
+    "5"
+   ],
+   "answer": 3,
+   "explain": "For x² - Sx + P = 0 the sum of roots is S = 5."
+  },
+  {
+   "id": "MATH-0178",
+   "topic": "Algebra",
+   "difficulty": 1,
+   "q": "Solve for x: 2x + 9 = 25",
+   "options": [
+    "10",
+    "8",
+    "16",
+    "4"
+   ],
+   "answer": 1,
+   "explain": "2x = 25 - 9 = 16, so x = 8."
+  },
+  {
+   "id": "MATH-0179",
+   "topic": "Interest",
+   "difficulty": 2,
+   "q": "Rs 20000 is invested at 5% compound interest per year for 2 years. Find the final amount.",
+   "options": [
+    "Rs 22050",
+    "Rs 22000",
+    "Rs 24050",
+    "Rs 24200"
+   ],
+   "answer": 0,
+   "explain": "A = P(1 + r/100)^n = 22050."
+  },
+  {
+   "id": "MATH-0180",
+   "topic": "Trigonometry",
+   "difficulty": 1,
+   "q": "What is the value of tan 45°?",
+   "options": [
+    "0",
+    "√3",
+    "1/√3",
+    "1"
+   ],
+   "answer": 3,
+   "explain": "Standard trigonometric value."
+  },
+  {
+   "id": "MATH-0181",
+   "topic": "Geometry",
+   "difficulty": 1,
+   "q": "Find the circumference of a circle of radius 9 cm, in terms of π.",
+   "options": [
+    "9π cm",
+    "81π cm",
+    "18π cm",
+    "36π cm"
+   ],
+   "answer": 2,
+   "explain": "C = 2πr."
+  },
+  {
+   "id": "MATH-0182",
+   "topic": "Geometry",
+   "difficulty": 1,
+   "q": "Find the circumference of a circle of radius 21 cm (use π = 22/7).",
+   "options": [
+    "66 cm",
+    "132 cm",
+    "1386 cm",
+    "264 cm"
+   ],
+   "answer": 1,
+   "explain": "C = 2πr."
+  },
+  {
+   "id": "MATH-0183",
+   "topic": "Logarithms and exponents",
+   "difficulty": 2,
+   "q": "log 2 + log 5 equals:",
+   "options": [
+    "log 7",
+    "(log 2)(log 5)",
+    "log 10",
+    "log 3"
+   ],
+   "answer": 2,
+   "explain": "log m + log n = log(mn)."
+  },
+  {
+   "id": "MATH-0184",
+   "topic": "Interest",
+   "difficulty": 2,
+   "q": "Rs 10000 is invested at 10% compound interest per year for 2 years. Find the final amount.",
+   "options": [
+    "Rs 12000",
+    "Rs 12100",
+    "Rs 13100",
+    "Rs 13200"
+   ],
+   "answer": 1,
+   "explain": "A = P(1 + r/100)^n = 12100."
+  },
+  {
+   "id": "MATH-0185",
+   "topic": "Geometry",
+   "difficulty": 2,
+   "q": "In a triangle the angles are in the ratio 2:3:4. The largest angle is:",
+   "options": [
+    "80°",
+    "60°",
+    "90°",
+    "100°"
+   ],
+   "answer": 0,
+   "explain": "Parts total 9, so one part is 20°; largest = 4×20° = 80°."
+  },
+  {
+   "id": "MATH-0186",
+   "topic": "Mensuration",
+   "difficulty": 2,
+   "q": "Find the volume of a cylinder of radius 3 cm and height 8 cm (π = 22/7).",
+   "options": [
+    "226.29 cm³",
+    "150.86 cm³",
+    "75.43 cm³",
+    "452.57 cm³"
+   ],
+   "answer": 0,
+   "explain": "V = πr²h."
+  },
+  {
+   "id": "MATH-0187",
+   "topic": "Mensuration",
+   "difficulty": 2,
+   "q": "Find the volume of a cylinder of radius 14 cm and height 3 cm (π = 22/7).",
+   "options": [
+    "264 cm³",
+    "616 cm³",
+    "1848 cm³",
+    "3696 cm³"
+   ],
+   "answer": 2,
+   "explain": "V = πr²h."
+  },
+  {
+   "id": "MATH-0188",
+   "topic": "Complex numbers",
+   "difficulty": 3,
+   "q": "Simplify (3 + 2i)(1 + 1i).",
+   "options": [
+    "1 + 5i",
+    "3 + 2i",
+    "2 + 5i",
+    "1 - 5i"
+   ],
+   "answer": 0,
+   "explain": "Expand and use i² = -1."
+  },
+  {
+   "id": "MATH-0189",
+   "topic": "Matrices",
+   "difficulty": 2,
+   "q": "Find the determinant of the matrix [[3, 5], [1, 2]].",
+   "options": [
+    "11",
+    "3",
+    "1",
+    "2"
+   ],
+   "answer": 2,
+   "explain": "For [[a, b], [c, d]] the determinant is ad - bc."
+  },
+  {
+   "id": "MATH-0190",
+   "topic": "Word problems",
+   "difficulty": 2,
+   "q": "If 3 pencils cost Rs 20, what do 15 pencils cost?",
+   "options": [
+    "Rs 105",
+    "Rs 100",
+    "Rs 25",
+    "Rs 60"
+   ],
+   "answer": 1,
+   "explain": "Direct proportion: five times the pencils, five times the cost."
+  },
+  {
+   "id": "MATH-0191",
+   "topic": "Quadratics",
+   "difficulty": 2,
+   "q": "What is the product of the roots of x² - 10x + 21 = 0?",
+   "options": [
+    "10",
+    "-21",
+    "21",
+    "22"
+   ],
+   "answer": 2,
+   "explain": "The product of the roots equals the constant term, 21."
+  },
+  {
+   "id": "MATH-0192",
+   "topic": "Probability",
+   "difficulty": 2,
+   "q": "Two fair dice are rolled. What is the probability that the sum is 4?",
+   "options": [
+    "1/6",
+    "5/36",
+    "7/36",
+    "1/12"
+   ],
+   "answer": 3,
+   "explain": "There are 3 favourable outcomes out of 36."
+  },
+  {
+   "id": "MATH-0193",
+   "topic": "Word problems",
+   "difficulty": 1,
+   "q": "An item bought for Rs 250 is sold at a profit of 10%. What is the selling price?",
+   "options": [
+    "Rs 260",
+    "Rs 225",
+    "Rs 275",
+    "Rs 300"
+   ],
+   "answer": 2,
+   "explain": "SP = CP × (1 + profit%)."
+  },
+  {
+   "id": "MATH-0194",
+   "topic": "Percentages",
+   "difficulty": 1,
+   "q": "What is 30% of 260?",
+   "options": [
+    "56",
+    "780",
+    "78",
+    "156"
+   ],
+   "answer": 2,
+   "explain": "30/100 × 260 = 78."
+  },
+  {
+   "id": "MATH-0195",
+   "topic": "Interest",
+   "difficulty": 1,
+   "q": "Find the simple interest on Rs 12000 at 7% per year for 2 years.",
+   "options": [
+    "Rs 3360",
+    "Rs 13680",
+    "Rs 1680",
+    "Rs 840"
+   ],
+   "answer": 2,
+   "explain": "SI = PRT/100 = 12000×7×2/100 = 1680."
+  },
+  {
+   "id": "MATH-0196",
+   "topic": "Word problems",
+   "difficulty": 1,
+   "q": "An item bought for Rs 600 is sold at a profit of 25%. What is the selling price?",
+   "options": [
+    "Rs 750",
+    "Rs 625",
+    "Rs 450",
+    "Rs 810"
+   ],
+   "answer": 0,
+   "explain": "SP = CP × (1 + profit%)."
+  },
+  {
+   "id": "MATH-0197",
+   "topic": "Logarithms and exponents",
+   "difficulty": 1,
+   "q": "Evaluate log base 2 of 1024.",
+   "options": [
+    "12",
+    "512",
+    "10",
+    "20"
+   ],
+   "answer": 2,
+   "explain": "2^10 = 1024, so log_2(1024) = 10."
+  },
+  {
+   "id": "MATH-0198",
+   "topic": "Permutations and combinations",
+   "difficulty": 2,
+   "q": "Find 10P3.",
+   "options": [
+    "120",
+    "730",
+    "720",
+    "1440"
+   ],
+   "answer": 2,
+   "explain": "10P3 = 10!/7! = 720."
+  },
+  {
+   "id": "MATH-0199",
+   "topic": "Number theory",
+   "difficulty": 1,
+   "q": "Find the HCF of 18 and 45.",
+   "options": [
+    "90",
+    "18",
+    "4.5",
+    "9"
+   ],
+   "answer": 3,
+   "explain": "Largest number dividing both."
+  },
+  {
+   "id": "MATH-0200",
+   "topic": "Ratio and proportion",
+   "difficulty": 2,
+   "q": "Rs 1000 is divided in the ratio 3:2. What is the larger share?",
+   "options": [
+    "Rs 400",
+    "Rs 600",
+    "Rs 500",
+    "Rs 650"
+   ],
+   "answer": 1,
+   "explain": "Share = 1000×3/5 = 600."
+  },
+  {
+   "id": "MATH-0201",
+   "topic": "Percentages",
+   "difficulty": 1,
+   "q": "What is 18% of 250?",
+   "options": [
+    "43",
+    "450",
+    "90",
+    "45"
+   ],
+   "answer": 3,
+   "explain": "18/100 × 250 = 45."
+  },
+  {
+   "id": "MATH-0202",
+   "topic": "Probability",
+   "difficulty": 1,
+   "q": "One card is drawn from a standard deck of 52 cards. What is the probability that it is a king?",
+   "options": [
+    "1/52",
+    "1/26",
+    "1/13",
+    "4/13"
+   ],
+   "answer": 2,
+   "explain": "There are 4 kings in 52 cards: 4/52 = 1/13."
+  },
+  {
+   "id": "MATH-0203",
+   "topic": "Coordinate geometry",
+   "difficulty": 1,
+   "q": "Find the midpoint of (-2, 0) and (4, 6).",
+   "options": [
+    "(2, 6)",
+    "(3, 3)",
+    "(1, 3)",
+    "(2, 3)"
+   ],
+   "answer": 2,
+   "explain": "Average the coordinates."
+  },
+  {
+   "id": "MATH-0204",
+   "topic": "Percentages",
+   "difficulty": 1,
+   "q": "What is 7.5% of 200?",
+   "options": [
+    "27.5",
+    "15",
+    "150",
+    "30"
+   ],
+   "answer": 1,
+   "explain": "7.5/100 × 200 = 15."
+  },
+  {
+   "id": "MATH-0205",
+   "topic": "Word problems",
+   "difficulty": 1,
+   "q": "An item bought for Rs 800 is sold at a profit of 12.5%. What is the selling price?",
+   "options": [
+    "Rs 812.5",
+    "Rs 700",
+    "Rs 900",
+    "Rs 980"
+   ],
+   "answer": 2,
+   "explain": "SP = CP × (1 + profit%)."
+  },
+  {
+   "id": "MATH-0206",
+   "topic": "Number theory",
+   "difficulty": 3,
+   "q": "What is the remainder when 2197 is divided by 11?",
+   "options": [
+    "9",
+    "10",
+    "8",
+    "0"
+   ],
+   "answer": 2,
+   "explain": "Compute directly or use modular arithmetic."
+  },
+  {
+   "id": "MATH-0207",
+   "topic": "Binomial theorem",
+   "difficulty": 2,
+   "q": "What is the coefficient of x^4 in the expansion of (1 + x)^8?",
+   "options": [
+    "56",
+    "70",
+    "140",
+    "35"
+   ],
+   "answer": 1,
+   "explain": "The coefficient is 8C4."
+  },
+  {
+   "id": "MATH-0208",
+   "topic": "Complex numbers",
+   "difficulty": 2,
+   "q": "What is the value of i^3?",
+   "options": [
+    "-i",
+    "1",
+    "i",
+    "-1"
+   ],
+   "answer": 0,
+   "explain": "Powers of i repeat every 4."
+  },
+  {
+   "id": "MATH-0209",
+   "topic": "Permutations and combinations",
+   "difficulty": 3,
+   "q": "How many different arrangements can be made using all the letters of the word BANANA?",
+   "options": [
+    "720",
+    "120",
+    "60",
+    "30"
+   ],
+   "answer": 2,
+   "explain": "6! divided by the factorials of repeated letters = 60."
+  },
+  {
+   "id": "MATH-0210",
+   "topic": "Trigonometry",
+   "difficulty": 2,
+   "q": "What is sin²θ + cos²θ equal to?",
+   "options": [
+    "0",
+    "2",
+    "sin 2θ",
+    "1"
+   ],
+   "answer": 3,
+   "explain": "Pythagorean identity."
+  },
+  {
+   "id": "MATH-0211",
+   "topic": "Calculus",
+   "difficulty": 3,
+   "q": "Evaluate the definite integral of 3x^3 from x = 0 to x = 2.",
+   "options": [
+    "12",
+    "24",
+    "13",
+    "11"
+   ],
+   "answer": 0,
+   "explain": "The antiderivative is 3x^4/4; subtract the limits."
+  },
+  {
+   "id": "MATH-0212",
+   "topic": "Statistics",
+   "difficulty": 1,
+   "q": "Find the mean of 4, 7, 9, 12, 18, 20.",
+   "options": [
+    "10.5",
+    "12.67",
+    "23.33",
+    "11.67"
+   ],
+   "answer": 3,
+   "explain": "Sum ÷ count = 70/6 = 11.67."
+  },
+  {
+   "id": "MATH-0213",
+   "topic": "Algebra",
+   "difficulty": 3,
+   "q": "If the roots of x² - 5x + k = 0 are equal, then k equals:",
+   "options": [
+    "5",
+    "25/4",
+    "25",
+    "10"
+   ],
+   "answer": 1,
+   "explain": "Discriminant 25 - 4k = 0."
+  },
+  {
+   "id": "MATH-0214",
+   "topic": "Percentages",
+   "difficulty": 1,
+   "q": "What is 8% of 350?",
+   "options": [
+    "43",
+    "280",
+    "56",
+    "28"
+   ],
+   "answer": 3,
+   "explain": "8/100 × 350 = 28."
+  },
+  {
+   "id": "MATH-0215",
+   "topic": "Percentages",
+   "difficulty": 2,
+   "q": "A price of Rs 2000 is discounted by 10% and then by 10%. What is the final price?",
+   "options": [
+    "Rs 1600",
+    "Rs 1620",
+    "Rs 1800",
+    "Rs 1720"
+   ],
+   "answer": 1,
+   "explain": "2000×0.9×0.9 = 1620."
+  },
+  {
+   "id": "MATH-0216",
+   "topic": "Binomial theorem",
+   "difficulty": 2,
+   "q": "What is the coefficient of x^2 in the expansion of (1 + x)^5?",
+   "options": [
+    "20",
+    "5",
+    "100",
+    "10"
+   ],
+   "answer": 3,
+   "explain": "The coefficient is 5C2."
+  },
+  {
+   "id": "MATH-0217",
+   "topic": "Number theory",
+   "difficulty": 1,
+   "q": "Find the HCF of 24 and 36.",
+   "options": [
+    "72",
+    "24",
+    "12",
+    "6"
+   ],
+   "answer": 2,
+   "explain": "Largest number dividing both."
+  },
+  {
+   "id": "MATH-0218",
+   "topic": "Quadratics",
+   "difficulty": 1,
+   "q": "What is the sum of the roots of x² - 11x + 30 = 0?",
+   "options": [
+    "11",
+    "30",
+    "-11",
+    "12"
+   ],
+   "answer": 0,
+   "explain": "For x² - Sx + P = 0 the sum of roots is S = 11."
+  },
+  {
+   "id": "MATH-0219",
+   "topic": "Number series",
+   "difficulty": 1,
+   "q": "Find the next number: 2, 6, 12, 20, ?",
+   "options": [
+    "32",
+    "30",
+    "27",
+    "60"
+   ],
+   "answer": 1,
+   "explain": "Pattern: n(n+1)."
+  },
+  {
+   "id": "MATH-0220",
+   "topic": "Coordinate geometry",
+   "difficulty": 1,
+   "q": "Find the slope of the line through (3, 3) and (5, 11).",
+   "options": [
+    "-4",
+    "1/4",
+    "4",
+    "5"
+   ],
+   "answer": 2,
+   "explain": "Slope = (y₂ - y₁)/(x₂ - x₁)."
+  },
+  {
+   "id": "MATH-0221",
+   "topic": "Word problems",
+   "difficulty": 2,
+   "q": "A father is 5 times as old as his son. After 3 years the sum of their ages will be 54. How old is the son now?",
+   "options": [
+    "8",
+    "7",
+    "9",
+    "10"
+   ],
+   "answer": 0,
+   "explain": "Now the sum is 48; it grows by 6 in 3 years, giving 54."
+  },
+  {
+   "id": "MATH-0222",
+   "topic": "Trigonometry",
+   "difficulty": 1,
+   "q": "What is the value of cos 0°?",
+   "options": [
+    "0",
+    "1",
+    "1/2",
+    "-1"
+   ],
+   "answer": 1,
+   "explain": "Standard trigonometric value."
+  },
+  {
+   "id": "MATH-0223",
+   "topic": "Sequences and series",
+   "difficulty": 2,
+   "q": "A GP has first term 1 and common ratio 4. Find its 5th term.",
+   "options": [
+    "1024",
+    "64",
+    "256",
+    "512"
+   ],
+   "answer": 2,
+   "explain": "aₙ = a·r^(n-1) = 1×4^4 = 256."
+  },
+  {
+   "id": "MATH-0224",
+   "topic": "Sequences and series",
+   "difficulty": 2,
+   "q": "Find the sum of the first 7 terms of an AP with first term 8 and common difference 3.",
+   "options": [
+    "126",
+    "112",
+    "238",
+    "119"
+   ],
+   "answer": 3,
+   "explain": "Sₙ = n/2 [2a + (n - 1)d] = 119."
+  },
+  {
+   "id": "MATH-0225",
+   "topic": "Permutations and combinations",
+   "difficulty": 3,
+   "q": "How many different arrangements can be made using all the letters of the word TOOTH?",
+   "options": [
+    "30",
+    "120",
+    "60",
+    "15"
+   ],
+   "answer": 0,
+   "explain": "5! divided by the factorials of repeated letters = 30."
+  },
+  {
+   "id": "MATH-0226",
+   "topic": "Number theory",
+   "difficulty": 3,
+   "q": "What is the remainder when 243 is divided by 5?",
+   "options": [
+    "3",
+    "4",
+    "0",
+    "1"
+   ],
+   "answer": 0,
+   "explain": "Compute directly or use modular arithmetic."
+  },
+  {
+   "id": "MATH-0227",
+   "topic": "Permutations and combinations",
+   "difficulty": 3,
+   "q": "How many different arrangements can be made using all the letters of the word APPLE?",
+   "options": [
+    "60",
+    "120",
+    "30",
+    "600"
+   ],
+   "answer": 0,
+   "explain": "5! divided by the factorials of repeated letters = 60."
+  },
+  {
+   "id": "MATH-0228",
+   "topic": "Logarithms and exponents",
+   "difficulty": 1,
+   "q": "Simplify 2^3 × 2^4.",
+   "options": [
+    "2^12",
+    "4^7",
+    "2^-1",
+    "2^7"
+   ],
+   "answer": 3,
+   "explain": "When multiplying powers of the same base, add the exponents."
+  },
+  {
+   "id": "MATH-0229",
+   "topic": "Sets",
+   "difficulty": 2,
+   "q": "A set with 4 elements has how many subsets?",
+   "options": [
+    "8",
+    "4",
+    "16",
+    "12"
+   ],
+   "answer": 2,
+   "explain": "2⁴ = 16."
+  },
+  {
+   "id": "MATH-0230",
+   "topic": "Probability",
+   "difficulty": 2,
+   "q": "A bag has 2 red, 3 green and 5 blue balls. One ball is drawn at random. Find the probability that it is not red.",
+   "options": [
+    "4/5",
+    "1/5",
+    "3/10",
+    "1/2"
+   ],
+   "answer": 0,
+   "explain": "P(not red) = 8/10."
+  },
+  {
+   "id": "MATH-0231",
+   "topic": "Sets",
+   "difficulty": 2,
+   "q": "n(A) = 20, n(B) = 15 and n(A ∩ B) = 5. Find n(A ∪ B).",
+   "options": [
+    "35",
+    "40",
+    "60",
+    "30"
+   ],
+   "answer": 3,
+   "explain": "n(A∪B) = n(A) + n(B) - n(A∩B)."
+  },
+  {
+   "id": "MATH-0232",
+   "topic": "Number theory",
+   "difficulty": 1,
+   "q": "Find the HCF of 12 and 18.",
+   "options": [
+    "36",
+    "12",
+    "6",
+    "3"
+   ],
+   "answer": 2,
+   "explain": "Largest number dividing both."
+  },
+  {
+   "id": "MATH-0233",
+   "topic": "Quadratics",
+   "difficulty": 2,
+   "q": "Find the roots of x² - 11x + 30 = 0.",
+   "options": [
+    "-5 and -6",
+    "5 and -6",
+    "6 and 7",
+    "5 and 6"
+   ],
+   "answer": 3,
+   "explain": "x² - 11x + 30 = (x - 5)(x - 6)."
+  },
+  {
+   "id": "MATH-0234",
+   "topic": "Permutations and combinations",
+   "difficulty": 2,
+   "q": "Find 7P2.",
+   "options": [
+    "21",
+    "49",
+    "84",
+    "42"
+   ],
+   "answer": 3,
+   "explain": "7P2 = 7!/5! = 42."
+  },
+  {
+   "id": "MATH-0235",
+   "topic": "Probability",
+   "difficulty": 2,
+   "q": "Two fair dice are rolled. What is the probability that the sum is 5?",
+   "options": [
+    "1/6",
+    "1/12",
+    "5/36",
+    "1/9"
+   ],
+   "answer": 3,
+   "explain": "There are 4 favourable outcomes out of 36."
+  },
+  {
+   "id": "MATH-0236",
+   "topic": "Permutations and combinations",
+   "difficulty": 2,
+   "q": "Find 9P4.",
+   "options": [
+    "126",
+    "3024",
+    "3033",
+    "6048"
+   ],
+   "answer": 1,
+   "explain": "9P4 = 9!/5! = 3024."
+  },
+  {
+   "id": "MATH-0237",
+   "topic": "Coordinate geometry",
+   "difficulty": 2,
+   "q": "The equation of a circle is (x - 3)² + (y + 2)² = 36. Find its radius.",
+   "options": [
+    "36",
+    "6",
+    "3",
+    "12"
+   ],
+   "answer": 1,
+   "explain": "In (x - h)² + (y - k)² = r², the right side is r²."
+  },
+  {
+   "id": "MATH-0238",
+   "topic": "Trigonometry",
+   "difficulty": 1,
+   "q": "What is the value of tan 60°?",
+   "options": [
+    "1/√3",
+    "1",
+    "0",
+    "√3"
+   ],
+   "answer": 3,
+   "explain": "Standard trigonometric value."
+  },
+  {
+   "id": "MATH-0239",
+   "topic": "Quadratics",
+   "difficulty": 2,
+   "q": "What is the product of the roots of x² - 7x + 10 = 0?",
+   "options": [
+    "7",
+    "10",
+    "-10",
+    "11"
+   ],
+   "answer": 1,
+   "explain": "The product of the roots equals the constant term, 10."
+  },
+  {
+   "id": "MATH-0240",
+   "topic": "Coordinate geometry",
+   "difficulty": 2,
+   "q": "Where does the line y = 5x + 2 cross the y-axis?",
+   "options": [
+    "(2, 0)",
+    "(0, 5)",
+    "(0, 2)",
+    "(-2, 0)"
+   ],
+   "answer": 2,
+   "explain": "Put x = 0 to get y = c."
+  },
+  {
+   "id": "MATH-0241",
+   "topic": "Statistics",
+   "difficulty": 1,
+   "q": "Find the mean of 10, 12, 15, 18, 20.",
+   "options": [
+    "15",
+    "16",
+    "30",
+    "7.5"
+   ],
+   "answer": 0,
+   "explain": "Sum ÷ count = 75/5 = 15."
+  },
+  {
+   "id": "MATH-0242",
+   "topic": "Algebra",
+   "difficulty": 1,
+   "q": "Solve for x: 2x - 6 = 10",
+   "options": [
+    "10",
+    "16",
+    "4",
+    "8"
+   ],
+   "answer": 3,
+   "explain": "2x = 10 + 6 = 16, so x = 8."
+  },
+  {
+   "id": "MATH-0243",
+   "topic": "Mensuration",
+   "difficulty": 2,
+   "q": "Find the volume of a cylinder of radius 7 cm and height 10 cm (π = 22/7).",
+   "options": [
+    "440 cm³",
+    "513.33 cm³",
+    "1540 cm³",
+    "3080 cm³"
+   ],
+   "answer": 2,
+   "explain": "V = πr²h."
+  },
+  {
+   "id": "MATH-0244",
+   "topic": "Ratio and proportion",
+   "difficulty": 2,
+   "q": "Rs 900 is divided in the ratio 2:7. What is the smaller share?",
+   "options": [
+    "Rs 700",
+    "Rs 450",
+    "Rs 250",
+    "Rs 200"
+   ],
+   "answer": 3,
+   "explain": "Share = 900×2/9 = 200."
+  },
+  {
+   "id": "MATH-0245",
+   "topic": "Calculus",
+   "difficulty": 3,
+   "q": "Evaluate the definite integral of 3x^2 from x = 0 to x = 2.",
+   "options": [
+    "16",
+    "9",
+    "7",
+    "8"
+   ],
+   "answer": 3,
+   "explain": "The antiderivative is 3x^3/3; subtract the limits."
+  },
+  {
+   "id": "MATH-0246",
+   "topic": "Sets",
+   "difficulty": 2,
+   "q": "n(A) = 40, n(B) = 35 and n(A ∩ B) = 12. Find n(A ∪ B).",
+   "options": [
+    "63",
+    "75",
+    "87",
+    "126"
+   ],
+   "answer": 0,
+   "explain": "n(A∪B) = n(A) + n(B) - n(A∩B)."
+  },
+  {
+   "id": "MATH-0247",
+   "topic": "Matrices",
+   "difficulty": 2,
+   "q": "Find the determinant of the matrix [[6, 2], [4, 1]].",
+   "options": [
+    "-2",
+    "14",
+    "0",
+    "-4"
+   ],
+   "answer": 0,
+   "explain": "For [[a, b], [c, d]] the determinant is ad - bc."
+  },
+  {
+   "id": "MATH-0248",
+   "topic": "Calculus",
+   "difficulty": 2,
+   "q": "At what value of x does y = x² - 2x + 0 have its minimum?",
+   "options": [
+    "1",
+    "2",
+    "0.5",
+    "10"
+   ],
+   "answer": 0,
+   "explain": "Set dy/dx = 2ax + b = 0."
+  },
+  {
+   "id": "MATH-0249",
+   "topic": "Percentages",
+   "difficulty": 2,
+   "q": "A price of Rs 1200 is discounted by 10% and then by 5%. What is the final price?",
+   "options": [
+    "Rs 1020",
+    "Rs 1080",
+    "Rs 1026",
+    "Rs 1086"
+   ],
+   "answer": 2,
+   "explain": "1200×0.9×0.95 = 1026."
+  },
+  {
+   "id": "MATH-0250",
+   "topic": "Trigonometry",
+   "difficulty": 1,
+   "q": "What is the value of sin 0°?",
+   "options": [
+    "1",
+    "0",
+    "1/2",
+    "-1"
+   ],
+   "answer": 1,
+   "explain": "Standard trigonometric value."
+  },
+  {
+   "id": "MATH-0251",
+   "topic": "Statistics",
+   "difficulty": 1,
+   "q": "Find the mean of 3, 5, 7, 9, 11.",
+   "options": [
+    "7",
+    "8",
+    "14",
+    "3.5"
+   ],
+   "answer": 0,
+   "explain": "Sum ÷ count = 35/5 = 7."
+  },
+  {
+   "id": "MATH-0252",
+   "topic": "Binomial theorem",
+   "difficulty": 2,
+   "q": "What is the coefficient of x^2 in the expansion of (1 + x)^7?",
+   "options": [
+    "35",
+    "42",
+    "21",
+    "10.5"
+   ],
+   "answer": 2,
+   "explain": "The coefficient is 7C2."
+  },
+  {
+   "id": "MATH-0253",
+   "topic": "Sequences and series",
+   "difficulty": 2,
+   "q": "Find the sum of the first 10 terms of an AP with first term 2 and common difference 3.",
+   "options": [
+    "165",
+    "145",
+    "310",
+    "155"
+   ],
+   "answer": 3,
+   "explain": "Sₙ = n/2 [2a + (n - 1)d] = 155."
+  },
+  {
+   "id": "MATH-0254",
+   "topic": "Geometry",
+   "difficulty": 1,
+   "q": "Find the area of a right triangle with legs 6 cm and 8 cm.",
+   "options": [
+    "24 cm²",
+    "48 cm²",
+    "14 cm²",
+    "25 cm²"
+   ],
+   "answer": 0,
+   "explain": "Area = ½ × base × height."
+  },
+  {
+   "id": "MATH-0255",
+   "topic": "Algebra",
+   "difficulty": 2,
+   "q": "(a + b)² equals:",
+   "options": [
+    "a² + b²",
+    "a² - 2ab + b²",
+    "a² + 2ab + b²",
+    "a² + ab + b²"
+   ],
+   "answer": 2,
+   "explain": "Standard expansion."
+  },
+  {
+   "id": "MATH-0256",
+   "topic": "Matrices",
+   "difficulty": 2,
+   "q": "Find the determinant of the matrix [[4, 1], [2, 3]].",
+   "options": [
+    "10",
+    "14",
+    "12",
+    "20"
+   ],
+   "answer": 0,
+   "explain": "For [[a, b], [c, d]] the determinant is ad - bc."
+  },
+  {
+   "id": "MATH-0257",
+   "topic": "Ratio and proportion",
+   "difficulty": 2,
+   "q": "Rs 660 is divided in the ratio 4:7. What is the smaller share?",
+   "options": [
+    "Rs 420",
+    "Rs 330",
+    "Rs 290",
+    "Rs 240"
+   ],
+   "answer": 3,
+   "explain": "Share = 660×4/11 = 240."
+  },
+  {
+   "id": "MATH-0258",
+   "topic": "Algebra",
+   "difficulty": 2,
+   "q": "Solve the inequality 3x - 4 < 8.",
+   "options": [
+    "x > 4",
+    "x < 5",
+    "x ≤ 4",
+    "x < 4"
+   ],
+   "answer": 3,
+   "explain": "3x < 12, so x < 4."
+  },
+  {
+   "id": "MATH-0259",
+   "topic": "Interest",
+   "difficulty": 1,
+   "q": "Find the simple interest on Rs 5000 at 10% per year for 4 years.",
+   "options": [
+    "Rs 4000",
+    "Rs 7000",
+    "Rs 2000",
+    "Rs 1000"
+   ],
+   "answer": 2,
+   "explain": "SI = PRT/100 = 5000×10×4/100 = 2000."
+  },
+  {
+   "id": "MATH-0260",
+   "topic": "Matrices",
+   "difficulty": 2,
+   "q": "Find the determinant of the matrix [[2, 3], [4, 5]].",
+   "options": [
+    "22",
+    "-2",
+    "0",
+    "-4"
+   ],
+   "answer": 1,
+   "explain": "For [[a, b], [c, d]] the determinant is ad - bc."
+  }
+ ]
+}
