@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "updated": "2026-12-05",
+  "freeTests": {
+    "enabled": true,
+    "limit": 10
+  },
+  "android": {
+    "forceUpdate": true,
+    "allowedBuilds": [1],
+    "allowNewerBuilds": true,
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.quadbeans.testprep"
+  },
+  "updateMessage": {
+    "title": "Update required",
+    "body": "This version of Test Preparation is no longer supported. Please update the app to continue."
+  },
+  "welcomeMessage": {
+    "title": "Congratulations!",
+    "body": "You got {n} free tests. Enjoy, learn and succeed."
+  }
+}
