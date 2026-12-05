@@ -1,0 +1,230 @@
+{
+  "version": 1,
+  "updated": "2026-12-05",
+  "title": "Privacy Policy",
+  "app": "Test Preparation",
+  "publisher": "QuadBeans",
+  "summary": "Test Preparation shows no ads and never sells your information. Your tests stay on your phone and, if you sign in, in a private app folder of your own Google Drive. You can delete your account in Settings.",
+  "sections": [
+    {
+      "id": "intro",
+      "heading": "1. About this policy",
+      "paragraphs": [
+        "This Privacy Policy applies only to the Test Preparation mobile app (the \"App\"), Android package com.quadbeans.testprep. It explains what information the App handles, why, where it is kept, who can see it and what choices and rights you have.",
+        "The App offers practice multiple-choice questions for school-board, university-admission and aptitude examinations. By using the App you confirm that you have read this policy. If you do not agree with it, please do not use the App."
+      ]
+    },
+    {
+      "id": "who",
+      "heading": "2. Who we are",
+      "paragraphs": [
+        "The App is published by QuadBeans (\"QuadBeans\", \"we\", \"us\", \"our\"). Where data-protection law uses these terms, QuadBeans is the controller (or data fiduciary) for the processing described here.",
+        "For any privacy question or request, write to the developer contact email shown on the Test Preparation page on Google Play, with the subject \"Test Preparation privacy\"."
+      ]
+    },
+    {
+      "id": "age",
+      "heading": "3. Age requirements and young users",
+      "paragraphs": [
+        "The App is intended for people aged 13 and over. A younger student may use it only together with a parent, guardian or teacher who takes responsibility for that use. Before first use the App asks you to confirm this. We do not ask for your date of birth.",
+        "If you are under the age of majority, or under the age at which your country lets you consent to the use of your data (which may be as high as 18), please use the App, and especially Google sign-in, only with the permission of your parent or legal guardian.",
+        "The App is not directed to children under 13. We do not knowingly collect personal information from a child under 13 without the involvement of a parent, guardian or teacher as described above. A parent or guardian who believes a child has provided information without permission can delete it with \"Delete my account\" or contact us."
+      ]
+    },
+    {
+      "id": "collect",
+      "heading": "4. Information the App handles",
+      "paragraphs": [
+        "The App handles only the information below."
+      ],
+      "bullets": [
+        "Google account details, only if you sign in: your name and email address. We never see or receive your Google password.",
+        "Test records: the exam or subjects chosen, the questions shown, the answers you chose, marks, time taken, timer setting and the date and time of each test.",
+        "Free-test record: the number of free tests used and whether the welcome message has been shown.",
+        "Preferences: your chosen exam, light, dark or system appearance, your age confirmation, and which questions you have already seen so that new ones can be shown first.",
+        "App version: the App reads its own build number to check whether this version is still supported. This check happens on your device.",
+        "Technical request data: when the App connects to the internet, the services it contacts can see your IP address, the time of the request and basic connection details.",
+        "Anything you choose to send us, for example your email address and message when you contact us."
+      ]
+    },
+    {
+      "id": "notcollect",
+      "heading": "5. Information the App does not collect",
+      "bullets": [
+        "No precise or approximate location, contacts, call or message logs, photos, camera or microphone recordings, biometric data or government identity numbers.",
+        "No advertising identifier, advertising networks, behavioural advertising or tracking across other apps and websites.",
+        "No third-party analytics or crash-reporting service is built into the App.",
+        "No payment card or bank details. Paid plans are not currently offered in the App."
+      ]
+    },
+    {
+      "id": "use",
+      "heading": "6. How and why we use information",
+      "bullets": [
+        "To provide tests: choose questions, run the timer, mark answers and show results, explanations, history and progress.",
+        "To remember your preferences.",
+        "To identify your account when you sign in, and to save and restore your test history in your own Google Drive.",
+        "To apply the free-test allowance and prevent it from being obtained repeatedly.",
+        "To check that your app version is still supported and to ask you to update when it is not, for example for security or correctness reasons.",
+        "To keep the App secure, answer your requests and meet legal obligations.",
+        "We do not use your information for advertising, profiling, credit decisions or automated decisions with legal effects, and we do not use it to train artificial-intelligence models."
+      ]
+    },
+    {
+      "id": "signin",
+      "heading": "7. Google Sign-In and Google Drive",
+      "paragraphs": [
+        "Signing in is optional for browsing the App. While a free-test allowance is in force, you need to sign in to start a test.",
+        "When you sign in, the App asks for your basic account information (name and email address) and permission to use its own private application-data folder in your Google Drive. This permission does not let the App see, change or delete your other Drive files.",
+        "In that folder the App keeps one file holding up to your 100 newest tests (with full question details for the newest 20), the number of free tests used and whether the welcome message was shown. When the limit of 100 is passed, the oldest tests are replaced. The file is sent directly between your device and Google. QuadBeans does not operate a server that receives it and cannot read it.",
+        "Test Preparation's use and transfer of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements (https://developers.google.com/terms/api-services-user-data-policy). Google user data is used only to provide the features described here. It is not sold, not used for advertising, not transferred to others except as needed to provide those features or as the law requires, and not read by humans at QuadBeans."
+      ]
+    },
+    {
+      "id": "storage",
+      "heading": "8. Where information is stored",
+      "bullets": [
+        "On your device: test records, preferences, your signed-in name and email, the free-test record and downloaded questions and settings.",
+        "In your own Google Drive, if you sign in: the history file described above.",
+        "If a different Google account signs in on the same device, the earlier account's tests are kept apart on the device and are not copied into the new account's Drive.",
+        "Android cloud backup and device-to-device transfer of the App's data are switched off."
+      ]
+    },
+    {
+      "id": "sharing",
+      "heading": "9. Who information is shared with",
+      "paragraphs": [
+        "We do not sell or rent your personal information, and we do not share it for advertising. Information reaches others only as follows:"
+      ],
+      "bullets": [
+        "Google: Google Sign-In, Google Drive and Google Play. Google handles information under its own Privacy Policy (https://policies.google.com/privacy).",
+        "GitHub: hosts the question files, exam list, app settings and this policy, which the App downloads. GitHub receives the technical request data, not your name, email or test records. See the GitHub Privacy Statement (https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).",
+        "Authorities, courts and professional advisers, where the law requires it or it is needed to protect rights, safety or property. We can disclose only information we actually hold.",
+        "A successor, if the App or QuadBeans is merged, acquired or transferred. The successor must respect this policy, and significant changes will be announced."
+      ]
+    },
+    {
+      "id": "legalbasis",
+      "heading": "10. Legal bases",
+      "paragraphs": [
+        "Where laws such as the EU or UK GDPR require a legal basis, we rely on:"
+      ],
+      "bullets": [
+        "Performance of our agreement with you: to provide tests, results, history and the free allowance.",
+        "Consent (and parental consent where required): for Google sign-in and Drive saving. You may withdraw it at any time; this does not affect earlier lawful processing.",
+        "Legitimate interests: to keep the App secure, prevent misuse of the free allowance and retire unsupported versions.",
+        "Legal obligation: where the law requires us to keep or disclose information."
+      ]
+    },
+    {
+      "id": "retention",
+      "heading": "11. How long information is kept",
+      "bullets": [
+        "On your device: until you delete your account in the App, clear the App's storage or uninstall it.",
+        "In your Google Drive: the newest 100 tests, until you delete your account in the App or delete the App's hidden data in Google Drive. Uninstalling the App alone does not delete this file.",
+        "Messages you send us: only as long as needed to deal with them and meet legal duties.",
+        "Technical logs kept by Google and GitHub follow their own retention rules."
+      ]
+    },
+    {
+      "id": "delete",
+      "heading": "12. Deleting your account and data",
+      "paragraphs": [
+        "In the App: open Settings and choose \"Delete my account\". This deletes the history file from your Google Drive, deletes your test history and exam choice on the device, clears downloaded question files and removes the App's access to your Google account. An internet connection is needed; if the Drive file cannot be deleted, nothing is erased and you can try again.",
+        "What stays on the device afterwards: only the number of free tests used (without your name or email), general settings such as appearance, and any history set aside for other Google accounts used on that device. Clearing the App's storage or uninstalling it removes these.",
+        "Without the App: in Google Drive on the web, open Settings, then Manage apps, find Test Preparation and choose to delete its hidden app data. You can remove the App's access at https://myaccount.google.com/connections. You can also contact us and we will guide you. Your Google account itself is never deleted by these steps."
+      ]
+    },
+    {
+      "id": "security",
+      "heading": "13. Security",
+      "paragraphs": [
+        "Connections use encrypted HTTPS only. The App limits which internet addresses it contacts, checks downloaded content before using it, asks for the narrowest Drive permission it needs and keeps its data out of Android backups.",
+        "No method of storage or transmission is completely secure. Please protect your device with a screen lock and keep your Google account secure. If a data breach affecting you occurs and the law requires notification, we will notify you and the relevant authority."
+      ]
+    },
+    {
+      "id": "permissions",
+      "heading": "14. Device permissions",
+      "paragraphs": [
+        "The App uses internet access. It does not ask for access to your location, contacts, camera, microphone, photos or files. It plays short sounds when a test result is shown."
+      ]
+    },
+    {
+      "id": "rights",
+      "heading": "15. Your rights",
+      "paragraphs": [
+        "Depending on where you live, you (or your parent or guardian) may have the right to:"
+      ],
+      "bullets": [
+        "know what information is handled and get a copy of it;",
+        "correct information that is wrong;",
+        "delete information;",
+        "object to or restrict processing, and receive information in a portable form;",
+        "withdraw consent;",
+        "nominate another person to act for you, where the law provides for this;",
+        "complain to your data-protection authority or other competent body."
+      ]
+    },
+    {
+      "id": "regions",
+      "heading": "16. Regional information",
+      "bullets": [
+        "European Economic Area, United Kingdom and Switzerland: you have the rights given by the GDPR, UK GDPR or Swiss data-protection law.",
+        "California and other US states: we do not sell or share personal information for cross-context behavioural advertising, and we do not use sensitive personal information to infer characteristics. We will not discriminate against you for using your rights.",
+        "India: you may use the rights given by applicable law, including the Digital Personal Data Protection Act, 2023 as its provisions take effect. Users under 18 need the consent of a parent or lawful guardian.",
+        "Pakistan: we handle information in line with applicable law, including the Prevention of Electronic Crimes Act, 2016, and any data-protection law that comes into force.",
+        "Elsewhere: any mandatory rights under your local law continue to apply. Nothing in this policy limits them."
+      ]
+    },
+    {
+      "id": "requests",
+      "heading": "17. Making a request",
+      "paragraphs": [
+        "Use the in-app controls or contact us as described under \"Who we are\". We may need to confirm that the request comes from the account holder or a parent or guardian. We aim to reply within 30 days, or sooner where the law requires. Because test records are kept on your device and in your own Drive, we usually hold no copy of them ourselves."
+      ]
+    },
+    {
+      "id": "transfers",
+      "heading": "18. International transfers",
+      "paragraphs": [
+        "Google and GitHub operate worldwide, so information may be processed outside your country, including where data-protection laws differ. Where required, these providers rely on recognised safeguards such as standard contractual clauses."
+      ]
+    },
+    {
+      "id": "cookies",
+      "heading": "19. Cookies and tracking signals",
+      "paragraphs": [
+        "The App does not use advertising cookies or similar tracking technologies. Because it does not track you across other apps or websites, it does not respond differently to \"Do Not Track\" signals. Google's sign-in screens may use Google's own technologies under Google's policies."
+      ]
+    },
+    {
+      "id": "content",
+      "heading": "20. Practice content and affiliation",
+      "paragraphs": [
+        "Questions and explanations are original practice material provided for study. They are not official past papers, may contain errors and do not guarantee any result or admission. The App is not affiliated with, endorsed by or sponsored by any examination body, testing company or university. Exam names belong to their owners and are used only to describe what the practice is for."
+      ]
+    },
+    {
+      "id": "links",
+      "heading": "21. Other services",
+      "paragraphs": [
+        "The App and this policy may point to services run by others, such as Google Play. Their content and privacy practices are their responsibility."
+      ]
+    },
+    {
+      "id": "changes",
+      "heading": "22. Changes to this policy",
+      "paragraphs": [
+        "We may update this policy when the App or the law changes. The date at the top shows the latest version. We will announce significant changes in the App or on its Google Play page and, where the law requires, ask for consent again before using information in a new way."
+      ]
+    },
+    {
+      "id": "contact",
+      "heading": "23. Contact and complaints",
+      "paragraphs": [
+        "Contact QuadBeans through the developer contact email shown on the Test Preparation page on Google Play. If you are not satisfied with our reply, you may complain to the data-protection authority or other competent body where you live."
+      ]
+    }
+  ]
+}

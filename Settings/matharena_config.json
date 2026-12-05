@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "updated": "2026-12-05",
+  "freeGames": { "enabled": true, "limit": 10 },
+  "android": {
+    "forceUpdate": false,
+    "allowedBuilds": [1],
+    "allowNewerBuilds": true,
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.quadbeans.matharena"
+  },
+  "updateMessage": { "title": "Update required", "body": "This version of MathArena is no longer supported. Please update the app to continue." },
+  "welcomeMessage": { "title": "Congratulations!", "body": "You got {n} free games. Enjoy, learn and succeed." }
+}
