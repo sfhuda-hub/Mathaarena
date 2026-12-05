@@ -120,8 +120,8 @@
       "id": "retention",
       "heading": "11. How long information is kept",
       "bullets": [
-        "On your device: until you delete your account in the App, clear the App's storage or uninstall it.",
-        "In your Google Drive: the newest 100 tests, until you delete your account in the App or delete the App's hidden data in Google Drive. Uninstalling the App alone does not delete this file.",
+        "On your device: until you delete your test history or your account in the App, clear the App's storage or uninstall it.",
+        "In your Google Drive: the newest 100 tests, until you delete your test history or your account in the App, or delete the App's hidden data in Google Drive. Uninstalling the App alone does not delete this file.",
         "Messages you send us: only as long as needed to deal with them and meet legal duties.",
         "Technical logs kept by Google and GitHub follow their own retention rules."
       ]
@@ -130,6 +130,7 @@
       "id": "delete",
       "heading": "12. Deleting your account and data",
       "paragraphs": [
+        "Test history only: on the Progress tab choose \"Delete test history\". This deletes your saved tests on the device and in your Google Drive file (at the next successful connection if you are offline) and resets your scores. Your account and the number of free tests used are not changed. The time of the deletion is kept so that old copies do not bring the tests back.",
         "In the App: open Settings and choose \"Delete my account\". This deletes the history file from your Google Drive, deletes your test history and exam choice on the device, clears downloaded question files and removes the App's access to your Google account. An internet connection is needed; if the Drive file cannot be deleted, nothing is erased and you can try again.",
         "What stays on the device afterwards: only the number of free tests used (without your name or email), general settings such as appearance, and any history set aside for other Google accounts used on that device. Clearing the App's storage or uninstalling it removes these.",
         "Without the App: in Google Drive on the web, open Settings, then Manage apps, find Test Preparation and choose to delete its hidden app data. You can remove the App's access at https://myaccount.google.com/connections. You can also contact us and we will guide you. Your Google account itself is never deleted by these steps."
