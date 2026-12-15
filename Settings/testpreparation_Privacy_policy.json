@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-05",
+  "updated": "2026-12-15",
   "title": "Privacy Policy",
   "app": "Test Preparation",
   "publisher": "QuadBeans",
@@ -44,7 +44,8 @@
         "Preferences: your chosen exam, light, dark or system appearance, your age confirmation, and which questions you have already seen so that new ones can be shown first.",
         "App version: the App reads its own build number to check whether this version is still supported. This check happens on your device.",
         "Technical request data: when the App connects to the internet, the services it contacts can see your IP address, the time of the request and basic connection details.",
-        "Anything you choose to send us, for example your email address and message when you contact us."
+        "Anything you choose to send us, for example your email address and message when you contact us.",
+        "Purchase status: if you buy \"Unlock all tests\", Google Play tells the App that this Google Play account owns the unlock, and the App remembers this on your phone. We do not receive your name, card or bank details from Google Play."
       ]
     },
     {
@@ -54,7 +55,7 @@
         "No precise or approximate location, contacts, call or message logs, photos, camera or microphone recordings, biometric data or government identity numbers.",
         "No advertising identifier, advertising networks, behavioural advertising or tracking across other apps and websites.",
         "No third-party analytics or crash-reporting service is built into the App.",
-        "No payment card or bank details. Paid plans are not currently offered in the App."
+        "No payment card or bank details. If you buy \"Unlock all tests\", the payment is taken by Google Play; we never see your card or bank details."
       ]
     },
     {
@@ -97,7 +98,7 @@
         "We do not sell or rent your personal information, and we do not share it for advertising. Information reaches others only as follows:"
       ],
       "bullets": [
-        "Google: Google Sign-In, Google Drive and Google Play. Google handles information under its own Privacy Policy (https://policies.google.com/privacy).",
+        "Google: Google Sign-In, Google Drive and Google Play (which also processes the one-time purchase). Google handles information under its own Privacy Policy (https://policies.google.com/privacy).",
         "GitHub: hosts the question files, exam list, app settings and this policy, which the App downloads. GitHub receives the technical request data, not your name, email or test records. See the GitHub Privacy Statement (https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).",
         "Authorities, courts and professional advisers, where the law requires it or it is needed to protect rights, safety or property. We can disclose only information we actually hold.",
         "A successor, if the App or QuadBeans is merged, acquired or transferred. The successor must respect this policy, and significant changes will be announced."
@@ -148,7 +149,7 @@
       "id": "permissions",
       "heading": "14. Device permissions",
       "paragraphs": [
-        "The App uses internet access. It does not ask for access to your location, contacts, camera, microphone, photos or files. It plays short sounds when a test result is shown."
+        "The App uses internet access and Google Play Billing for the optional purchase. It does not ask for access to your location, contacts, camera, microphone, photos or files. It plays short sounds when a test result is shown."
       ]
     },
     {
