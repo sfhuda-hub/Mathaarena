@@ -1,10 +1,10 @@
 {
   "_help": "HOW TO EDIT: keys starting with _ are notes only. Change values, keep valid JSON (no trailing commas), set 'updated' to today, upload to Settings/matharena_config.json on GitHub, and copy the same content to assets/config/matharena_config.json in the app. Build number = number after + in pubspec version (0.1.0+4 is build 4).",
   "schema": 1,
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
 
-  "_help_freeGames": "limit = free games per install. Raise or lower any time, no release needed. enabled false = no limit at all. Daily challenge stays free and is not counted when dailyAlwaysFree is true. warnAt = show the 'games left' nudge when this many are left.",
-  "freeGames": { "enabled": true, "limit": 100, "warnAt": 10, "dailyAlwaysFree": true },
+  "_help_freeGames": "limit = free games per install. Raise or lower any time, no release needed. enabled false = no limit at all. Every game counts toward the limit, the Daily challenge too (one total). Set dailyAlwaysFree to true only if the Daily challenge should stay free and uncounted. warnAt = show the 'games left' nudge when this many are left.",
+  "freeGames": { "enabled": true, "limit": 100, "warnAt": 10, "dailyAlwaysFree": false },
 
   "_help_premium": "Read by the Premium screen. Real purchases still need Google Play Billing wired in (not done yet). IMPORTANT: priceUsd, pricePkr and priceHint are DISPLAY and FALLBACK values only. What Google actually charges is set ONLY in Play Console (Subscriptions > plan > base price, per country), and the app must show the price Play returns. When you change a price, change it in Play Console AND here so they match. productId must equal the product id in Play Console. period: month, year or once. trialDays: 0 = no trial. show false hides a plan. order 1 is first. highlight true draws the border. badge and note are short texts on the plan card. parentGate true = purchase screen needs the parent PIN (keep true for a children's app).",
   "premium": {
@@ -34,5 +34,5 @@
   "updateMessage": { "title": "Update required", "body": "This version of MathArena is no longer supported. Please update the app to continue." },
   "welcomeMessage": { "title": "Congratulations!", "body": "You got {n} free games. Enjoy, learn and succeed." },
   "warnMessage": { "title": "Almost there", "body": "{left} free games left. Great effort!" },
-  "finishedMessage": { "title": "You played all your free games", "body": "Amazing effort! Ask a parent to unlock unlimited play. Your Daily challenge is still free." }
+  "finishedMessage": { "title": "You played all your free games", "body": "Amazing effort! Ask a parent to unlock unlimited play." }
 }
